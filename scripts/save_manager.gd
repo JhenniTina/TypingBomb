@@ -18,10 +18,11 @@ static func get_best_phase() -> int:
 	if config.load(SAVE_PATH) != OK: return 0
 	return config.get_value("progress", "best_phase", 0)
 
-static func save_best_phase(phase: int) -> void:
-	if phase <= get_best_phase(): return
+static func save_best_phase(phase: int) -> bool:
+	if phase <= get_best_phase(): return false
 
 	var config = ConfigFile.new()
 	config.load(SAVE_PATH)
 	config.set_value("progress", "best_phase", phase)
 	config.save(SAVE_PATH)
+	return true

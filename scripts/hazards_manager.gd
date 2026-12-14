@@ -40,7 +40,7 @@ var hazards: Dictionary = {
 	},
 	"purple": {
 		"script": preload("res://scripts/hazards/purple_hazard.gd"),
-		"base_chance": 0.01,
+		"base_chance": 0.1,
 		"unlock_phase": 8,
 		"unique": false
 	},

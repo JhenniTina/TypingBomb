@@ -136,11 +136,7 @@
 [ext_resource type="Texture2D" uid="uid://bk2bqqgif8u67" path="res://sprites/exposao/kabom0012.png" id="134_pbncu"]
 [ext_resource type="Texture2D" uid="uid://c0gseb4umtiy0" path="res://sprites/exposao/kabom0013.png" id="135_k20xo"]
 [ext_resource type="Texture2D" uid="uid://daerpcjrmfn1o" path="res://sprites/exposao/kabom0014.png" id="136_pxx10"]
-[ext_resource type="Texture2D" uid="uid://blou6516foc1c" path="res://sprites/exposao/key/spacerotation0005.png" id="137_1u6o8"]
-[ext_resource type="Texture2D" uid="uid://qvt4am482nj" path="res://sprites/exposao/key/spacerotation0004.png" id="138_5g51t"]
-[ext_resource type="Texture2D" uid="uid://0nwca3riy2th" path="res://sprites/exposao/key/spacerotation0003.png" id="139_q6b2x"]
-[ext_resource type="Texture2D" uid="uid://btkvanfxvq1qa" path="res://sprites/exposao/key/spacerotation0002.png" id="140_nhs6b"]
-[ext_resource type="Texture2D" uid="uid://8tvvp0lsgulm" path="res://sprites/exposao/key/spacerotation0001.png" id="141_67cu6"]
+[ext_resource type="Texture2D" uid="uid://dwales5i628iv" path="res://sprites/mainmenu/button_bg.png" id="137_deygs"]
 [ext_resource type="Texture2D" uid="uid://djeg4mo8nxfrm" path="res://sprites/exposao/key/spacerotation0000.png" id="142_2yf0q"]
 [ext_resource type="PackedScene" uid="uid://lp1anuhkefbd" path="res://scenes/InstructionPaper.tscn" id="143_5g51t"]
 [ext_resource type="PackedScene" uid="uid://e26552uvmt0" path="res://scenes/PaperPage.tscn" id="144_q6b2x"]
@@ -649,31 +645,11 @@ animations = [{
 "speed": 20.0
 }]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_aiy02"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("137_1u6o8")
-}, {
-"duration": 1.0,
-"texture": ExtResource("138_5g51t")
-}, {
-"duration": 1.0,
-"texture": ExtResource("139_q6b2x")
-}, {
-"duration": 1.0,
-"texture": ExtResource("140_nhs6b")
-}, {
-"duration": 1.0,
-"texture": ExtResource("141_67cu6")
-}, {
-"duration": 1.0,
-"texture": ExtResource("142_2yf0q")
-}],
-"loop": 0,
-"name": &"spin",
-"speed": 20.0
-}]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s65t8"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_s65t8"]
+texture = ExtResource("142_2yf0q")
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nhs6b"]
 atlas = ExtResource("39_1boj8")
@@ -1204,7 +1180,6 @@ text = "to buy"
 libraries/ = SubResource("AnimationLibrary_a05uw")
 
 [node name="Selection" type="CanvasLayer" parent="." unique_id=1836224403]
-visible = false
 script = ExtResource("108_nosxs")
 
 [node name="SelectionBanner" type="Control" parent="Selection" unique_id=1625104135]
@@ -1366,6 +1341,40 @@ offset_bottom = 333.525
 theme_override_font_sizes/font_size = 22
 text = "to next phase"
 
+[node name="TextureRect2" type="TextureRect" parent="Selection/SelectionBanner/HintPanel" unique_id=1130344900]
+custom_maximum_size = Vector2(82.73, 31.195)
+layout_mode = 0
+offset_left = 321.0
+offset_top = 300.0
+offset_right = 384.48
+offset_bottom = 331.195
+texture = ExtResource("106_8yemh")
+
+[node name="InstructionsLabel3" type="Label" parent="Selection/SelectionBanner/HintPanel/TextureRect2" unique_id=500339779]
+custom_minimum_size = Vector2(620, 60)
+custom_maximum_size = Vector2(85.115, 33.525)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 22
+text = "SPACE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="InstructionsLabel3" type="Label" parent="Selection/SelectionBanner/HintPanel" unique_id=25781754]
+custom_minimum_size = Vector2(620, 60)
+custom_maximum_size = Vector2(114.385, 33.525)
+layout_mode = 0
+offset_left = 413.0
+offset_top = 300.0
+offset_right = 527.385
+offset_bottom = 333.525
+theme_override_font_sizes/font_size = 22
+text = "to open/close the shop"
+
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Selection" unique_id=1417548363]
 libraries/ = SubResource("AnimationLibrary_8coaj")
 
@@ -1393,7 +1402,6 @@ texture = ExtResource("120_yv4qg")
 
 [node name="GameOver" type="CanvasLayer" parent="." unique_id=1295743710]
 layer = 50
-visible = false
 script = ExtResource("121_yv4qg")
 
 [node name="ExplosionAnim" type="AnimatedSprite2D" parent="GameOver" unique_id=203187521]
@@ -1404,30 +1412,244 @@ animation = &"explode"
 frame = 14
 frame_progress = 1.0
 
-[node name="RestartLabel" type="Label" parent="GameOver" unique_id=1137028699]
-offset_left = 630.0
-offset_top = 779.0
-offset_right = 1300.0
-offset_bottom = 862.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 60
-text = "Press [Space] to restart"
+[node name="BlackBG" type="Panel" parent="GameOver" unique_id=1389427949]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
-[node name="RetryKey" type="AnimatedSprite2D" parent="GameOver" unique_id=511098820]
-position = Vector2(960, 541)
-sprite_frames = SubResource("SpriteFrames_aiy02")
-animation = &"spin"
-frame = 5
-frame_progress = 1.0
+[node name="GameOverBG" type="TextureRect" parent="GameOver" unique_id=1121065983]
+custom_maximum_size = Vector2(1073.18, 276.15)
+offset_left = 431.0
+offset_top = 102.0
+offset_right = 1504.18
+offset_bottom = 378.15
+texture = ExtResource("137_deygs")
+
+[node name="GameOverLabel" type="Label" parent="GameOver/GameOverBG" unique_id=1037536065]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -430.0
+offset_top = -102.5
+offset_right = 430.0
+offset_bottom = 102.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 150
+text = "GAME OVER"
+horizontal_alignment = 1
+
+[node name="PhaseBG" type="TextureRect" parent="GameOver" unique_id=1708886031]
+custom_maximum_size = Vector2(312.895, 215.485)
+offset_left = 823.0
+offset_top = 406.0
+offset_right = 1135.895
+offset_bottom = 621.485
+scale = Vector2(0.92, 0.5200006)
+texture = ExtResource("137_deygs")
+
+[node name="PhaseLabel" type="Label" parent="GameOver/PhaseBG" unique_id=1187792749]
+custom_maximum_size = Vector2(-1, 154.25)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -127.09968
+offset_top = -68.5
+offset_right = 329.90033
+offset_bottom = 68.49999
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5652174, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 100
+text = "Phase: 99"
+horizontal_alignment = 1
+
+[node name="RecordPanel" type="Panel" parent="GameOver/PhaseBG" unique_id=725118773]
+custom_minimum_size = Vector2(314.245, 0)
+custom_maximum_size = Vector2(312.055, -1)
+layout_mode = 0
+offset_left = -2.1738892
+offset_top = 194.23059
+offset_right = 37.82611
+offset_bottom = 234.23059
+theme_override_styles/panel = SubResource("StyleBoxFlat_s65t8")
+
+[node name="RecordLabel" type="Label" parent="GameOver/PhaseBG/RecordPanel" unique_id=1597799901]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -53.853584
+offset_top = -18.076979
+offset_right = 148.14642
+offset_bottom = 18.92302
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.575, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 27
+text = "NOVO RECORD!"
+horizontal_alignment = 1
+
+[node name="TryAgainButton" type="Button" parent="GameOver" unique_id=1275743]
+custom_minimum_size = Vector2(743.105, 137.055)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -369.0
+offset_top = 44.0
+offset_right = 374.10498
+offset_bottom = 181.055
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_s65t8")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_s65t8")
+theme_override_styles/hover = SubResource("StyleBoxTexture_s65t8")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_s65t8")
+theme_override_styles/focus = SubResource("StyleBoxTexture_s65t8")
+
+[node name="TryAgainLabel" type="Label" parent="GameOver/TryAgainButton" unique_id=1040587696]
+custom_maximum_size = Vector2(-1, 80.34)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -146.55249
+offset_top = 5.0
+offset_right = 154.44751
+offset_bottom = 84.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 58
+text = "TRY AGAIN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HintButton" type="TextureRect" parent="GameOver/TryAgainButton" unique_id=1830748533]
+custom_maximum_size = Vector2(82.73, 31.195)
+layout_mode = 0
+offset_left = 9.0
+offset_top = 108.0
+offset_right = 91.73
+offset_bottom = 139.195
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("106_8yemh")
+
+[node name="HintText" type="Label" parent="GameOver/TryAgainButton/HintButton" unique_id=1797392419]
+custom_minimum_size = Vector2(620, 60)
+custom_maximum_size = Vector2(85.115, 33.525)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 22
+text = "SPACE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MainMenuButton" type="Button" parent="GameOver" unique_id=1084275019]
+custom_minimum_size = Vector2(743.105, 137.055)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -369.0
+offset_top = 259.0
+offset_right = 374.10498
+offset_bottom = 396.055
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_s65t8")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_s65t8")
+theme_override_styles/hover = SubResource("StyleBoxTexture_s65t8")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_s65t8")
+theme_override_styles/focus = SubResource("StyleBoxTexture_s65t8")
+
+[node name="MainMenuLabel" type="Label" parent="GameOver/MainMenuButton" unique_id=372621531]
+custom_maximum_size = Vector2(-1, 80.34)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -146.55249
+offset_top = 5.0
+offset_right = 154.44751
+offset_bottom = 84.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 58
+text = "MAIN MENU"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HintButton" type="TextureRect" parent="GameOver/MainMenuButton" unique_id=906970723]
+custom_maximum_size = Vector2(60.55, 31.195)
+layout_mode = 0
+offset_left = 9.0
+offset_top = 108.0
+offset_right = 91.73
+offset_bottom = 139.195
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("106_8yemh")
+
+[node name="HintText" type="Label" parent="GameOver/MainMenuButton/HintButton" unique_id=1232053961]
+custom_minimum_size = Vector2(620, 60)
+custom_maximum_size = Vector2(85.115, 33.525)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.1925049
+offset_top = -1.1650009
+offset_right = 1.1924896
+offset_bottom = 1.1650009
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 22
+text = "ESC"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="InstructionPaper" parent="." unique_id=2087439605 instance=ExtResource("143_5g51t")]
+visible = false
 page_scene = ExtResource("144_q6b2x")
 space_normal = SubResource("AtlasTexture_nhs6b")
 space_pressed = SubResource("AtlasTexture_67cu6")
 
+[node name="BlurEffect" parent="InstructionPaper" index="1" unique_id=1369190411]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 0.0
+offset_bottom = 0.0
+grow_horizontal = 2
+grow_vertical = 2
+
 [node name="PagesContainer" parent="InstructionPaper" index="2" unique_id=232473033]
-offset_right = 688.0
-offset_bottom = 854.0
+anchors_preset = -1
+anchor_right = 0.358
+anchor_bottom = 0.791
+offset_right = 0.6399536
+offset_bottom = -0.2800293
 
 [node name="SpacePrompt" parent="InstructionPaper" index="3" unique_id=801888439]
 z_index = 100

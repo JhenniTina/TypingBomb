@@ -9,6 +9,7 @@ signal ad_closed(ad_id: int)
 @export var max_active_ads: int = 4
 @export var relocate_interval: float = 4.0
 
+var can_spawn_ad: bool = false
 var input_manager: Node2D
 var ads_blocked: bool = false
 var is_spawning: bool = true
@@ -30,6 +31,7 @@ func _process(delta: float) -> void:
 			spawn_ad()
 
 func spawn_ad() -> void:
+	if can_spawn_ad == false: return
 	if input_manager == null or ad_textures.is_empty(): return
 
 	var new_ad = Ad.new()

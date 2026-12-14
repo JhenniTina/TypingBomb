@@ -27,6 +27,7 @@ var radiation: float = 0
 var max_radiation: float = 8
 
 var game_phase: int = 1
+var is_new_record: bool = false
 var time_increase_per_phase: float = 3
 var game_time: float = 30
 var game_current_time: float = 0
@@ -43,6 +44,13 @@ var phase_papers: Dictionary = {
 		preload("res://sprites/papers/phase1_page1.png"),
 		preload("res://sprites/papers/phase1_page2.png")
 	],
+	2: [preload("res://sprites/papers/phase2.png")],
+	4: [
+		preload("res://sprites/papers/phase4_page1.png"),
+		preload("res://sprites/papers/phase4_page2.png")
+	],
+	6: [preload("res://sprites/papers/phase6.png")],
+	8: [preload("res://sprites/papers/phase8.png")]
 }
 
 func _ready() -> void:
@@ -70,7 +78,7 @@ func _ready() -> void:
 	$Hazards.green_hazard_updated.connect(_on_green_hazard_updated)
 	$Hazards.green_hazard_ended.connect(_on_green_hazard_ended)
 	ads_manager_obj.input_manager = $KeyboardManager
-	SaveManager.save_best_phase(game_phase)
+	if SaveManager.save_best_phase(game_phase): is_new_record = true
 
 	energy = max_energy
 	energy_bar_obj.update_energy(energy, max_energy)
@@ -166,10 +174,12 @@ func interval_phase() -> void:
 
 func next_phase() -> void:
 	game_phase += 1
-	SaveManager.save_best_phase(game_phase)
+	if SaveManager.save_best_phase(game_phase): is_new_record = true
 	game_time += time_increase_per_phase
 	radiation = min(max_radiation, radiation + 1)
 	game_current_time = 0
+	
+	if game_phase >= 4: $Background/Panel/AdsContainer.can_spawn_ad = true
 
 	$Hazards.current_phase = game_phase
 	start_phase_intro()
@@ -207,7 +217,7 @@ func trigger_game_over() -> void:
 	current_state = GameState.GAME_OVER
 
 	AudioManager.stop_bgm()
-	SaveManager.save_best_phase(game_phase)
+	if SaveManager.save_best_phase(game_phase): is_new_record = true
 	clocks_obj.reset_cooling()
 	$Hazards/SpawnTimer.stop()
 	$Hazards.clear_all_hazards()
@@ -215,7 +225,7 @@ func trigger_game_over() -> void:
 	ads_manager_obj.clear_all_ads()
 	$KeyboardManager.set_all_keys_locked(true)
 	$Lights.set_lights_off(true)
-	$GameOver.play_game_over()
+	$GameOver.play_game_over(game_phase, is_new_record)
 
 
 func _on_hazard_success() -> void:

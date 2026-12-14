@@ -13,6 +13,7 @@ config_version=5
 config/name="Teclado bomba"
 run/main_scene="uid://dmbtm7wkbio7m"
 config/features=PackedStringArray("4.7", "GL Compatibility")
+boot_splash/show_image=false
 
 [autoload]
 

@@ -53,10 +53,10 @@ enum KeyboardLayout {
 	ANSI
 }
 
-@export var keyboard_scenes: Dictionary = {
+var keyboard_scenes: Dictionary = {
 	KeyboardLayout.ABNT2: preload("res://scenes/keyboards/keyboard_abnt2.tscn"),
-	KeyboardLayout.ISO: preload("res://scenes/keyboards/keyboard_iso.tscn"),
 	KeyboardLayout.ANSI: preload("res://scenes/keyboards/keyboard_ansi.tscn"),
+	KeyboardLayout.ISO: preload("res://scenes/keyboards/keyboard_iso.tscn")
 }
 
 var keyboard_root: Node2D
@@ -88,6 +88,7 @@ func _load_keyboard_layout(layout: KeyboardLayout) -> void:
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventKey and not event.echo:
 		var key_id = get_key_id(event, current_layout)
+		print(key_id) if key_id != "" else print("vazio")
 
 		if keys_map.has(key_id):
 			var key_target = keys_map[key_id]
@@ -156,18 +157,20 @@ func get_random_key_for_purple() -> Node2D:
 
 func get_key_id(event: InputEventKey, layout: KeyboardLayout) -> String:
 	if event.physical_keycode == KEY_SHIFT:
-		if event.location == KEY_LOCATION_LEFT:
-			return "SHIFT_L"
-		else:
-			return "SHIFT_R"
-	if layout == KeyboardLayout.ABNT2 and event.physical_keycode == KEY_NONE and event.keycode == KEY_SLASH:
+		if event.location == KEY_LOCATION_LEFT: return "SHIFT_L"
+		return "SHIFT_R"
+
+	if layout == KeyboardLayout.ABNT2 and event.keycode == KEY_SLASH:
 		return "/"
+	if event.keycode == KEY_BACKSLASH:
+		return "\\"
 
 	var overrides = LAYOUT_OVERRIDES[layout]
 	if overrides.has(event.physical_keycode):
 		return overrides[event.physical_keycode]
 
-	return OS.get_keycode_string(event.physical_keycode)
+	var code = event.physical_keycode if event.physical_keycode != KEY_NONE and event.physical_keycode != KEY_UNKNOWN else event.keycode
+	return OS.get_keycode_string(code)
 
 func get_adjacent_keys(origin_key: Node2D, max_distance: float = 105, exclude_auto: bool = false) -> Array[Node2D]:
 	var adjacent_keys: Array[Node2D] = []

@@ -588,7 +588,7 @@ region = Rect2(3617, 525, 332, 170)
 polygon = PackedVector2Array(81, -84, -17, -80, -17, -77, -37, -78, -37, -76, -42, -79, -43, -79, -101, -75, -101, -74, -118, -76, -118, -73, -120, -75, -120, -76, -142, -75, -153, -75, -165, -66, -166, -66, -162, -37, -159, -37, -161, -32, -161, -31, -153, -4, -150, -4, -151, -1, -151, 3, -145, 19, -145, 21, -137, 32, -136, 32, -137, 33, -137, 38, -136, 40, -133, 40, -134, 42, -134, 45, -123, 69, -123, 71, -110, 83, -110, 84, -100, 83, -100, 81, -85, 83, -85, 84, -47, 84, -34, 84, 3, 80, 3, 78, 6, 80, 6, 81, 96, 78, 99, 78, 99, 77, 106, 77, 107, 74, 107, 71, 112, 75, 112, 76, 120, 73, 120, 72, 123, 74, 123, 75, 135, 73, 135, 71, 136, 71, 136, 74, 149, 74, 150, 74, 158, 72, 161, 72, 166, 67, 166, 65, 164, 63, 162, 63, 164, 56, 164, 55, 159, 51, 158, 51, 158, 47, 155, 47, 156, 45, 156, 41, 143, 10, 141, 10, 142, 6, 142, 1, 135, -11, 134, -11, 137, -14, 137, -16, 129, -40, 129, -43, 125, -47, 123, -47, 125, -49, 125, -52, 113, -71, 111, -71, 113, -73, 113, -78, 106, -82, 106, -83, 102, -81, 101, -81, 98, -83, 98, -84, 81, -85)
 
 [node name="Keyboard" type="Node2D" unique_id=1166721629]
-position = Vector2(-104, 253)
+position = Vector2(-104, 0)
 scale = Vector2(0.8, 0.8)
 
 [node name="Line1" type="Node2D" parent="." unique_id=394772153]
@@ -608,9 +608,6 @@ occluder = SubResource("OccluderPolygon2D_n2ugt")
 [node name="Sprite" parent="Line1/Key_quotes" index="2" unique_id=1228368204]
 texture = ExtResource("3_2xrrp")
 
-[node name="BrokenOverlay" parent="Line1/Key_quotes" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_1" parent="Line1" unique_id=1631590493 instance=ExtResource("2_hrn3l")]
 position = Vector2(-748, -150)
 key_id = "1"
@@ -625,9 +622,6 @@ occluder = SubResource("OccluderPolygon2D_n24vg")
 [node name="Sprite" parent="Line1/Key_1" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_t88pq")
 
-[node name="BrokenOverlay" parent="Line1/Key_1" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_2" parent="Line1" unique_id=1598784666 instance=ExtResource("2_hrn3l")]
 position = Vector2(-654, -150)
 key_id = "2"
@@ -641,9 +635,6 @@ occluder = SubResource("OccluderPolygon2D_ym08v")
 
 [node name="Sprite" parent="Line1/Key_2" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_r0x5m")
-
-[node name="BrokenOverlay" parent="Line1/Key_2" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_3" type="Node2D" parent="Line1" unique_id=1441710518]
 position = Vector2(-560, -150)
@@ -681,9 +672,6 @@ occluder = SubResource("OccluderPolygon2D_dwhu0")
 [node name="Sprite" parent="Line1/Key_4" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_3mrqo")
 
-[node name="BrokenOverlay" parent="Line1/Key_4" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_5" parent="Line1" unique_id=833531723 instance=ExtResource("2_hrn3l")]
 position = Vector2(-377, -150)
 key_id = "5"
@@ -700,9 +688,6 @@ texture = SubResource("AtlasTexture_joorw")
 
 [node name="Counter" parent="Line1/Key_5" index="4" unique_id=243252546]
 metadata/_edit_use_anchors_ = true
-
-[node name="BrokenOverlay" parent="Line1/Key_5" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_6" parent="Line1" unique_id=904200486 instance=ExtResource("2_hrn3l")]
 position = Vector2(-277, -150)
@@ -721,9 +706,6 @@ texture = SubResource("AtlasTexture_sb48q")
 [node name="Counter" parent="Line1/Key_6" index="4" unique_id=243252546]
 metadata/_edit_use_anchors_ = true
 
-[node name="BrokenOverlay" parent="Line1/Key_6" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_7" parent="Line1" unique_id=828928912 instance=ExtResource("2_hrn3l")]
 position = Vector2(-174, -150)
 key_id = "7"
@@ -740,9 +722,6 @@ texture = SubResource("AtlasTexture_2vekm")
 
 [node name="Counter" parent="Line1/Key_7" index="4" unique_id=243252546]
 metadata/_edit_use_anchors_ = true
-
-[node name="BrokenOverlay" parent="Line1/Key_7" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_8" parent="Line1" unique_id=1632101883 instance=ExtResource("2_hrn3l")]
 position = Vector2(-79, -150)
@@ -761,9 +740,6 @@ texture = SubResource("AtlasTexture_yx171")
 [node name="Counter" parent="Line1/Key_8" index="4" unique_id=243252546]
 metadata/_edit_use_anchors_ = true
 
-[node name="BrokenOverlay" parent="Line1/Key_8" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_9" parent="Line1" unique_id=147904850 instance=ExtResource("2_hrn3l")]
 position = Vector2(19, -150)
 key_id = "9"
@@ -781,9 +757,6 @@ texture = SubResource("AtlasTexture_yhmtn")
 [node name="Counter" parent="Line1/Key_9" index="4" unique_id=243252546]
 metadata/_edit_use_anchors_ = true
 
-[node name="BrokenOverlay" parent="Line1/Key_9" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_0" parent="Line1" unique_id=712721257 instance=ExtResource("2_hrn3l")]
 position = Vector2(112, -151)
 key_id = "0"
@@ -800,9 +773,6 @@ texture = SubResource("AtlasTexture_gwjdr")
 
 [node name="Counter" parent="Line1/Key_0" index="4" unique_id=243252546]
 metadata/_edit_use_anchors_ = true
-
-[node name="BrokenOverlay" parent="Line1/Key_0" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_minus" parent="Line1" unique_id=1000424334 instance=ExtResource("2_hrn3l")]
 position = Vector2(202, -151)
@@ -842,9 +812,6 @@ occluder = SubResource("OccluderPolygon2D_455of")
 [node name="Sprite" parent="Line2/Key_tab" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_elkpi")
 
-[node name="BrokenOverlay" parent="Line2/Key_tab" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_q" parent="Line2" unique_id=1392701851 instance=ExtResource("2_hrn3l")]
 position = Vector2(-717, -163)
 key_id = "Q"
@@ -858,9 +825,6 @@ occluder = SubResource("OccluderPolygon2D_a8kki")
 
 [node name="Sprite" parent="Line2/Key_q" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_0yprl")
-
-[node name="BrokenOverlay" parent="Line2/Key_q" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_w" parent="Line2" unique_id=1495258656 instance=ExtResource("2_hrn3l")]
 position = Vector2(-626, -163)
@@ -876,9 +840,6 @@ occluder = SubResource("OccluderPolygon2D_6avb6")
 [node name="Sprite" parent="Line2/Key_w" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_wuoie")
 
-[node name="BrokenOverlay" parent="Line2/Key_w" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_e" parent="Line2" unique_id=880707617 instance=ExtResource("2_hrn3l")]
 position = Vector2(-527, -163)
 key_id = "E"
@@ -892,9 +853,6 @@ occluder = SubResource("OccluderPolygon2D_fxoop")
 
 [node name="Sprite" parent="Line2/Key_e" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_bvhbk")
-
-[node name="BrokenOverlay" parent="Line2/Key_e" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_r" parent="Line2" unique_id=2040799285 instance=ExtResource("2_hrn3l")]
 position = Vector2(-438, -163)
@@ -910,9 +868,6 @@ occluder = SubResource("OccluderPolygon2D_3nchu")
 [node name="Sprite" parent="Line2/Key_r" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_cpsxm")
 
-[node name="BrokenOverlay" parent="Line2/Key_r" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_t" parent="Line2" unique_id=919335301 instance=ExtResource("2_hrn3l")]
 position = Vector2(-337, -163)
 key_id = "T"
@@ -926,9 +881,6 @@ occluder = SubResource("OccluderPolygon2D_fexxs")
 
 [node name="Sprite" parent="Line2/Key_t" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_hmewc")
-
-[node name="BrokenOverlay" parent="Line2/Key_t" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_y" parent="Line2" unique_id=231102133 instance=ExtResource("2_hrn3l")]
 position = Vector2(-235.75, -163)
@@ -944,9 +896,6 @@ occluder = SubResource("OccluderPolygon2D_72s1t")
 [node name="Sprite" parent="Line2/Key_y" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_7ged1")
 
-[node name="BrokenOverlay" parent="Line2/Key_y" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_u" parent="Line2" unique_id=1977819744 instance=ExtResource("2_hrn3l")]
 position = Vector2(-142, -163)
 key_id = "U"
@@ -960,9 +909,6 @@ occluder = SubResource("OccluderPolygon2D_rhknm")
 
 [node name="Sprite" parent="Line2/Key_u" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_0mevm")
-
-[node name="BrokenOverlay" parent="Line2/Key_u" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_i" parent="Line2" unique_id=507728598 instance=ExtResource("2_hrn3l")]
 position = Vector2(-45, -163)
@@ -978,9 +924,6 @@ occluder = SubResource("OccluderPolygon2D_kfbds")
 [node name="Sprite" parent="Line2/Key_i" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_bisgb")
 
-[node name="BrokenOverlay" parent="Line2/Key_i" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_o" parent="Line2" unique_id=1858595624 instance=ExtResource("2_hrn3l")]
 position = Vector2(57, -163)
 key_id = "O"
@@ -994,9 +937,6 @@ occluder = SubResource("OccluderPolygon2D_xp5l2")
 
 [node name="Sprite" parent="Line2/Key_o" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_y5ctq")
-
-[node name="BrokenOverlay" parent="Line2/Key_o" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_p" parent="Line2" unique_id=61976637 instance=ExtResource("2_hrn3l")]
 position = Vector2(159, -164)
@@ -1012,9 +952,6 @@ occluder = SubResource("OccluderPolygon2D_3p6c0")
 [node name="Sprite" parent="Line2/Key_p" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_w7ht3")
 
-[node name="BrokenOverlay" parent="Line2/Key_p" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_acute" parent="Line2" unique_id=251958963 instance=ExtResource("2_hrn3l")]
 position = Vector2(260, -163)
 key_id = "["
@@ -1028,9 +965,6 @@ occluder = SubResource("OccluderPolygon2D_1kkci")
 
 [node name="Sprite" parent="Line2/Key_acute" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_8ktx7")
-
-[node name="BrokenOverlay" parent="Line2/Key_acute" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_leftbracket" parent="Line2" unique_id=389780838 instance=ExtResource("2_hrn3l")]
 position = Vector2(353, -164)
@@ -1046,9 +980,6 @@ occluder = SubResource("OccluderPolygon2D_dawtf")
 [node name="Sprite" parent="Line2/Key_leftbracket" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_w2501")
 
-[node name="BrokenOverlay" parent="Line2/Key_leftbracket" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_enter" parent="Line2" unique_id=889553017 instance=ExtResource("2_hrn3l")]
 position = Vector2(470, -130)
 key_id = "Enter"
@@ -1062,9 +993,6 @@ occluder = SubResource("OccluderPolygon2D_icxu3")
 
 [node name="Sprite" parent="Line2/Key_enter" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_jsoai")
-
-[node name="BrokenOverlay" parent="Line2/Key_enter" index="5" unique_id=959261842]
-visible = false
 
 [node name="Line3" type="Node2D" parent="." unique_id=2099877585]
 position = Vector2(142, 207)
@@ -1082,9 +1010,6 @@ occluder = SubResource("OccluderPolygon2D_t7v0h")
 [node name="Sprite" parent="Line3/Key_caps" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_hwsgv")
 
-[node name="BrokenOverlay" parent="Line3/Key_caps" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_a" parent="Line3" unique_id=169751225 instance=ExtResource("2_hrn3l")]
 position = Vector2(-719, -163)
 key_id = "A"
@@ -1097,9 +1022,6 @@ occluder = SubResource("OccluderPolygon2D_adeab")
 
 [node name="Sprite" parent="Line3/Key_a" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_gebyw")
-
-[node name="BrokenOverlay" parent="Line3/Key_a" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_s" parent="Line3" unique_id=138492180 instance=ExtResource("2_hrn3l")]
 position = Vector2(-629, -163)
@@ -1114,9 +1036,6 @@ occluder = SubResource("OccluderPolygon2D_u7tyq")
 [node name="Sprite" parent="Line3/Key_s" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_4my3f")
 
-[node name="BrokenOverlay" parent="Line3/Key_s" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_d" parent="Line3" unique_id=1426601505 instance=ExtResource("2_hrn3l")]
 position = Vector2(-537, -163)
 key_id = "D"
@@ -1129,9 +1048,6 @@ occluder = SubResource("OccluderPolygon2D_31hd8")
 
 [node name="Sprite" parent="Line3/Key_d" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_aeq37")
-
-[node name="BrokenOverlay" parent="Line3/Key_d" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_f" parent="Line3" unique_id=1418233198 instance=ExtResource("2_hrn3l")]
 position = Vector2(-443, -163)
@@ -1147,9 +1063,6 @@ occluder = SubResource("OccluderPolygon2D_wv54p")
 [node name="Sprite" parent="Line3/Key_f" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_suycs")
 
-[node name="BrokenOverlay" parent="Line3/Key_f" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_g" parent="Line3" unique_id=333884463 instance=ExtResource("2_hrn3l")]
 position = Vector2(-340, -163)
 key_id = "G"
@@ -1163,9 +1076,6 @@ occluder = SubResource("OccluderPolygon2D_bxgab")
 
 [node name="Sprite" parent="Line3/Key_g" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_202ut")
-
-[node name="BrokenOverlay" parent="Line3/Key_g" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_h" parent="Line3" unique_id=1150405947 instance=ExtResource("2_hrn3l")]
 position = Vector2(-235, -163)
@@ -1181,9 +1091,6 @@ occluder = SubResource("OccluderPolygon2D_5wgas")
 [node name="Sprite" parent="Line3/Key_h" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_5he1h")
 
-[node name="BrokenOverlay" parent="Line3/Key_h" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_j" parent="Line3" unique_id=1287498798 instance=ExtResource("2_hrn3l")]
 position = Vector2(-128, -163)
 key_id = "J"
@@ -1197,9 +1104,6 @@ occluder = SubResource("OccluderPolygon2D_8tnk5")
 
 [node name="Sprite" parent="Line3/Key_j" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_xwkxq")
-
-[node name="BrokenOverlay" parent="Line3/Key_j" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_k" parent="Line3" unique_id=397528999 instance=ExtResource("2_hrn3l")]
 position = Vector2(-23, -163)
@@ -1215,9 +1119,6 @@ occluder = SubResource("OccluderPolygon2D_rfssg")
 [node name="Sprite" parent="Line3/Key_k" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_wdm1y")
 
-[node name="BrokenOverlay" parent="Line3/Key_k" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_l" parent="Line3" unique_id=462131648 instance=ExtResource("2_hrn3l")]
 position = Vector2(80, -167)
 key_id = "L"
@@ -1231,9 +1132,6 @@ occluder = SubResource("OccluderPolygon2D_c008f")
 
 [node name="Sprite" parent="Line3/Key_l" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_hxy8k")
-
-[node name="BrokenOverlay" parent="Line3/Key_l" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_ç" parent="Line3" unique_id=1643939077 instance=ExtResource("2_hrn3l")]
 position = Vector2(179, -164)
@@ -1249,9 +1147,6 @@ occluder = SubResource("OccluderPolygon2D_2h8s2")
 [node name="Sprite" parent="Line3/Key_ç" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_2t1a5")
 
-[node name="BrokenOverlay" parent="Line3/Key_ç" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_acute" parent="Line3" unique_id=2029499847 instance=ExtResource("2_hrn3l")]
 position = Vector2(284, -163)
 key_id = "'"
@@ -1266,9 +1161,6 @@ occluder = SubResource("OccluderPolygon2D_gbjl2")
 [node name="Sprite" parent="Line3/Key_acute" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_8576b")
 
-[node name="BrokenOverlay" parent="Line3/Key_acute" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_rightbracket" parent="Line3" unique_id=1556430618 instance=ExtResource("2_hrn3l")]
 position = Vector2(379, -164)
 key_id = "#"
@@ -1282,9 +1174,6 @@ occluder = SubResource("OccluderPolygon2D_7ldm1")
 
 [node name="Sprite" parent="Line3/Key_rightbracket" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_68r7h")
-
-[node name="BrokenOverlay" parent="Line3/Key_rightbracket" index="5" unique_id=959261842]
-visible = false
 
 [node name="Line4" type="Node2D" parent="." unique_id=1408677223]
 position = Vector2(142, 299)
@@ -1303,9 +1192,6 @@ occluder = SubResource("OccluderPolygon2D_uiqyu")
 [node name="Sprite" parent="Line4/Key_leftshift" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_7vltt")
 
-[node name="BrokenOverlay" parent="Line4/Key_leftshift" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_slash" parent="Line4" unique_id=1823045636 instance=ExtResource("2_hrn3l")]
 position = Vector2(-769, -150)
 key_id = "\\"
@@ -1319,9 +1205,6 @@ occluder = SubResource("OccluderPolygon2D_cmcni")
 
 [node name="Sprite" parent="Line4/Key_slash" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_fj2yu")
-
-[node name="BrokenOverlay" parent="Line4/Key_slash" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_z" parent="Line4" unique_id=1560775733 instance=ExtResource("2_hrn3l")]
 position = Vector2(-668, -150)
@@ -1337,9 +1220,6 @@ occluder = SubResource("OccluderPolygon2D_tgib0")
 [node name="Sprite" parent="Line4/Key_z" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_o6tbt")
 
-[node name="BrokenOverlay" parent="Line4/Key_z" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_x" parent="Line4" unique_id=1454875174 instance=ExtResource("2_hrn3l")]
 position = Vector2(-569, -150)
 key_id = "X"
@@ -1353,9 +1233,6 @@ occluder = SubResource("OccluderPolygon2D_k7cva")
 
 [node name="Sprite" parent="Line4/Key_x" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_v5dxo")
-
-[node name="BrokenOverlay" parent="Line4/Key_x" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_c" parent="Line4" unique_id=682995483 instance=ExtResource("2_hrn3l")]
 position = Vector2(-463, -150)
@@ -1371,9 +1248,6 @@ occluder = SubResource("OccluderPolygon2D_n74rn")
 [node name="Sprite" parent="Line4/Key_c" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_dyvha")
 
-[node name="BrokenOverlay" parent="Line4/Key_c" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_v" parent="Line4" unique_id=503433869 instance=ExtResource("2_hrn3l")]
 position = Vector2(-360, -150)
 key_id = "V"
@@ -1387,9 +1261,6 @@ occluder = SubResource("OccluderPolygon2D_a4o6x")
 
 [node name="Sprite" parent="Line4/Key_v" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_xc54d")
-
-[node name="BrokenOverlay" parent="Line4/Key_v" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_b" parent="Line4" unique_id=36169601 instance=ExtResource("2_hrn3l")]
 position = Vector2(-252, -150)
@@ -1405,9 +1276,6 @@ occluder = SubResource("OccluderPolygon2D_0ohmx")
 [node name="Sprite" parent="Line4/Key_b" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_w250u")
 
-[node name="BrokenOverlay" parent="Line4/Key_b" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_n" parent="Line4" unique_id=1771763962 instance=ExtResource("2_hrn3l")]
 position = Vector2(-137, -150)
 key_id = "N"
@@ -1421,9 +1289,6 @@ occluder = SubResource("OccluderPolygon2D_jt06q")
 
 [node name="Sprite" parent="Line4/Key_n" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_3h3yf")
-
-[node name="BrokenOverlay" parent="Line4/Key_n" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_m" parent="Line4" unique_id=572610200 instance=ExtResource("2_hrn3l")]
 position = Vector2(-23, -150)
@@ -1439,9 +1304,6 @@ occluder = SubResource("OccluderPolygon2D_3e3v6")
 [node name="Sprite" parent="Line4/Key_m" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_nyc7o")
 
-[node name="BrokenOverlay" parent="Line4/Key_m" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_comma" parent="Line4" unique_id=1848584088 instance=ExtResource("2_hrn3l")]
 position = Vector2(83, -150)
 key_id = ","
@@ -1455,9 +1317,6 @@ occluder = SubResource("OccluderPolygon2D_su416")
 
 [node name="Sprite" parent="Line4/Key_comma" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_ds8mp")
-
-[node name="BrokenOverlay" parent="Line4/Key_comma" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_period" parent="Line4" unique_id=1652541246 instance=ExtResource("2_hrn3l")]
 position = Vector2(186, -151)
@@ -1473,9 +1332,6 @@ occluder = SubResource("OccluderPolygon2D_8bnxp")
 [node name="Sprite" parent="Line4/Key_period" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_pbwgg")
 
-[node name="BrokenOverlay" parent="Line4/Key_period" index="5" unique_id=959261842]
-visible = false
-
 [node name="Key_;" parent="Line4" unique_id=869396261 instance=ExtResource("2_hrn3l")]
 position = Vector2(283, -151)
 key_id = "/"
@@ -1489,9 +1345,6 @@ occluder = SubResource("OccluderPolygon2D_u767m")
 
 [node name="Sprite" parent="Line4/Key_;" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_ndmee")
-
-[node name="BrokenOverlay" parent="Line4/Key_;" index="5" unique_id=959261842]
-visible = false
 
 [node name="Key_rightshift" parent="Line4" unique_id=807820003 instance=ExtResource("2_hrn3l")]
 position = Vector2(477.99994, -157.75003)
@@ -1507,9 +1360,6 @@ occluder = SubResource("OccluderPolygon2D_5fk2a")
 
 [node name="Sprite" parent="Line4/Key_rightshift" index="2" unique_id=1228368204]
 texture = SubResource("AtlasTexture_n7324")
-
-[node name="BrokenOverlay" parent="Line4/Key_rightshift" index="5" unique_id=959261842]
-visible = false
 
 [editable path="Line1/Key_quotes"]
 [editable path="Line1/Key_1"]
