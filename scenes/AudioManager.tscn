@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://csiai06p8skcq"]
+
+[ext_resource type="Script" uid="uid://dn7djdi28gxlp" path="res://scripts/audio_manager.gd" id="1_hux41"]
+[ext_resource type="AudioStream" uid="uid://21k43cxvivj0" path="res://sounds/ingamemusic.ogg" id="2_4tesi"]
+[ext_resource type="AudioStream" uid="uid://ye8ibxj2asjn" path="res://sounds/ClickSpace.mp3" id="3_3dgps"]
+[ext_resource type="AudioStream" uid="uid://co75sq2fw5e7k" path="res://sounds/Bipi.MP3" id="4_muqnj"]
+[ext_resource type="AudioStream" uid="uid://cqj0awi2xbpg" path="res://sounds/Bipi2.MP3" id="5_5jw7j"]
+[ext_resource type="AudioStream" uid="uid://brdeqnll1j788" path="res://sounds/Sacola.MP3" id="6_qtie0"]
+[ext_resource type="AudioStream" uid="uid://b372630ve1yyk" path="res://sounds/ClickMouse.mp3" id="7_3uvv3"]
+[ext_resource type="AudioStream" uid="uid://d36c4n5kx5tns" path="res://sounds/litupsubway-ui-move-518617.mp3" id="8_jtlmv"]
+[ext_resource type="AudioStream" uid="uid://cu50rv31o30kv" path="res://sounds/Click2.MP3" id="9_buqc2"]
+
+[node name="AudioManager" type="Node2D" unique_id=1929549516]
+script = ExtResource("1_hux41")
+bgm_game = ExtResource("2_4tesi")
+bgm_volume_db = -16.0
+sfx_key_press = ExtResource("3_3dgps")
+sfx_hazard_success = ExtResource("4_muqnj")
+sfx_hazard_fail = ExtResource("5_5jw7j")
+sfx_key_explode = ExtResource("6_qtie0")
+sfx_ad_close = ExtResource("7_3uvv3")
+sfx_ui_move = ExtResource("8_jtlmv")
+sfx_ui_confirm = ExtResource("9_buqc2")

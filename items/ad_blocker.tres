@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemShop" format=3 uid="uid://cewypay7tq3xb"]
+
+[ext_resource type="Script" uid="uid://dwlchhyk1u244" path="res://scripts/item_shop.gd" id="1_dqo76"]
+[ext_resource type="Texture2D" uid="uid://bwv2jfqj3i8h1" path="res://sprites/shop/items/4.png" id="1_hq7hs"]
+
+[resource]
+script = ExtResource("1_dqo76")
+item_name = "Ad Blocker"
+effect_type = 4
+item_icon = ExtResource("1_hq7hs")
+item_price = 200
+item_description = "Removes all ads from the monitor."
+metadata/_custom_type_script = "uid://dwlchhyk1u244"

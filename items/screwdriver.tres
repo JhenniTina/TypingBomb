@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemShop" format=3 uid="uid://pfjwrmqfap5m"]
+
+[ext_resource type="Script" uid="uid://dwlchhyk1u244" path="res://scripts/item_shop.gd" id="1_ffkvf"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ffkvf"]
+load_path = "res://.godot/imported/5.png-e75e42761e1d36711cfb895576b8641a.ctex"
+
+[resource]
+script = ExtResource("1_ffkvf")
+item_name = "Screwdriver"
+target_type = 1
+item_icon = SubResource("CompressedTexture2D_ffkvf")
+item_price = 20
+item_quant = 999
+item_description = "Repairs a broken key."
+metadata/_custom_type_script = "uid://dwlchhyk1u244"

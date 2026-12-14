@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemShop" format=3 uid="uid://dnlsgjp1mp4hw"]
+
+[ext_resource type="Texture2D" uid="uid://dg4cgojg8jidh" path="res://sprites/shop/items/3.png" id="1_k7rvp"]
+[ext_resource type="Script" uid="uid://dwlchhyk1u244" path="res://scripts/item_shop.gd" id="1_nkbls"]
+
+[resource]
+script = ExtResource("1_nkbls")
+item_name = "Turbo Enter"
+effect_type = 5
+item_icon = ExtResource("1_k7rvp")
+item_price = 100
+item_quant = 100
+item_description = "Double-tap Enter to trigger every key in a random row. (3 charges)"
+metadata/_custom_type_script = "uid://dwlchhyk1u244"

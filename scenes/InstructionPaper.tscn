@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://lp1anuhkefbd"]
+
+[ext_resource type="Shader" uid="uid://dylkpxd2rh0wc" path="res://Blur.gdshader" id="1_cxotj"]
+[ext_resource type="Script" uid="uid://dt87c8vhqqkiu" path="res://scripts/instruction_paper.gd" id="1_el60t"]
+[ext_resource type="Texture2D" uid="uid://bu0e008fhvtmx" path="res://sprites/keys/teclado_sheet.png" id="2_umsye"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_umsye"]
+shader = ExtResource("1_cxotj")
+shader_parameter/blur_lod = 0.850000040375
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_el60t"]
+atlas = ExtResource("2_umsye")
+region = Rect2(1041, 774, 1319, 237)
+
+[node name="InstructionPaper" type="CanvasLayer" unique_id=2087439605]
+script = ExtResource("1_el60t")
+
+[node name="DimBG" type="ColorRect" parent="." unique_id=1897033932]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.23529412)
+
+[node name="BlurEffect" type="ColorRect" parent="." unique_id=1369190411]
+material = SubResource("ShaderMaterial_umsye")
+offset_left = -965.00006
+offset_top = -1180.0001
+offset_right = -961.87506
+offset_bottom = -1153.9152
+scale = Vector2(2426.812, 211.879)
+color = Color(1, 1, 1, 0)
+
+[node name="PagesContainer" type="Control" parent="." unique_id=232473033]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="SpacePrompt" type="TextureRect" parent="." unique_id=801888439]
+anchors_preset = -1
+anchor_left = 0.312
+anchor_top = 0.86700004
+anchor_right = 0.661
+anchor_bottom = 0.97900003
+offset_left = -330.03998
+offset_top = -63.360046
+offset_right = 318.88
+offset_bottom = 52.67993
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(0.50860965, 0.50860965)
+pivot_offset = Vector2(670, 130)
+texture = SubResource("AtlasTexture_el60t")

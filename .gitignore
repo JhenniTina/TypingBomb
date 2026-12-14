@@ -1,0 +1,12 @@
+# Pastas de cache da Godot 4 e Godot 3
+.godot/
+.import/
+
+# Arquivos temporários e de exportação
+export.cfg
+export_presets.cfg
+*.translation
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db

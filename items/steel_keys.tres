@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemShop" format=3 uid="uid://b6amtdrghi6s6"]
+
+[ext_resource type="Script" uid="uid://dwlchhyk1u244" path="res://scripts/item_shop.gd" id="1_518u2"]
+[ext_resource type="Texture2D" uid="uid://td77v5ibsq10" path="res://sprites/shop/items/7.png" id="1_nx2vs"]
+
+[resource]
+script = ExtResource("1_518u2")
+item_name = "Steel Keys"
+effect_type = 7
+item_icon = ExtResource("1_nx2vs")
+item_price = 30
+item_quant = 999
+item_description = "Prevents the next time you would lose an key."
+metadata/_custom_type_script = "uid://dwlchhyk1u244"

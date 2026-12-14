@@ -1,0 +1,2335 @@
+[gd_scene format=3 uid="uid://2oowyak6ccl6"]
+
+[ext_resource type="Script" uid="uid://dqqnuyojdve2h" path="res://scripts/game_manager.gd" id="1_n6ob3"]
+[ext_resource type="Script" uid="uid://bm82d125pilcc" path="res://scripts/lights.gd" id="2_wjp16"]
+[ext_resource type="Script" uid="uid://dyw75f32fkfdj" path="res://scripts/top_light.gd" id="3_n7kie"]
+[ext_resource type="Script" uid="uid://cqubmey42r1v4" path="res://scripts/panel.gd" id="4_2udax"]
+[ext_resource type="Texture2D" uid="uid://bci8kjvqdkk4i" path="res://sprites/radiation/radiation_1.png" id="5_uf4xk"]
+[ext_resource type="Texture2D" uid="uid://hep8rdugbu5e" path="res://sprites/radiation/radiation_2.png" id="6_s2xp0"]
+[ext_resource type="Texture2D" uid="uid://ctmb0o827eta6" path="res://sprites/radiation/radiation_3.png" id="7_bbgcf"]
+[ext_resource type="Texture2D" uid="uid://ds6u5rb4nyisw" path="res://sprites/radiation/radiation_4.png" id="8_mq5gf"]
+[ext_resource type="Texture2D" uid="uid://cdaahqv1cxcs6" path="res://sprites/radiation/radiation_5.png" id="9_08so7"]
+[ext_resource type="Texture2D" uid="uid://byb4imqyxqjda" path="res://sprites/radiation/radiation_6.png" id="10_nvhr2"]
+[ext_resource type="Texture2D" uid="uid://c4bk6w1y2kiae" path="res://sprites/radiation/radiation_7.png" id="11_1qoy7"]
+[ext_resource type="Texture2D" uid="uid://d1g1tpywjacs8" path="res://sprites/radiation/radiation_8.png" id="12_kli18"]
+[ext_resource type="Texture2D" uid="uid://cf33e26w6kq1g" path="res://sprites/radiation/radiation_9.png" id="13_8yemh"]
+[ext_resource type="Texture2D" uid="uid://bv31i3vs3xe65" path="res://sprites/radiation/radiation_10.png" id="14_nosxs"]
+[ext_resource type="Texture2D" uid="uid://bxiu1wyvrrivv" path="res://sprites/radiation/radiation_11.png" id="15_ymn27"]
+[ext_resource type="Texture2D" uid="uid://v23tdanqa75x" path="res://sprites/radiation/radiation_12.png" id="16_ohiyj"]
+[ext_resource type="Texture2D" uid="uid://dala2mj0jejn2" path="res://sprites/radiation/radiation_13.png" id="17_ptoik"]
+[ext_resource type="Texture2D" uid="uid://bajhc4pqaj3rx" path="res://sprites/radiation/radiation_14.png" id="18_b653c"]
+[ext_resource type="Texture2D" uid="uid://s8vqnd6ff3yc" path="res://sprites/radiation/radiation_15.png" id="19_hpt0j"]
+[ext_resource type="Texture2D" uid="uid://dxy72b30l6h48" path="res://sprites/radiation/radiation_16.png" id="20_8coaj"]
+[ext_resource type="Texture2D" uid="uid://b1k0fxl7rfmp2" path="res://sprites/radiation/radiation_17.png" id="21_1jsnu"]
+[ext_resource type="Texture2D" uid="uid://bgcxvb5d4ue5u" path="res://sprites/radiation/radiation_18.png" id="22_y1iyv"]
+[ext_resource type="Texture2D" uid="uid://do1lc8j3j0ixt" path="res://sprites/radiation/radiation_19.png" id="23_y6brn"]
+[ext_resource type="Texture2D" uid="uid://bumxlp2p2pvd" path="res://sprites/radiation/radiation_20.png" id="24_4s7nw"]
+[ext_resource type="Texture2D" uid="uid://ct2rxfbt3m0jl" path="res://sprites/radiation/radiation_21.png" id="25_p7gut"]
+[ext_resource type="Texture2D" uid="uid://nomkevi15d7d" path="res://sprites/radiation/radiation_22.png" id="26_rcv5k"]
+[ext_resource type="Texture2D" uid="uid://danvd0ki7owie" path="res://sprites/radiation/radiation_23.png" id="27_yv4qg"]
+[ext_resource type="Texture2D" uid="uid://c7aeu3hf1i6yi" path="res://sprites/radiation/radiation_24.png" id="28_s0g3o"]
+[ext_resource type="Texture2D" uid="uid://cqqrhh3plqaph" path="res://sprites/radiation/radiation_25.png" id="29_bwkxp"]
+[ext_resource type="Texture2D" uid="uid://d061nlbn107ne" path="res://sprites/radiation/radiation_26.png" id="30_dhj84"]
+[ext_resource type="Texture2D" uid="uid://cy32p6a30we4p" path="res://sprites/radiation/radiation_27.png" id="31_biacl"]
+[ext_resource type="Texture2D" uid="uid://db411xyas0bq" path="res://sprites/radiation/radiation_28.png" id="32_ts8yx"]
+[ext_resource type="Texture2D" uid="uid://b8jn66o6aehee" path="res://sprites/radiation/radiation_29.png" id="33_vwmdt"]
+[ext_resource type="Texture2D" uid="uid://db2qvsmfs88er" path="res://sprites/radiation/radiation_30.png" id="34_oxp51"]
+[ext_resource type="Texture2D" uid="uid://cusysyqf10xb2" path="res://sprites/radiation/radiation_31.png" id="35_gf41a"]
+[ext_resource type="Texture2D" uid="uid://tq8l7kxxk4w5" path="res://sprites/panel/timer_empty.png" id="36_50pl4"]
+[ext_resource type="Texture2D" uid="uid://chp35a2bv45ib" path="res://sprites/panel/timer_full.png" id="37_3iyh3"]
+[ext_resource type="Texture2D" uid="uid://f81kf14k57b" path="res://sprites/background.png" id="38_8su6r"]
+[ext_resource type="Texture2D" uid="uid://bu0e008fhvtmx" path="res://sprites/keys/teclado_sheet.png" id="39_1boj8"]
+[ext_resource type="Script" uid="uid://duwilgltu571p" path="res://scripts/clocks_manager.gd" id="40_0r1lo"]
+[ext_resource type="Texture2D" uid="uid://bqrwy2ls71fpm" path="res://sprites/clocks/reactor_clock.png" id="41_6i0gc"]
+[ext_resource type="Texture2D" uid="uid://bruhwat2eynth" path="res://sprites/clocks/reactor_sign.png" id="42_r44jg"]
+[ext_resource type="Texture2D" uid="uid://dwb5sb21xg63n" path="res://sprites/clocks/pointer.png" id="43_pcbuq"]
+[ext_resource type="Texture2D" uid="uid://b6p1sxd3rmoso" path="res://sprites/clocks/pressurizer_clock.png" id="44_bfev6"]
+[ext_resource type="Texture2D" uid="uid://cqlp7hw0a3pbw" path="res://sprites/clocks/pressurizer_sign.png" id="45_qwsga"]
+[ext_resource type="Texture2D" uid="uid://b8b16cydwtly2" path="res://sprites/clocks/condenser_clock.png" id="46_deygs"]
+[ext_resource type="Texture2D" uid="uid://ds7102h2a0sh" path="res://sprites/clocks/condenser_sign.png" id="47_degtb"]
+[ext_resource type="Texture2D" uid="uid://b4xoprk78466p" path="res://sprites/clocks/thermometer.png" id="48_1u6o8"]
+[ext_resource type="Texture2D" uid="uid://dht43wxui67bq" path="res://sprites/clocks/thermometer_pointer.png" id="49_5g51t"]
+[ext_resource type="Texture2D" uid="uid://bnn7xwihdlrwg" path="res://sprites/clocks/thermometer_sign.png" id="50_q6b2x"]
+[ext_resource type="Script" uid="uid://uq6lf8esncxk" path="res://scripts/hazards_manager.gd" id="51_nhs6b"]
+[ext_resource type="Script" uid="uid://b3tbanbqi5nfm" path="res://scripts/input_manager.gd" id="52_67cu6"]
+[ext_resource type="PackedScene" uid="uid://ccxrpkhjcdl0v" path="res://scenes/Key.tscn" id="53_2yf0q"]
+[ext_resource type="Texture2D" uid="uid://1asgaic68v1c" path="res://sprites/keys/atlas_keyboard.tres" id="54_pbncu"]
+[ext_resource type="Texture2D" uid="uid://cps5u2irji7lr" path="res://sprites/keys/teclado_pressed_sheet.png" id="55_k20xo"]
+[ext_resource type="Script" uid="uid://svnrqicukexp" path="res://scripts/key.gd" id="56_pxx10"]
+[ext_resource type="Texture2D" uid="uid://cuxx0dub0hjnx" path="res://sprites/shop/spacebar_anim/spacebaranim_1.png" id="57_pvavw"]
+[ext_resource type="Texture2D" uid="uid://bxh4eotjkl700" path="res://sprites/shop/spacebar_anim/spacebaranim_2.png" id="58_jupcq"]
+[ext_resource type="Texture2D" uid="uid://dufeywc6ms3qf" path="res://sprites/shop/spacebar_anim/spacebaranim_3.png" id="59_uueyp"]
+[ext_resource type="Texture2D" uid="uid://sw1nhafm0c8p" path="res://sprites/shop/spacebar_anim/spacebaranim_4.png" id="60_xfaeu"]
+[ext_resource type="Texture2D" uid="uid://5udgqm6m6mjb" path="res://sprites/shop/spacebar_anim/spacebaranim_5.png" id="61_ay0el"]
+[ext_resource type="Texture2D" uid="uid://fl0huwmaho30" path="res://sprites/shop/spacebar_anim/spacebaranim_6.png" id="62_rfauy"]
+[ext_resource type="Texture2D" uid="uid://bpl8h507hd4l5" path="res://sprites/shop/spacebar_anim/spacebaranim_7.png" id="63_ymbis"]
+[ext_resource type="Texture2D" uid="uid://dxbkf6f4erv52" path="res://sprites/shop/spacebar_anim/spacebaranim_8.png" id="64_u7qqb"]
+[ext_resource type="Texture2D" uid="uid://c2p0igwmtr0md" path="res://sprites/shop/spacebar_anim/spacebaranim_9.png" id="65_7dy3j"]
+[ext_resource type="Texture2D" uid="uid://81xvrvwxwo5v" path="res://sprites/shop/spacebar_anim/spacebaranim_10.png" id="66_obqf7"]
+[ext_resource type="Texture2D" uid="uid://c8uilerowbt5b" path="res://sprites/shop/spacebar_anim/spacebaranim_11.png" id="67_bkfqd"]
+[ext_resource type="Texture2D" uid="uid://dvr4pljss4e82" path="res://sprites/shop/spacebar_anim/spacebaranim_12.png" id="68_1ys2c"]
+[ext_resource type="Texture2D" uid="uid://ci4ljglec1fdg" path="res://sprites/shop/spacebar_anim/spacebaranim_13.png" id="69_lpxug"]
+[ext_resource type="Texture2D" uid="uid://dys3cabwbiv5x" path="res://sprites/shop/spacebar_anim/spacebaranim_14.png" id="70_6s40f"]
+[ext_resource type="Texture2D" uid="uid://tcqlbwg6oxbo" path="res://sprites/shop/spacebar_anim/spacebaranim_15.png" id="71_4ump1"]
+[ext_resource type="Texture2D" uid="uid://bgf5tm7g27alm" path="res://sprites/shop/spacebar_anim/spacebaranim_16.png" id="72_14n70"]
+[ext_resource type="Texture2D" uid="uid://3v6buhwxulld" path="res://sprites/shop/spacebar_anim/spacebaranim_17.png" id="73_m0h1f"]
+[ext_resource type="Texture2D" uid="uid://cj4hjlvqcx5mg" path="res://sprites/shop/spacebar_anim/spacebaranim_18.png" id="74_1nctw"]
+[ext_resource type="Texture2D" uid="uid://drtnvsqd13v" path="res://sprites/shop/spacebar_anim/spacebaranim_19.png" id="75_2kyi4"]
+[ext_resource type="Texture2D" uid="uid://cgdtwvojlmjfv" path="res://sprites/shop/spacebar_anim/spacebaranim_20.png" id="76_0nan2"]
+[ext_resource type="Texture2D" uid="uid://0cts08sgjfa0" path="res://sprites/shop/spacebar_anim/spacebaranim_21.png" id="77_jxx81"]
+[ext_resource type="Texture2D" uid="uid://dia37av7b8my6" path="res://sprites/shop/spacebar_anim/spacebaranim_22.png" id="78_wjmkw"]
+[ext_resource type="Texture2D" uid="uid://djwhreg2a0ck5" path="res://sprites/shop/spacebar_anim/spacebaranim_23.png" id="79_aqk7e"]
+[ext_resource type="Texture2D" uid="uid://dwqiecwssug4x" path="res://sprites/shop/spacebar_anim/spacebaranim_24.png" id="80_jikay"]
+[ext_resource type="Texture2D" uid="uid://byt65oq5axejv" path="res://sprites/shop/spacebar_anim/spacebaranim_25.png" id="81_ykjqa"]
+[ext_resource type="Texture2D" uid="uid://voosj376a0l" path="res://sprites/shop/spacebar_anim/spacebaranim_26.png" id="82_c3kg6"]
+[ext_resource type="Texture2D" uid="uid://pg7f1p66tjv7" path="res://sprites/shop/spacebar_anim/spacebaranim_27.png" id="83_8dd60"]
+[ext_resource type="Texture2D" uid="uid://dwsgmi40ynydg" path="res://sprites/shop/spacebar_anim/spacebaranim_28.png" id="84_01wtt"]
+[ext_resource type="Texture2D" uid="uid://br8kptpi64cdk" path="res://sprites/shop/spacebar_anim/spacebaranim_29.png" id="85_cb8lu"]
+[ext_resource type="Texture2D" uid="uid://ckbhcivsksdbp" path="res://sprites/shop/spacebar_anim/spacebaranim_30.png" id="86_ymwv2"]
+[ext_resource type="Texture2D" uid="uid://xct6edt00l0l" path="res://sprites/shop/spacebar_anim/spacebaranim_31.png" id="87_bhnod"]
+[ext_resource type="Texture2D" uid="uid://bx1kco7qwykfq" path="res://sprites/shop/spacebar_anim/spacebaranim_32.png" id="88_dx17y"]
+[ext_resource type="Script" uid="uid://bi65x352a2qtg" path="res://scripts/shop.gd" id="89_ybjwc"]
+[ext_resource type="PackedScene" uid="uid://cv43ssjumg4ux" path="res://scenes/ShopCard.tscn" id="90_s2xp0"]
+[ext_resource type="Shader" uid="uid://dylkpxd2rh0wc" path="res://Blur.gdshader" id="90_xb0yj"]
+[ext_resource type="Texture2D" uid="uid://ctftlv7obqgsu" path="res://sprites/shop/bg_1.png" id="91_7qg07"]
+[ext_resource type="Script" uid="uid://dwlchhyk1u244" path="res://scripts/item_shop.gd" id="91_bbgcf"]
+[ext_resource type="Resource" uid="uid://pfjwrmqfap5m" path="res://items/screwdriver.tres" id="92_mq5gf"]
+[ext_resource type="Texture2D" uid="uid://cq2b22xcp0uji" path="res://sprites/shop/bg_2.png" id="92_stnuj"]
+[ext_resource type="Resource" uid="uid://ds5r01j22e8nm" path="res://items/clock_freeze.tres" id="93_08so7"]
+[ext_resource type="Shader" uid="uid://co43wq4vrd8w3" path="res://Glitch.gdshader" id="93_am1eb"]
+[ext_resource type="Resource" uid="uid://blt8nsywvu844" path="res://items/auto_key.tres" id="94_nvhr2"]
+[ext_resource type="Texture2D" uid="uid://gsivsnihvxpi" path="res://sprites/shop/monitor.png" id="94_u2frk"]
+[ext_resource type="Resource" uid="uid://cuq0gwk3an7ad" path="res://items/5th_gear.tres" id="95_bbgcf"]
+[ext_resource type="Animation" uid="uid://6hd4qk6obp3o" path="res://animations/open.res" id="95_wyf34"]
+[ext_resource type="Resource" uid="uid://cewypay7tq3xb" path="res://items/ad_blocker.tres" id="96_kli18"]
+[ext_resource type="Resource" uid="uid://ngp7tqr8fjn8" path="res://items/overclock.tres" id="97_8yemh"]
+[ext_resource type="Resource" uid="uid://b6amtdrghi6s6" path="res://items/steel_keys.tres" id="98_nosxs"]
+[ext_resource type="Resource" uid="uid://dnlsgjp1mp4hw" path="res://items/turbo_enter.tres" id="99_ymn27"]
+[ext_resource type="Texture2D" uid="uid://bwih4hqmka71g" path="res://sprites/shop/card_border.png" id="101_mq5gf"]
+[ext_resource type="Texture2D" uid="uid://cvl13a8d6gx6d" path="res://sprites/shop/bg_3.png" id="106_8yemh"]
+
+[sub_resource type="Gradient" id="Gradient_n2ugt"]
+offsets = PackedFloat32Array(0, 0.9819277, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_aiy02"]
+gradient = SubResource("Gradient_n2ugt")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="Gradient" id="Gradient_n24vg"]
+offsets = PackedFloat32Array(0, 0.9819277, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_ym08v"]
+gradient = SubResource("Gradient_n24vg")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="LabelSettings" id="LabelSettings_ym08v"]
+font_size = 35
+font_color = Color(0, 1, 0.32156864, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4q8tf"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(2417, 787, 365, 223)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lua15"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(299, 5, 178, 141)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_n2ugt"]
+polygon = PackedVector2Array(-5, -78, -9, -77, -16, -77, -16, -74, -18, -76, -19, -76, -32, -69, -32, -68, -34, -70, -35, -70, -51, -59, -54, -59, -56, -53, -56, -52, -61, -50, -63, -50, -71, -41, -72, -41, -84, -17, -85, -17, -88, 14, -89, 14, -87, 29, -87, 30, -74, 47, -74, 49, -65, 55, -65, 56, -51, 62, -49, 62, -46, 66, -46, 67, -44, 65, -43, 65, -42, 66, -42, 69, -32, 73, -32, 74, -10, 77, -10, 79, 0, 79, 18, 73, 19, 73, 24, 68, 24, 66, 39, 60, 42, 60, 43, 57, 46, 57, 45, 54, 45, 53, 51, 49, 54, 49, 63, 38, 64, 38, 79, 12, 80, 12, 84, -2, 84, -7, 87, -7, 88, -11, 89, -11, 89, -14, 86, -14, 89, -18, 89, -20, 85, -27, 85, -29, 78, -35, 78, -38, 65, -47, 64, -47, 59, -55, 59, -57, 52, -63, 52, -64, 36, -71, 36, -72, 33, -68, 32, -68, 31, -71, 31, -72, 24, -74, 24, -75, 21, -71, 19, -71, 19, -76, -5, -79)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t88pq"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(564, 39, 176, 134)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qirsl"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(566, 26, 167, 124)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_n24vg"]
+polygon = PackedVector2Array(53, -66, -13, -64, -13, -63, -30, -65, -33, -65, -42, -63, -45, -63, -51, -57, -53, -57, -63, -32, -64, -32, -62, -26, -62, -25, -67, -21, -68, -21, -70, -15, -71, -15, -76, 4, -77, 4, -86, 51, -88, 51, -83, 56, -83, 58, -78, 59, -78, 60, -44, 64, -44, 65, -32, 63, -29, 63, 7, 67, 8, 67, 12, 64, 13, 64, 14, 65, 14, 67, 31, 67, 34, 67, 38, 66, 40, 66, 49, 58, 51, 58, 72, 13, 73, 13, 87, -34, 88, -34, 84, -46, 84, -47, 67, -56, 64, -56, 62, -62, 62, -64, 53, -67)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r0x5m"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(821, 35, 177, 138)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pnh27"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(823, 22, 167, 122)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_ym08v"]
+polygon = PackedVector2Array(12.5, -68, -23.5, -67, -34.5, -67, -39.5, -64, -39.5, -62, -46.5, -62, -48.5, -62, -48.5, -56, -48.5, -55, -51.5, -53, -52.5, -53, -56.5, -42, -57.5, -42, -83.5, 35, -84.5, 35, -87.5, 56, -88.5, 56, -86.5, 63, -86.5, 64, -66.5, 66, -66.5, 67, -54.5, 67, -54.5, 64, -53.5, 64, -53.5, 67, -31.5, 67, -31.5, 68, 3.5, 66, 3.5, 65, 7.5, 67, 7.5, 68, 36.5, 68, 39.5, 68, 43.5, 65, 43.5, 64, 44.5, 64, 44.5, 68, 58.5, 67, 60.5, 67, 73.5, 25, 74.5, 25, 78.5, 5, 79.5, 5, 77.5, 2, 77.5, 1, 80.5, 1, 80.5, -7, 80.5, -9, 82.5, -11, 83.5, -11, 86.5, -26, 87.5, -26, 88.5, -43, 88.5, -44, 85.5, -45, 85.5, -47, 88.5, -50, 88.5, -51, 75.5, -59, 75.5, -60, 68.5, -59, 67.5, -59, 67.5, -62, 59.5, -63, 57.5, -63, 57.5, -67, 54.5, -67, 54.5, -68, 48.5, -68, 46.5, -68, 45.5, -65, 44.5, -65, 43.5, -67, 43.5, -68, 39.5, -68, 39.5, -69, 12.5, -69)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k143y"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1048, 32, 158, 138)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yw735"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1050, 20, 147, 127)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_8ekww"]
+polygon = PackedVector2Array(35, -68, 30, -67, 30, -65, 28, -65, 28, -68, -12, -67, -12, -65, -19, -67, -22, -67, -51, -62, -52, -62, -61, -27, -62, -27, -62, -23, -59, -23, -59, -21, -62, -21, -64, -16, -65, -16, -68, 4, -69, 4, -67, 7, -67, 8, -69, 9, -70, 9, -71, 17, -72, 17, -73, 23, -73, 24, -70, 24, -70, 26, -73, 28, -74, 28, -78, 63, -79, 63, -72, 66, -72, 67, -49, 68, -49, 69, 1, 67, 1, 66, 4, 67, 4, 69, 38, 69, 43, 69, 50, 64, 50, 63, 54, 64, 55, 64, 67, 6, 68, 6, 67, 5, 67, 2, 64, 2, 64, 1, 67, -1, 69, -1, 74, -29, 75, -29, 73, -35, 73, -36, 76, -36, 76, -42, 76, -43, 79, -44, 79, -49, 57, -61, 53, -61, 54, -64, 54, -65, 51, -67, 51, -68, 49, -66, 48, -66, 45, -68, 45, -69, 35, -69)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3mrqo"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1284, 40, 166, 129)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gvv74"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1286, 28, 151, 115)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_dwhu0"]
+polygon = PackedVector2Array(33, -63.5, 7, -61.5, 7, -60.5, 6, -60.5, 6, -63.5, -14, -62.5, -14, -60.5, -18, -62.5, -22, -62.5, -27, -60.5, -27, -59.5, -30, -61.5, -35, -61.5, -37, -58.5, -37, -57.5, -41, -60.5, -41, -61.5, -52, -60.5, -52, -57.5, -55, -59.5, -56, -59.5, -64, -34.5, -65, -34.5, -64, -30.5, -64, -29.5, -68, -18.5, -69, -18.5, -75, 13.5, -76, 13.5, -74, 14.5, -74, 15.5, -77, 21.5, -78, 21.5, -81, 38.5, -82, 38.5, -81, 39.5, -81, 42.5, -78, 42.5, -78, 43.5, -82, 45.5, -83, 45.5, -83, 52.5, -79, 55.5, -79, 59.5, -65, 62.5, -65, 63.5, -34, 64.5, -32, 64.5, -28, 61.5, -26, 61.5, -20, 63.5, -20, 64.5, 21, 64.5, 26, 64.5, 30, 60.5, 30, 59.5, 34, 63.5, 34, 64.5, 56, 62.5, 58, 62.5, 59, 57.5, 62, 57.5, 70, 20.5, 71, 20.5, 77, -24.5, 78, -24.5, 77, -34.5, 77, -35.5, 83, -42.5, 83, -44.5, 80, -46.5, 79, -46.5, 79, -50.5, 79, -52.5, 62, -60.5, 62, -61.5, 33, -64.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_joorw"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1533, 32, 159, 145)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3l0qi"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1542, 20, 142, 131)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_nojon"]
+polygon = PackedVector2Array(40.5, -71.5, -31.5, -66.5, -31.5, -63.5, -43.5, -65.5, -44.5, -65.5, -59.5, -46.5, -60.5, -46.5, -58.5, -43.5, -58.5, -42.5, -60.5, -41.5, -63.5, -41.5, -67.5, -35.5, -68.5, -35.5, -69.5, -30.5, -69.5, -28.5, -66.5, -27.5, -66.5, -26.5, -68.5, -25.5, -70.5, -25.5, -72.5, -10.5, -73.5, -10.5, -75.5, 2.5, -75.5, 8.5, -72.5, 8.5, -72.5, 9.5, -73.5, 10.5, -76.5, 10.5, -78.5, 39.5, -79.5, 39.5, -78.5, 59.5, -78.5, 62.5, -73.5, 65.5, -73.5, 67.5, -64.5, 68.5, -64.5, 69.5, -58.5, 67.5, -57.5, 67.5, -46.5, 71.5, -38.5, 71.5, -37.5, 68.5, -36.5, 68.5, -27.5, 72.5, -25.5, 72.5, -20.5, 66.5, -19.5, 66.5, -20.5, 68.5, -20.5, 70.5, -15.5, 71.5, -15.5, 72.5, 15.5, 71.5, 15.5, 69.5, 18.5, 70.5, 18.5, 72.5, 25.5, 72.5, 28.5, 72.5, 32.5, 69.5, 32.5, 68.5, 39.5, 71.5, 39.5, 72.5, 52.5, 72.5, 54.5, 72.5, 57.5, 70.5, 60.5, 70.5, 64.5, 64.5, 69.5, 64.5, 72.5, 56.5, 73.5, 56.5, 74.5, 42.5, 75.5, 42.5, 79.5, -36.5, 79.5, -43.5, 77.5, -48.5, 77.5, -49.5, 59.5, -60.5, 55.5, -60.5, 53.5, -64.5, 51.5, -64.5, 53.5, -67.5, 54.5, -67.5, 51.5, -70.5, 51.5, -71.5, 40.5, -72.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sb48q"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1707, 36, 161, 145)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eycq6"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1721, 24, 129, 130)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_pc5hm"]
+polygon = PackedVector2Array(5.5, -71.5, -26.5, -71.5, -27.5, -71.5, -30.5, -69.5, -30.5, -67.5, -33.5, -67.5, -33.5, -70.5, -50.5, -67.5, -54.5, -67.5, -61.5, -59.5, -61.5, -55.5, -70.5, -50.5, -71.5, -50.5, -69.5, -47.5, -69.5, -46.5, -72.5, -44.5, -73.5, -44.5, -75.5, -18.5, -76.5, -18.5, -77.5, -4.5, -77.5, 4.5, -74.5, 5.5, -74.5, 6.5, -75.5, 7.5, -77.5, 7.5, -77.5, 11.5, -78.5, 11.5, -76.5, 25.5, -76.5, 26.5, -77.5, 27.5, -79.5, 27.5, -79.5, 50.5, -80.5, 50.5, -79.5, 53.5, -79.5, 55.5, -75.5, 56.5, -74.5, 56.5, -74.5, 64.5, -74.5, 66.5, -71.5, 65.5, -71.5, 68.5, -45.5, 71.5, -45.5, 72.5, -34.5, 70.5, -34.5, 69.5, -29.5, 69.5, -29.5, 72.5, 6.5, 72.5, 8.5, 72.5, 14.5, 68.5, 14.5, 67.5, 16.5, 70.5, 16.5, 72.5, 21.5, 71.5, 21.5, 68.5, 26.5, 71.5, 26.5, 72.5, 61.5, 71.5, 62.5, 71.5, 65.5, 67.5, 65.5, 64.5, 72.5, 61.5, 75.5, 61.5, 75.5, -29.5, 75.5, -30.5, 76.5, -34.5, 76.5, -35.5, 80.5, -37.5, 80.5, -40.5, 73.5, -48.5, 73.5, -49.5, 68.5, -49.5, 67.5, -49.5, 69.5, -52.5, 69.5, -54.5, 64.5, -58.5, 64.5, -60.5, 48.5, -71.5, 48.5, -72.5, 5.5, -72.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2vekm"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1928, 35, 172, 153)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m68t5"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1940, 23, 145, 139)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_dgxei"]
+polygon = PackedVector2Array(-56, -74.5, -61, -72.5, -63, -72.5, -64, -71.5, -64, -67.5, -65, -68.5, -66, -68.5, -71, -61.5, -72, -61.5, -70, -59.5, -70, -58.5, -72, -57.5, -74, -57.5, -76, -52.5, -77, -52.5, -75, -47.5, -75, -46.5, -77, -45.5, -80, -45.5, -82, -39.5, -83, -39.5, -86, 50.5, -86, 52.5, -84, 61.5, -84, 62.5, -80, 66.5, -80, 67.5, -74, 70.5, -74, 71.5, -50, 74.5, -50, 75.5, -47, 73.5, -47, 72.5, -40, 74.5, -40, 75.5, -17, 74.5, -17, 72.5, -8, 75.5, -8, 76.5, 6, 74.5, 6, 73.5, 7, 73.5, 7, 76.5, 36, 73.5, 36, 72.5, 57, 74.5, 58, 74.5, 58, 73.5, 66, 73.5, 68, 70.5, 68, 69.5, 82, 70.5, 84, 70.5, 85, 52.5, 86, 52.5, 86, 29.5, 83, 29.5, 85, 27.5, 86, 27.5, 84, -21.5, 82, -21.5, 82, -33.5, 82, -36.5, 85, -39.5, 85, -44.5, 80, -51.5, 80, -52.5, 62, -65.5, 60, -65.5, 56, -72.5, 56, -73.5, 52, -73.5, 52, -74.5, -32, -73.5, -33, -73.5, -42, -71.5, -47, -71.5, -48, -68.5, -52, -68.5, -51, -73.5, -51, -74.5, -56, -76.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yx171"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(2154, 34, 157, 154)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f2b8v"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(2161, 22, 142, 142)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_7edvx"]
+polygon = PackedVector2Array(-19.5, -76, -37.5, -75, -44.5, -75, -50.5, -72, -52.5, -72, -65.5, -58, -65.5, -54, -67.5, -55, -68.5, -55, -77.5, -44, -78.5, -44, -77.5, 23, -77.5, 24, -73.5, 61, -73.5, 65, -70.5, 67, -70.5, 69, -57.5, 73, -57.5, 74, -51.5, 72, -50.5, 72, -50.5, 75, -37.5, 75, -37.5, 72, -36.5, 72, -36.5, 75, -32.5, 75, -32.5, 76, 3.5, 76, 3.5, 77, 66.5, 76, 66.5, 74, 67.5, 76, 75.5, 76, 77.5, 69, 78.5, 69, 67.5, -28, 66.5, -28, 71.5, -37, 71.5, -38, 63.5, -50, 63.5, -52, 54.5, -60, 53.5, -60, 55.5, -63, 56.5, -63, 54.5, -66, 54.5, -68, 46.5, -72, 46.5, -73, 41.5, -71, 40.5, -71, 37.5, -73, 37.5, -74, 5.5, -75, 5.5, -76, -2.5, -76, -8.5, -76, -9.5, -73, -10.5, -73, -12.5, -75, -12.5, -77, -19.5, -77)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yhmtn"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(2365, 41, 172, 148)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bnith"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(2370, 29, 157, 136)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_w61tf"]
+polygon = PackedVector2Array(-52, -73, -80, -47, -83, -47, -85, -39, -86, -39, -78, 55, -78, 58, -74, 64, -74, 65, -62, 70, -62, 72, -43, 73, -43, 74, -37, 72, -37, 71, 6, 73, 8, 73, 31, 70, 31, 69, 32, 69, 32, 72, 37, 72, 37, 68, 40, 71, 40, 72, 53, 72, 54, 72, 61, 70, 74, 70, 82, 63, 84, 63, 85, 59, 86, 59, 78, 19, 74, 19, 74, 8, 74, 3, 70, 1, 69, 1, 70, -7, 70, -12, 66, -19, 64, -19, 66, -26, 66, -27, 53, -59, 52, -59, 54, -60, 54, -64, 50, -64, 51, -66, 51, -69, 8, -72, 8, -73, -2, -73, -11, -73, -12, -70, -13, -70, -15, -72, -15, -73, -31, -73, -31, -74, -44, -71, -45, -71, -52, -74)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gwjdr"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(2582, 41, 166, 146)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qbkdk"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(2586, 29, 162, 134)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_a8bb1"]
+polygon = PackedVector2Array(-7, -72, -13, -72, -20, -72, -24, -68, -24, -67, -25, -67, -25, -71, -33, -68, -33, -67, -49, -70, -53, -70, -72, -59, -74, -59, -81, -50, -82, -50, -82, -11, -82, -10, -76, 23, -76, 28, -73, 29, -72, 29, -74, 34, -75, 34, -73, 49, -73, 50, -71, 53, -68, 53, -70, 55, -70, 58, -68, 60, -66, 60, -67, 62, -67, 64, -57, 68, -57, 69, -51, 67, -50, 67, -49, 69, -49, 70, -43, 70, -43, 71, -41, 68, -41, 67, -36, 70, -36, 71, -27, 71, -5, 71, -4, 67, -3, 67, -2, 70, -2, 71, 67, 73, 68, 73, 74, 69, 76, 69, 77, 65, 80, 65, 81, 57, 83, 57, 78, 24, 76, 24, 77, 16, 74, 16, 75, 7, 75, 5, 74, 3, 72, 3, 71, -13, 71, -15, 69, -17, 68, -17, 70, -19, 70, -20, 61, -54, 60, -54, 61, -66, 61, -68, 54, -71, 48, -71, 47, -67, 45, -67, 43, -71, 43, -72, 20, -73, 17, -73, 14, -70, 12, -70, -7, -73)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lvtmh"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(2803, 41, 174, 145)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0o760"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(2811, 29, 162, 135)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yyih5"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(3023, 42, 186, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jofrc"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(3030, 30, 179, 134)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qjyg3"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(3279, 12, 347, 170)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y0hep"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(3285, 0, 341, 166)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_elkpi"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(224, 169, 304, 171)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nf2s5"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(224, 157, 291, 158)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_455of"]
+polygon = PackedVector2Array(73, -84.5, 59, -82.5, 59, -81.5, 56, -83.5, 56, -84.5, 1, -82.5, 1, -79.5, -1, -82.5, -1, -83.5, -36, -82.5, -36, -80.5, -40, -81.5, -40, -83.5, -55, -83.5, -56, -83.5, -60, -81.5, -60, -80.5, -77, -80.5, -77, -75.5, -83, -79.5, -84, -79.5, -100, -74.5, -102, -74.5, -116, -64.5, -118, -64.5, -133, -45.5, -134, -45.5, -141, -28.5, -142, -28.5, -151, 5.5, -152, 5.5, -149, 35.5, -146, 35.5, -148, 41.5, -148, 42.5, -135, 66.5, -133, 66.5, -135, 71.5, -135, 73.5, -128, 77.5, -128, 78.5, -111, 80.5, -107, 80.5, -103, 78.5, -103, 77.5, -96, 78.5, -92, 78.5, -92, 75.5, -91, 75.5, -87, 78.5, -87, 79.5, -64, 81.5, -63, 81.5, -62, 78.5, -61, 78.5, -59, 80.5, -59, 81.5, -51, 81.5, -51, 82.5, -44, 79.5, -42, 79.5, -41, 81.5, -41, 82.5, -37, 82.5, -37, 83.5, -18, 83.5, -17, 80.5, -16, 80.5, -14, 83.5, -14, 84.5, 21, 84.5, 31, 84.5, 33, 80.5, 35, 80.5, 37, 84.5, 37, 85.5, 92, 81.5, 92, 79.5, 96, 82.5, 98, 82.5, 113, 69.5, 114, 69.5, 113, 66.5, 113, 65.5, 115, 66.5, 116, 66.5, 118, 57.5, 119, 57.5, 116, 48.5, 116, 47.5, 120, 48.5, 122, 48.5, 135, 14.5, 136, 14.5, 145, -31.5, 145, -34.5, 150, -44.5, 151, -44.5, 151, -51.5, 151, -58.5, 145, -66.5, 145, -69.5, 138, -74.5, 138, -75.5, 116, -83.5, 116, -84.5, 92, -82.5, 91, -82.5, 91, -85.5, 87, -85.5, 81, -82.5, 80, -82.5, 79, -84.5, 79, -85.5, 73, -85.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0yprl"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(587, 198, 182, 154)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1nt2q"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(587, 186, 182, 154)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_a8kki"]
+polygon = PackedVector2Array(-2, -76, -29, -72, -33, -72, -35, -67, -35, -66, -38, -70, -38, -71, -47, -67, -48, -67, -70, -48, -71, -48, -70, -46, -70, -43, -74, -41, -76, -41, -75, -39, -75, -38, -79, -34, -80, -34, -90, 12, -91, 12, -89, 34, -89, 40, -78, 56, -78, 58, -65, 68, -65, 71, -41, 76, -41, 77, -20, 75, -20, 74, -12, 76, -10, 76, 11, 73, 11, 69, 14, 71, 14, 72, 21, 71, 22, 71, 34, 65, 34, 63, 38, 64, 39, 64, 49, 58, 53, 58, 65, 48, 68, 48, 67, 47, 67, 46, 75, 40, 75, 35, 80, 32, 82, 32, 87, 15, 88, 15, 90, -4, 91, -4, 90, -17, 90, -24, 87, -27, 87, -32, 84, -32, 84, -37, 76, -49, 76, -51, 70, -55, 70, -56, 39, -71, 39, -72, 31, -72, 31, -75, 13, -77, 12, -77, 5, -74, 3, -74, 2, -76, 2, -77, -2, -77)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wuoie"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(866, 189, 181, 147)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nsg7d"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(866, 177, 181, 124)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_6avb6"]
+polygon = PackedVector2Array(5.5, -72.5, 2.5, -72.5, 3.5, -71.5, 3.5, -68.5, 2.5, -69.5, 0.5, -69.5, -1.5, -66.5, -3.5, -66.5, -52.5, -14.5, -53.5, -14.5, -56.5, -7.5, -56.5, -5.5, -60.5, -5.5, -65.5, 1.5, -66.5, 1.5, -83.5, 28.5, -85.5, 28.5, -89.5, 42.5, -90.5, 42.5, -83.5, 62.5, -83.5, 65.5, -76.5, 67.5, -76.5, 68.5, -63.5, 67.5, -60.5, 67.5, -47.5, 70.5, -40.5, 70.5, -39.5, 67.5, -38.5, 67.5, -38.5, 70.5, -5.5, 69.5, -4.5, 69.5, -3.5, 71.5, -3.5, 72.5, 3.5, 72.5, 3.5, 73.5, 29.5, 71.5, 29.5, 70.5, 31.5, 70.5, 31.5, 73.5, 75.5, 73.5, 78.5, 73.5, 87.5, 69.5, 88.5, 69.5, 90.5, 65.5, 90.5, 59.5, 88.5, 56.5, 86.5, 56.5, 85.5, 45.5, 85.5, 39.5, 90.5, 38.5, 90.5, 35.5, 87.5, 32.5, 84.5, 32.5, 84.5, 27.5, 78.5, 27.5, 70.5, 12.5, 68.5, 12.5, 70.5, 10.5, 70.5, 8.5, 66.5, 2.5, 66.5, -1.5, 52.5, -21.5, 51.5, -21.5, 52.5, -24.5, 52.5, -26.5, 44.5, -36.5, 44.5, -38.5, 40.5, -38.5, 38.5, -43.5, 38.5, -45.5, 13.5, -69.5, 13.5, -71.5, 8.5, -70.5, 7.5, -70.5, 5.5, -73.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bvhbk"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1111, 213, 171, 127)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ib0bs"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1111, 201, 171, 127)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_fxoop"]
+polygon = PackedVector2Array(-51.5, -62.5, -55.5, -60.5, -58.5, -60.5, -61.5, -54.5, -62.5, -54.5, -69.5, -16.5, -69.5, -13.5, -71.5, -13.5, -72.5, -13.5, -76.5, 4.5, -77.5, 4.5, -83.5, 47.5, -85.5, 47.5, -81.5, 56.5, -81.5, 59.5, -74.5, 57.5, -73.5, 57.5, -66.5, 62.5, -66.5, 63.5, -62.5, 63.5, -62.5, 60.5, -59.5, 62.5, -59.5, 63.5, -44.5, 61.5, -44.5, 60.5, -38.5, 63.5, -37.5, 63.5, 26.5, 58.5, 26.5, 57.5, 28.5, 58.5, 28.5, 60.5, 57.5, 59.5, 62.5, 59.5, 68.5, 46.5, 69.5, 46.5, 68.5, 35.5, 68.5, 34.5, 70.5, 31.5, 72.5, 31.5, 77.5, -3.5, 78.5, -3.5, 76.5, -9.5, 76.5, -10.5, 79.5, -10.5, 79.5, -14.5, 80.5, -14.5, 84.5, -46.5, 85.5, -46.5, 84.5, -50.5, 84.5, -58.5, 74.5, -61.5, 74.5, -62.5, -1.5, -60.5, -1.5, -59.5, -13.5, -61.5, -13.5, -58.5, -16.5, -59.5, -16.5, -61.5, -28.5, -59.5, -29.5, -59.5, -50.5, -62.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cpsxm"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1359, 212, 196, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lk38o"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1359, 200, 196, 124)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_3nchu"]
+polygon = PackedVector2Array(44, -61, 14, -61, 14, -58, 13, -58, 13, -61, -17, -61, -37, -61, -40, -58, -40, -57, -42, -58, -42, -61, -50, -59, -50, -57, -52, -60, -52, -61, -74, -59, -76, -59, -79, -53, -80, -53, -83, -35, -84, -35, -85, -16, -85, -15, -87, -12, -88, -12, -92, 21, -93, 21, -91, 23, -91, 24, -93, 27, -94, 27, -93, 33, -93, 35, -95, 38, -96, 38, -97, 50, -98, 50, -97, 56, -97, 59, -94, 60, -94, 62, -20, 62, -20, 59, -17, 61, -17, 62, 12, 60, 12, 59, 16, 61, 16, 62, 63, 60, 63, 59, 68, 61, 85, 61, 88, 57, 89, 57, 89, 51, 90, 51, 97, -53, 97, -55, 83, -61, 83, -62, 67, -61, 67, -59, 65, -60, 65, -62, 44, -62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hmewc"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1661, 212, 198, 123)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h42ht"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1661, 200, 198, 123)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_fexxs"]
+polygon = PackedVector2Array(-82, -59.5, -86, -59.5, -89, -48.5, -91, -48.5, -87, -47.5, -87, -45.5, -95, 32.5, -97, 32.5, -96, 49.5, -99, 49.5, -99, 56.5, -94, 60.5, -94, 61.5, -20, 60.5, -20, 58.5, -17, 60.5, -17, 61.5, -2, 59.5, -2, 58.5, 3, 60.5, 3, 61.5, 10, 60.5, 10, 58.5, 14, 60.5, 14, 61.5, 15, 61.5, 15, 58.5, 18, 59.5, 18, 61.5, 59, 59.5, 59, 57.5, 61, 58.5, 61, 60.5, 81, 59.5, 86, 59.5, 93, 48.5, 95, 48.5, 97, -26.5, 98, -26.5, 96, -50.5, 96, -55.5, 93, -58.5, 93, -59.5, 87, -60.5, 87, -61.5, 32, -59.5, 32, -58.5, 30, -59.5, 30, -61.5, 14, -59.5, 14, -58.5, 11, -60.5, 11, -61.5, -82, -61.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ged1"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1936, 211, 180, 123)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qldve"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1936, 199, 180, 123)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_72s1t"]
+polygon = PackedVector2Array(34, -60.5, -72, -60.5, -77, -60.5, -79, -57.5, -82, -57.5, -85, -49.5, -86, -49.5, -83, -45.5, -83, -44.5, -85, -35.5, -86, -35.5, -88, 6.5, -88, 8.5, -85, 9.5, -85, 10.5, -87, 12.5, -88, 12.5, -89, 44.5, -90, 44.5, -90, 52.5, -83, 60.5, -83, 61.5, -47, 61.5, -47, 58.5, -39, 60.5, -39, 61.5, -29, 59.5, -29, 58.5, 77, 60.5, 80, 60.5, 86, 54.5, 90, 54.5, 88, 4.5, 86, 4.5, 87, 0.5, 89, 0.5, 86, -51.5, 86, -55.5, 77, -60.5, 77, -61.5, 63, -59.5, 63, -58.5, 59, -60.5, 59, -61.5, 48, -60.5, 48, -58.5, 34, -61.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0mevm"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(2186, 211, 174, 122)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mw122"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(2186, 199, 174, 122)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_rhknm"]
+polygon = PackedVector2Array(-73, -60, -80, -60, -83, -55, -87, -55, -85, 20, -85, 31, -81, 45, -80, 45, -82, 48, -82, 55, -78, 60, -78, 61, 9, 59, 9, 57, 11, 59, 11, 60, 66, 59, 66, 56, 70, 58, 70, 60, 77, 60, 78, 60, 84, 53, 85, 53, 85, 35, 81, 35, 80, 35, 83, 32, 83, 27, 79, 8, 77, 8, 79, 6, 80, 6, 77, -4, 75, -4, 78, -5, 78, -11, 77, -11, 77, -17, 74, -18, 74, -19, 77, -19, 77, -20, 70, -46, 70, -53, 66, -57, 66, -58, 50, -60, 50, -61, -73, -61)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bisgb"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(2432, 210, 197, 122)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0gry0"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(2432, 198, 197, 122)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_kfbds"]
+polygon = PackedVector2Array(-76.5, -60, -79.5, -60, -89.5, -60, -95.5, -57, -98.5, -57, -96.5, -34, -96.5, -24, -95.5, -19, -93.5, -19, -94.5, -9, -94.5, -8, -92.5, -2, -91.5, -2, -85.5, 49, -85.5, 50, -83.5, 53, -83.5, 55, -76.5, 59, -76.5, 61, -61.5, 60, -61.5, 58, 3.5, 60, 3.5, 56, 5.5, 56, 5.5, 60, 42.5, 59, 42.5, 57, 44.5, 57, 44.5, 60, 54.5, 59, 54.5, 57, 57.5, 59, 57.5, 60, 67.5, 59, 67.5, 56, 69.5, 58, 69.5, 59, 78.5, 60, 79.5, 60, 87.5, 58, 87.5, 57, 88.5, 59, 91.5, 59, 89.5, 57, 89.5, 55, 95.5, 53, 97.5, 53, 97.5, 49, 98.5, 49, 95.5, 36, 91.5, 36, 93.5, 30, 93.5, 29, 89.5, 15, 87.5, 15, 89.5, 13, 89.5, 11, 86.5, 4, 86.5, -2, 73.5, -45, 73.5, -51, 69.5, -56, 69.5, -57, 66.5, -55, 64.5, -55, 63.5, -57, 63.5, -59, 59.5, -60, 59.5, -61, 45.5, -60, 45.5, -58, 40.5, -60, 40.5, -61, 31.5, -59, 31.5, -58, -8.5, -60, -8.5, -57, -10.5, -60, -10.5, -61, -28.5, -59, -28.5, -57, -33.5, -59, -33.5, -60, -76.5, -61)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y5ctq"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(2690, 210, 204, 120)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4hhyl"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(2690, 198, 204, 120)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_xp5l2"]
+polygon = PackedVector2Array(-92, -59, -99, -55, -100, -55, -102, -48, -102, -46, -101, -45, -99, -45, -98, -37, -96, -37, -95, -26, -95, -20, -82, 29, -81, 29, -83, 32, -83, 34, -79, 48, -79, 50, -74, 56, -74, 57, -67, 58, -67, 60, -59, 58, -59, 57, -56, 59, -56, 60, 20, 58, 20, 57, 27, 60, 28, 60, 52, 57, 52, 56, 55, 58, 55, 59, 89, 59, 97, 59, 101, 52, 102, 52, 95, 23, 94, 23, 95, 17, 91, 17, 94, 16, 94, 13, 88, 1, 87, 1, 88, -7, 88, -8, 72, -56, 72, -57, 60, -59, 60, -60, 50, -58, 50, -57, 46, -59, 46, -60, -9, -60, -11, -60, -13, -56, -14, -56, -17, -59, -17, -60, -52, -60, -53, -60, -56, -56, -57, -56, -64, -59, -64, -60, -92, -60)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w7ht3"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(2966, 210, 214, 119)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hka0g"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(2966, 198, 214, 119)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_3p6c0"]
+polygon = PackedVector2Array(-93, -58.5, -100, -58.5, -107, -49.5, -107, -43.5, -105, -39.5, -104, -39.5, -105, -32.5, -102, -32.5, -103, -29.5, -103, -23.5, -94, 9.5, -94, 13.5, -90, 17.5, -89, 17.5, -92, 19.5, -92, 20.5, -85, 46.5, -85, 47.5, -78, 57.5, -78, 58.5, 106, 56.5, 107, 56.5, 107, 53.5, 107, 49.5, 101, 37.5, 100, 37.5, 78, -27.5, 78, -31.5, 70, -51.5, 70, -52.5, 64, -57.5, 64, -58.5, 6, -59.5, -6, -59.5, -6, -55.5, -8, -55.5, -10, -58.5, -10, -59.5, -22, -59.5, -41, -59.5, -42, -55.5, -44, -55.5, -45, -56.5, -45, -59.5, -93, -59.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8ktx7"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(3241, 210, 208, 119)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_841o8"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(3241, 198, 208, 119)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_1kkci"]
+polygon = PackedVector2Array(52, -58.5, 11, -57.5, 11, -54.5, 9, -55.5, 9, -58.5, 3, -57.5, 3, -55.5, 2, -55.5, 2, -58.5, -69, -56.5, -69, -54.5, -70, -54.5, -70, -58.5, -97, -58.5, -98, -58.5, -100, -54.5, -102, -54.5, -103, -44.5, -104, -44.5, -97, -33.5, -96, -33.5, -98, -32.5, -98, -30.5, -92, -15.5, -92, -11.5, -68, 50.5, -68, 53.5, -64, 56.5, -64, 57.5, -45, 58.5, -13, 58.5, -12, 55.5, -11, 55.5, -10, 57.5, -10, 58.5, 0, 58.5, 4, 58.5, 7, 55.5, 7, 54.5, 10, 55.5, 10, 58.5, 23, 57.5, 23, 55.5, 25, 56.5, 25, 58.5, 52, 57.5, 52, 55.5, 56, 57.5, 56, 58.5, 82, 56.5, 82, 54.5, 84, 56.5, 84, 57.5, 94, 57.5, 99, 57.5, 99, 56.5, 102, 56.5, 102, 51.5, 103, 51.5, 102, 41.5, 102, 37.5, 87, -0.5, 85, -0.5, 87, -2.5, 87, -5.5, 82, -17.5, 78, -17.5, 81, -19.5, 81, -21.5, 76, -33.5, 73, -33.5, 74, -36.5, 74, -39.5, 71, -44.5, 71, -47.5, 65, -55.5, 65, -57.5, 52, -59.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w2501"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(3531, 194, 179, 117)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t3jqj"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(3531, 182, 179, 117)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_dawtf"]
+polygon = PackedVector2Array(-75.5, -57.5, -85.5, -54.5, -87.5, -54.5, -87.5, -43.5, -87.5, -41.5, -77.5, -20.5, -76.5, -20.5, -75.5, -10.5, -75.5, -7.5, -71.5, -3.5, -69.5, -3.5, -71.5, 0.5, -71.5, 4.5, -55.5, 44.5, -55.5, 49.5, -49.5, 55.5, -49.5, 56.5, 52.5, 58.5, 53.5, 58.5, 69.5, 57.5, 69.5, 55.5, 77.5, 57.5, 80.5, 57.5, 80.5, 54.5, 81.5, 55.5, 84.5, 55.5, 88.5, 51.5, 89.5, 51.5, 80.5, 24.5, 80.5, 21.5, 49.5, -51.5, 49.5, -52.5, 44.5, -54.5, 44.5, -55.5, 43.5, -51.5, 39.5, -51.5, 20.5, -55.5, 20.5, -56.5, 19.5, -54.5, 18.5, -54.5, -52.5, -58.5, -54.5, -58.5, -60.5, -55.5, -61.5, -55.5, -64.5, -57.5, -64.5, -58.5, -75.5, -58.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jsoai"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(3816, 176, 272, 336)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hp031"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(3816, 170, 270, 330)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_icxu3"]
+polygon = PackedVector2Array(-78, -167, -84, -167, -104, -156, -106, -156, -112, -149, -113, -149, -110, -147, -110, -145, -115, -145, -118, -145, -123, -138, -124, -138, -133, -115, -134, -115, -135, -80, -135, -79, -129, -54, -128, -54, -129, -46, -129, -45, -122, -23, -120, -23, -122, -21, -122, -18, -120, -16, -119, -16, -114, 5, -114, 8, -111, 10, -111, 12, -109, 10, -108, 10, -109, 12, -109, 18, -94, 44, -92, 44, -94, 45, -94, 51, -81, 77, -81, 79, -49, 122, -49, 124, -46, 124, -37, 135, -37, 136, -17, 148, -17, 149, -1, 155, -1, 156, 6, 153, 7, 153, 9, 158, 9, 159, 11, 160, 15, 160, 15, 157, 18, 157, 19, 159, 19, 161, 24, 163, 24, 164, 44, 168, 59, 168, 92, 157, 92, 156, 100, 160, 106, 160, 108, 155, 108, 153, 111, 153, 112, 153, 116, 148, 117, 148, 127, 127, 128, 127, 132, 111, 133, 111, 135, 86, 136, 86, 133, 65, 132, 65, 132, 64, 135, 64, 134, 55, 131, 55, 134, 53, 134, 47, 126, 17, 124, 17, 123, 5, 119, 5, 121, 3, 121, -2, 105, -37, 105, -39, 95, -52, 95, -55, 90, -58, 90, -61, 87, -60, 84, -60, 82, -63, 81, -63, 83, -66, 84, -66, 81, -70, 81, -72, 80, -71, 78, -71, 79, -73, 79, -74, 73, -79, 73, -81, 52, -101, 50, -101, 47, -106, 47, -108, 34, -120, 34, -121, 24, -128, 20, -128, 19, -131, 19, -133, 3, -144, 3, -145, -2, -147, -2, -148, -6, -146, -7, -146, -7, -150, -10, -151, -10, -152, -16, -151, -17, -151, -18, -153, -18, -155, -51, -165, -51, -166, -78, -168)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hwsgv"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(127, 353, 383, 156)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eoy2q"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(130, 341, 370, 141)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_t7v0h"]
+polygon = PackedVector2Array(-106.5, -77, -129.5, -76, -135.5, -76, -138.5, -74, -140.5, -74, -141.5, -70, -145.5, -70, -144.5, -65, -144.5, -64, -158.5, -38, -159.5, -38, -155.5, -34, -155.5, -33, -159.5, -33, -161.5, -33, -163.5, -28, -164.5, -28, -178.5, 10, -179.5, 10, -177.5, 13, -180.5, 13, -180.5, 22, -180.5, 26, -185.5, 37, -186.5, 37, -187.5, 47, -188.5, 47, -185.5, 49, -185.5, 51, -187.5, 54, -189.5, 54, -190.5, 62, -191.5, 62, -191.5, 67, -191.5, 69, -188.5, 71, -188.5, 73, -184.5, 73, -184.5, 70, -182.5, 70, -168.5, 73, -168.5, 74, -164.5, 72, -163.5, 72, -159.5, 75, -159.5, 76, -123.5, 76, -121.5, 76, -113.5, 73, -113.5, 72, -111.5, 75, -109.5, 75, -106.5, 71, -105.5, 71, -105.5, 75, -85.5, 73, -85.5, 72, -81.5, 74, -81.5, 75, -60.5, 75, -52.5, 75, -52.5, 72, -51.5, 72, -48.5, 73, -48.5, 75, -38.5, 73, -37.5, 73, 11.5, 77, 12.5, 77, 19.5, 74, 21.5, 74, 29.5, 76, 29.5, 77, 49.5, 77, 49.5, 78, 82.5, 76, 82.5, 75, 84.5, 77, 84.5, 78, 130.5, 75, 130.5, 74, 137.5, 76, 137.5, 73, 139.5, 74, 139.5, 76, 143.5, 75, 150.5, 75, 154.5, 69, 155.5, 69, 154.5, 67, 154.5, 62, 160.5, 42, 160.5, 41, 166.5, 32, 167.5, 32, 169.5, 23, 170.5, 23, 168.5, 21, 168.5, 20, 171.5, 20, 178.5, 0, 179.5, 0, 182.5, -12, 183.5, -12, 182.5, -20, 182.5, -21, 186.5, -24, 187.5, -24, 185.5, -28, 185.5, -29, 187.5, -30, 188.5, -30, 189.5, -36, 191.5, -36, 185.5, -47, 185.5, -48, 174.5, -53, 172.5, -53, 171.5, -57, 171.5, -58, 157.5, -67, 157.5, -68, 153.5, -67, 152.5, -67, 152.5, -70, 152.5, -72, 148.5, -74, 148.5, -75, 132.5, -75, 131.5, -75, 128.5, -72, 128.5, -71, 123.5, -74, 123.5, -75, 93.5, -75, 91.5, -75, 87.5, -74, 87.5, -72, 84.5, -74, 77.5, -74, 77.5, -71, 76.5, -71, 74.5, -73, 74.5, -74, 63.5, -75, 63.5, -76, 24.5, -77, 19.5, -77, 18.5, -74, 17.5, -74, 16.5, -76, 16.5, -77, 5.5, -77, 5.5, -78, -72.5, -78, -79.5, -78, -83.5, -75, -83.5, -74, -91.5, -77, -97.5, -77, -97.5, -73, -100.5, -73, -106.5, -78)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gebyw"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(608, 354, 168, 176)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o12lu"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(608, 342, 151, 152)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_adeab"]
+polygon = PackedVector2Array(57, -87, 40, -80, 40, -77, 38, -79, 37, -79, 21, -71, 21, -68, 16, -68, 12, -68, -45, -42, -48, -42, -48, -40, -48, -39, -50, -40, -52, -40, -75, -27, -78, -27, -83, -20, -84, -20, -78, -13, -77, -13, -78, -2, -78, -1, -73, 14, -73, 19, -66, 26, -66, 27, -39, 45, -39, 46, -4, 63, 0, 63, 3, 67, 3, 68, 38, 88, 40, 88, 41, 85, 45, 85, 45, 77, 45, 76, 47, 74, 48, 74, 52, 57, 53, 57, 51, 56, 51, 55, 52, 54, 54, 54, 57, 42, 58, 42, 62, 16, 63, 16, 61, 13, 61, 11, 63, 11, 65, 11, 70, -13, 70, -14, 73, -17, 74, -17, 79, -33, 79, -35, 83, -38, 84, -38, 66, -83, 66, -85, 57, -88)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4my3f"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(860, 359, 184, 158)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ghrr3"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(860, 347, 179, 122)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_u7tyq"]
+polygon = PackedVector2Array(64, -78, 54, -76, 54, -75, 43, -78, 42, -78, 12, -74, 12, -73, -57, -71, -67, -71, -80, -69, -82, -69, -90, -60, -92, -60, -87, -51, -85, -51, -86, -50, -86, -46, -76, -21, -74, -21, -74, -14, -74, -11, -73, -10, -70, -10, -72, -9, -72, -6, -46, 48, -46, 51, -29, 74, -29, 77, -27, 78, -26, 78, -25, 75, -23, 75, -21, 79, -20, 79, -16, 76, -16, 73, -13, 72, -9, 72, -3, 67, -1, 67, 0, 64, 0, 63, 18, 49, 20, 49, 29, 38, 29, 37, 33, 37, 56, 19, 58, 19, 84, -9, 84, -10, 86, -9, 86, -7, 90, -9, 92, -9, 92, -32, 89, -34, 88, -34, 90, -38, 90, -41, 87, -48, 86, -48, 85, -70, 85, -73, 80, -73, 81, -75, 81, -77, 76, -78, 76, -79, 74, -76, 74, -74, 69, -78, 69, -79, 64, -79)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aeq37"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1127, 356, 149, 178)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qb8r5"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1127, 344, 149, 149)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_31hd8"]
+polygon = PackedVector2Array(-48.5, -87, -50.5, -88, -51.5, -88, -50.5, -81, -50.5, -78, -53.5, -76, -54.5, -76, -56.5, -60, -56.5, -58, -59.5, -54, -60.5, -54, -62.5, -39, -63.5, -39, -60.5, -35, -60.5, -34, -64.5, -34, -65.5, -24, -66.5, -24, -63.5, -17, -63.5, -16, -66.5, -16, -67.5, -16, -68.5, -9, -69.5, -9, -69.5, 1, -66.5, 1, -66.5, 2, -69.5, 5, -70.5, 5, -70.5, 11, -71.5, 11, -72.5, 20, -72.5, 25, -69.5, 27, -69.5, 28, -72.5, 28, -72.5, 45, -74.5, 45, -74.5, 75, -74.5, 76, -73.5, 76, -73.5, 84, -70.5, 85, -70.5, 89, -64.5, 88, -63.5, 88, -61.5, 83, -61.5, 82, -44.5, 76, -41.5, 76, -19.5, 65, -19.5, 63, -13.5, 63, 11.5, 52, 14.5, 52, 50.5, 34, 53.5, 34, 73.5, 21, 74.5, 21, 70.5, -1, 68.5, -1, 71.5, -11, 74.5, -11, 74.5, -16, 70.5, -16, 70.5, -20, 70.5, -21, 50.5, -32, 49.5, -32, 49.5, -35, 39.5, -42, 39.5, -43, 34.5, -46, 30.5, -46, 16.5, -57, 12.5, -57, 10.5, -60, 10.5, -61, -18.5, -79, -18.5, -80, -39.5, -88, -39.5, -89, -48.5, -89)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_suycs"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1357, 377, 200, 142)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m1amn"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1370, 365, 173, 138)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_wv54p"]
+polygon = PackedVector2Array(-9, -69, -30, -69, -31, -69, -51, -65, -54, -65, -76, -56, -78, -56, -89, -46, -90, -46, -93, -9, -94, -9, -91, -6, -91, -5, -94, 2, -95, 2, -97, 32, -98, 32, -95, 35, -95, 36, -98, 36, -99, 46, -100, 46, -100, 49, -100, 56, -95, 62, -95, 63, -82, 62, -81, 62, -78, 64, -78, 65, -75, 63, -74, 63, -72, 65, -72, 66, -66, 66, -66, 67, -63, 65, -62, 65, -40, 68, -40, 69, -27, 67, -26, 67, 22, 70, 22, 71, 54, 71, 58, 71, 84, 66, 86, 66, 89, 61, 90, 61, 93, 39, 94, 39, 94, 36, 91, 36, 91, 34, 92, 33, 94, 33, 95, 24, 96, 24, 96, -13, 96, -14, 99, -32, 100, -32, 94, -39, 94, -40, 58, -60, 58, -61, 28, -67, 28, -68, -9, -71)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_202ut"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1661, 377, 197, 142)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cb5cn"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1672, 365, 175, 134)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_bxgab"]
+polygon = PackedVector2Array(-6.5, -70, -38.5, -66, -44.5, -66, -64.5, -59, -68.5, -59, -80.5, -51, -82.5, -51, -90.5, -41, -92.5, -41, -91.5, -2, -91.5, -1, -93.5, 5, -94.5, 5, -94.5, 38, -94.5, 39, -97.5, 51, -98.5, 51, -97.5, 57, -97.5, 60, -92.5, 65, -92.5, 67, -4.5, 71, 5.5, 71, 58.5, 69, 60.5, 69, 86.5, 63, 88.5, 63, 90.5, 58, 92.5, 58, 94.5, 42, 95.5, 42, 95.5, 40, 95.5, 32, 92.5, 32, 92.5, 31, 93.5, 30, 95.5, 30, 96.5, 21, 97.5, 21, 97.5, -13, 98.5, -13, 97.5, -37, 97.5, -39, 67.5, -58, 67.5, -59, 40.5, -66, 40.5, -67, -6.5, -71)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5he1h"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1931, 377, 200, 143)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2tmay"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1941, 365, 178, 134)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_5wgas"]
+polygon = PackedVector2Array(-13, -70.5, -40, -65.5, -48, -65.5, -65, -59.5, -68, -59.5, -87, -48.5, -89, -48.5, -96, -40.5, -97, -40.5, -99, 48.5, -100, 48.5, -100, 62.5, -97, 64.5, -97, 66.5, -90, 70.5, -90, 71.5, -81, 69.5, -81, 68.5, -71, 70.5, -71, 71.5, -23, 69.5, -23, 68.5, -4, 70.5, 2, 70.5, 65, 65.5, 68, 65.5, 70, 63.5, 70, 62.5, 87, 58.5, 87, 57.5, 94, 62.5, 95, 62.5, 98, 58.5, 100, 58.5, 98, 52.5, 97, 52.5, 97, 50.5, 100, 50.5, 100, 41.5, 100, 36.5, 98, 34.5, 96, 34.5, 97, 32.5, 99, 32.5, 99, 22.5, 99, 20.5, 96, 20.5, 96, 19.5, 99, 18.5, 99, 17.5, 97, 12.5, 96, 12.5, 98, 4.5, 98, 2.5, 92, -41.5, 92, -43.5, 62, -59.5, 62, -61.5, 50, -64.5, 50, -65.5, 11, -70.5, 11, -71.5, -13, -71.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xwkxq"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(2198, 377, 207, 144)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tmnvi"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(2208, 365, 170, 128)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_8tnk5"]
+polygon = PackedVector2Array(-19.5, -71, -34.5, -68, -34.5, -67, -36.5, -69, -40.5, -69, -68.5, -60, -68.5, -59, -72.5, -60, -75.5, -60, -82.5, -56, -82.5, -53, -83.5, -54, -87.5, -54, -95.5, -47, -97.5, -47, -101.5, -39, -103.5, -39, -97.5, 23, -96.5, 23, -96.5, 55, -96.5, 56, -92.5, 64, -92.5, 68, -84.5, 70, -84.5, 71, -77.5, 68, -76.5, 68, -76.5, 71, -51.5, 72, -46.5, 72, -40.5, 71, -38.5, 71, -36.5, 68, -36.5, 67, -33.5, 69, -33.5, 70, -21.5, 70, -21.5, 67, -18.5, 69, -13.5, 69, -11.5, 65, -11.5, 64, -5.5, 68, -3.5, 68, 7.5, 66, 7.5, 65, 75.5, 63, 76.5, 63, 87.5, 60, 87.5, 59, 95.5, 60, 98.5, 60, 99.5, 55, 103.5, 55, 102.5, 51, 102.5, 49, 98.5, 46, 98.5, 45, 94.5, 47, 94.5, 48, 92.5, 45, 91.5, 45, 85.5, 25, 83.5, 25, 83.5, 9, 83.5, 8, 80.5, 3, 78.5, 3, 80.5, -1, 80.5, -8, 74.5, -28, 72.5, -28, 71.5, -40, 70.5, -40, 73.5, -53, 73.5, -55, 68.5, -58, 68.5, -59, 61.5, -59, 59.5, -59, 60.5, -60, 60.5, -62, 56.5, -63, 56.5, -64, 13.5, -70, 13.5, -71, -19.5, -72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wdm1y"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(2447, 369, 225, 141)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wuuhv"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(2459, 357, 193, 135)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_rfssg"]
+polygon = PackedVector2Array(-9.5, -69.5, -33.5, -67.5, -39.5, -67.5, -60.5, -59.5, -63.5, -59.5, -93.5, -45.5, -95.5, -45.5, -106.5, -37.5, -109.5, -37.5, -111.5, -32.5, -112.5, -32.5, -109.5, -16.5, -109.5, -14.5, -101.5, 1.5, -100.5, 1.5, -102.5, 5.5, -102.5, 6.5, -93.5, 30.5, -91.5, 30.5, -92.5, 38.5, -92.5, 39.5, -83.5, 65.5, -83.5, 66.5, -77.5, 68.5, -77.5, 69.5, -17.5, 67.5, -16.5, 67.5, -14.5, 69.5, -14.5, 70.5, 6.5, 70.5, 10.5, 70.5, 92.5, 63.5, 93.5, 63.5, 101.5, 68.5, 104.5, 68.5, 110.5, 63.5, 111.5, 63.5, 111.5, 57.5, 112.5, 57.5, 112.5, 53.5, 102.5, 44.5, 101.5, 44.5, 88.5, -4.5, 85.5, -4.5, 87.5, -6.5, 87.5, -9.5, 83.5, -19.5, 82.5, -19.5, 83.5, -28.5, 83.5, -29.5, 80.5, -35.5, 80.5, -38.5, 58.5, -53.5, 58.5, -54.5, 51.5, -56.5, 51.5, -58.5, 46.5, -56.5, 45.5, -56.5, 46.5, -58.5, 46.5, -59.5, 43.5, -60.5, 43.5, -61.5, 21.5, -66.5, 21.5, -67.5, 17.5, -65.5, 16.5, -65.5, 15.5, -67.5, 15.5, -68.5, -9.5, -70.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hxy8k"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(2708, 375, 201, 135)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d5ma7"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(2716, 363, 177, 125)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_c008f"]
+polygon = PackedVector2Array(-8.5, -66.5, -31.5, -64.5, -31.5, -63.5, -39.5, -65.5, -40.5, -65.5, -51.5, -60.5, -51.5, -59.5, -54.5, -61.5, -56.5, -61.5, -87.5, -44.5, -89.5, -44.5, -99.5, -31.5, -100.5, -31.5, -95.5, -24.5, -94.5, -24.5, -84.5, 11.5, -81.5, 11.5, -83.5, 17.5, -83.5, 18.5, -69.5, 56.5, -69.5, 59.5, 26.5, 60.5, 26.5, 62.5, 76.5, 60.5, 77.5, 60.5, 78.5, 62.5, 78.5, 63.5, 85.5, 63.5, 90.5, 63.5, 92.5, 66.5, 92.5, 67.5, 97.5, 65.5, 100.5, 65.5, 97.5, 50.5, 97.5, 46.5, 91.5, 31.5, 88.5, 31.5, 89.5, 30.5, 89.5, 26.5, 70.5, -21.5, 67.5, -21.5, 69.5, -30.5, 71.5, -30.5, 71.5, -36.5, 68.5, -38.5, 68.5, -40.5, 63.5, -42.5, 59.5, -42.5, 59.5, -46.5, 43.5, -54.5, 43.5, -55.5, 39.5, -54.5, 37.5, -54.5, 36.5, -55.5, 36.5, -58.5, 32.5, -59.5, 32.5, -60.5, 25.5, -60.5, 23.5, -60.5, 23.5, -63.5, 11.5, -65.5, 11.5, -66.5, -8.5, -67.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2t1a5"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(2960, 381, 204, 127)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uw6yv"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(2968, 369, 178, 116)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_2h8s2"]
+polygon = PackedVector2Array(-14, -62.5, -25, -62.5, -30, -62.5, -39, -57.5, -39, -56.5, -42, -59.5, -45, -59.5, -98, -37.5, -102, -37.5, -102, -28.5, -99, -25.5, -98, -25.5, -100, -22.5, -100, -20.5, -98, -16.5, -96, -16.5, -97, -14.5, -97, -12.5, -76, 50.5, -74, 50.5, -76, 53.5, -76, 54.5, -73, 60.5, -73, 62.5, -64, 61.5, -64, 56.5, 56, 53.5, 56, 52.5, 88, 52.5, 89, 52.5, 91, 56.5, 94, 56.5, 94, 55.5, 98, 55.5, 96, 53.5, 96, 52.5, 101, 49.5, 102, 49.5, 96, 42.5, 94, 42.5, 93, 37.5, 91, 37.5, 92, 36.5, 92, 32.5, 87, 22.5, 87, 19.5, 61, -28.5, 60, -28.5, 60, -32.5, 60, -33.5, 64, -34.5, 64, -37.5, 56, -45.5, 56, -46.5, 44, -51.5, 44, -52.5, 40, -50.5, 39, -50.5, 39, -52.5, 39, -54.5, 24, -58.5, 24, -59.5, -14, -63.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8576b"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(3209, 384, 199, 122)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wxv2b"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(3221, 372, 167, 116)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_gbjl2"]
+polygon = PackedVector2Array(-32.5, -60, -64.5, -53, -68.5, -53, -69.5, -52, -69.5, -50, -71.5, -51, -73.5, -51, -81.5, -46, -83.5, -46, -82.5, -45, -82.5, -43, -95.5, -37, -97.5, -37, -98.5, -34, -99.5, -34, -86.5, 5, -86.5, 8, -78.5, 24, -77.5, 24, -65.5, 58, -65.5, 59, -60.5, 61, -59.5, 61, -55.5, 59, -55.5, 58, 59.5, 51, 59.5, 49, 83.5, 50, 89.5, 50, 92.5, 47, 92.5, 46, 98.5, 46, 99.5, 46, 90.5, 32, 89.5, 32, 90.5, 29, 90.5, 28, 80.5, 10, 80.5, 8, 74.5, 0, 72.5, 0, 73.5, -1, 73.5, -3, 58.5, -29, 56.5, -29, 59.5, -31, 59.5, -34, 57.5, -34, 55.5, -34, 48.5, -43, 48.5, -44, 38.5, -49, 38.5, -50, 33.5, -49, 32.5, -49, 31.5, -52, 31.5, -53, 18.5, -55, 18.5, -56, -6.5, -60, -6.5, -61, -32.5, -61)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_68r7h"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(3564, 372, 172, 109)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_geul3"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(3524, 361, 158, 99)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_7ldm1"]
+polygon = PackedVector2Array(-26, -53.5, -45, -52.5, -46, -52.5, -57, -48.5, -60, -48.5, -81, -32.5, -84, -32.5, -85, -28.5, -86, -28.5, -80, -13.5, -80, -12.5, -48, 44.5, -48, 46.5, -42, 50.5, -41, 50.5, -43, 53.5, -43, 54.5, 42, 48.5, 42, 47.5, 74, 48.5, 76, 48.5, 79, 46.5, 79, 44.5, 82, 45.5, 85, 45.5, 85, 42.5, 86, 42.5, 82, 29.5, 82, 27.5, 81, 28.5, 80, 28.5, 75, 19.5, 74, 19.5, 50, -21.5, 50, -23.5, 43, -29.5, 41, -29.5, 42, -30.5, 42, -33.5, 35, -39.5, 35, -40.5, 16, -49.5, 16, -50.5, 5, -52.5, 5, -53.5, -26, -54.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7vltt"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(55, 537, 341, 205)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u1a36"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(55, 525, 341, 205)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_uiqyu"]
+polygon = PackedVector2Array(2.5, -101.5, -80.5, -97.5, -91.5, -97.5, -94.5, -95.5, -94.5, -94.5, -101.5, -94.5, -107.5, -94.5, -113.5, -89.5, -114.5, -89.5, -113.5, -88.5, -113.5, -85.5, -116.5, -83.5, -117.5, -83.5, -116.5, -81.5, -116.5, -80.5, -124.5, -65.5, -125.5, -65.5, -127.5, -54.5, -127.5, -53.5, -130.5, -49.5, -131.5, -49.5, -147.5, -3.5, -148.5, -3.5, -147.5, -0.5, -147.5, 1.5, -157.5, 32.5, -158.5, 32.5, -158.5, 42.5, -158.5, 44.5, -161.5, 50.5, -162.5, 50.5, -169.5, 79.5, -170.5, 79.5, -168.5, 91.5, -168.5, 94.5, -157.5, 99.5, -157.5, 100.5, -149.5, 100.5, -149.5, 102.5, -75.5, 99.5, -75.5, 97.5, -42.5, 99.5, -42.5, 95.5, -40.5, 99.5, -39.5, 99.5, 57.5, 93.5, 57.5, 92.5, 79.5, 93.5, 79.5, 91.5, 84.5, 94.5, 84.5, 95.5, 108.5, 94.5, 109.5, 94.5, 110.5, 97.5, 113.5, 97.5, 120.5, 90.5, 121.5, 90.5, 127.5, 72.5, 128.5, 72.5, 127.5, 68.5, 127.5, 65.5, 129.5, 64.5, 132.5, 64.5, 141.5, 42.5, 142.5, 42.5, 152.5, 5.5, 153.5, 5.5, 151.5, 1.5, 151.5, 0.5, 155.5, -4.5, 156.5, -4.5, 162.5, -29.5, 163.5, -29.5, 169.5, -67.5, 170.5, -67.5, 169.5, -78.5, 166.5, -78.5, 168.5, -86.5, 168.5, -87.5, 166.5, -88.5, 166.5, -90.5, 145.5, -94.5, 145.5, -95.5, 124.5, -97.5, 121.5, -97.5, 120.5, -94.5, 119.5, -94.5, 119.5, -97.5, 109.5, -98.5, 109.5, -99.5, 74.5, -101.5, 69.5, -101.5, 69.5, -98.5, 68.5, -98.5, 57.5, -101.5, 52.5, -101.5, 49.5, -98.5, 48.5, -98.5, 48.5, -101.5, 44.5, -101.5, 44.5, -102.5, 27.5, -102.5, 23.5, -102.5, 19.5, -98.5, 18.5, -98.5, 16.5, -102.5, 10.5, -102.5, 9.5, -98.5, 7.5, -98.5, 7.5, -101.5, 2.5, -102.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fj2yu"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(449, 560, 220, 168)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gjl0s"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(454, 548, 201, 153)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_cmcni"]
+polygon = PackedVector2Array(52, -83, -9, -83, -10, -83, -51, -79, -51, -78, -58, -78, -59, -78, -60, -81, -64, -81, -83, -26, -84, -26, -82, -24, -82, -23, -84, -21, -85, -21, -88, -8, -89, -8, -87, -4, -87, -3, -91, 3, -92, 3, -109, 73, -110, 73, -110, 78, -110, 80, -98, 79, -97, 79, -97, 82, -86, 82, -86, 83, -72, 82, -72, 79, -70, 79, -70, 83, -64, 82, -64, 80, -61, 81, -61, 83, -39, 83, -39, 84, -19, 84, -17, 84, -13, 81, -13, 80, -11, 80, -11, 84, 36, 82, 36, 81, 37, 81, 37, 84, 63, 83, 67, 83, 71, 75, 72, 75, 83, 29, 84, 29, 82, 27, 82, 25, 85, 25, 87, 15, 88, 15, 103, -46, 103, -48, 110, -55, 110, -56, 89, -72, 84, -72, 84, -76, 78, -81, 78, -82, 52, -84)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o6tbt"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(745, 557, 191, 171)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qbsn7"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(746, 545, 181, 151)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_tgib0"]
+polygon = PackedVector2Array(37.5, -84.5, -7.5, -81.5, -7.5, -78.5, -23.5, -80.5, -26.5, -80.5, -34.5, -76.5, -34.5, -75.5, -40.5, -77.5, -43.5, -77.5, -45.5, -73.5, -45.5, -72.5, -47.5, -76.5, -49.5, -76.5, -51.5, -75.5, -51.5, -73.5, -64.5, -70.5, -65.5, -70.5, -88.5, 23.5, -89.5, 23.5, -91.5, 39.5, -92.5, 39.5, -90.5, 41.5, -90.5, 43.5, -93.5, 43.5, -93.5, 47.5, -94.5, 47.5, -94.5, 64.5, -95.5, 64.5, -91.5, 78.5, -91.5, 81.5, -82.5, 82.5, -82.5, 83.5, -30.5, 85.5, -29.5, 85.5, -21.5, 82.5, -20.5, 82.5, -14.5, 84.5, -14.5, 85.5, 22.5, 85.5, 25.5, 85.5, 27.5, 81.5, 28.5, 81.5, 29.5, 83.5, 29.5, 84.5, 35.5, 85.5, 45.5, 85.5, 55.5, 84.5, 56.5, 84.5, 61.5, 80.5, 62.5, 80.5, 61.5, 79.5, 61.5, 77.5, 62.5, 76.5, 65.5, 76.5, 66.5, 71.5, 68.5, 71.5, 67.5, 64.5, 67.5, 62.5, 68.5, 61.5, 70.5, 61.5, 72.5, 49.5, 73.5, 49.5, 73.5, 32.5, 73.5, 29.5, 74.5, 28.5, 76.5, 28.5, 79.5, 10.5, 80.5, 10.5, 79.5, 2.5, 79.5, 1.5, 81.5, -2.5, 82.5, -2.5, 87.5, -36.5, 88.5, -36.5, 86.5, -38.5, 86.5, -39.5, 95.5, -56.5, 95.5, -57.5, 94.5, -60.5, 90.5, -60.5, 92.5, -66.5, 92.5, -67.5, 64.5, -83.5, 64.5, -84.5, 60.5, -80.5, 58.5, -80.5, 58.5, -85.5, 47.5, -85.5, 47.5, -82.5, 46.5, -82.5, 46.5, -85.5, 37.5, -85.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v5dxo"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1013, 565, 199, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t7dbp"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1016, 553, 188, 149)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_k7cva"]
+polygon = PackedVector2Array(47.5, -79, 43.5, -79, 43.5, -76, 37.5, -78, 37.5, -79, -1.5, -79, -2.5, -79, -3.5, -77, -3.5, -75, -5.5, -78, -7.5, -78, -9.5, -74, -9.5, -72, -13.5, -77, -13.5, -78, -20.5, -78, -23.5, -78, -31.5, -73, -31.5, -72, -35.5, -77, -39.5, -77, -56.5, -71, -58.5, -71, -72.5, -26, -73.5, -26, -72.5, -17, -72.5, -16, -75.5, -16, -80.5, 0, -81.5, 0, -81.5, 3, -78.5, 3, -78.5, 4, -81.5, 5, -82.5, 5, -81.5, 10, -81.5, 11, -83.5, 11, -84.5, 11, -86.5, 20, -87.5, 20, -84.5, 23, -84.5, 24, -87.5, 25, -88.5, 25, -96.5, 54, -97.5, 54, -98.5, 70, -99.5, 70, -99.5, 72, -99.5, 74, -83.5, 78, -83.5, 79, -59.5, 80, -51.5, 80, -51.5, 77, -50.5, 77, -49.5, 78, -49.5, 80, -31.5, 80, -30.5, 80, -25.5, 77, -25.5, 76, -23.5, 76, -23.5, 79, 49.5, 77, 49.5, 75, 52.5, 77, 53.5, 77, 53.5, 76, 61.5, 76, 65.5, 71, 65.5, 69, 68.5, 74, 69.5, 74, 71.5, 70, 71.5, 69, 76.5, 68, 78.5, 68, 89.5, -5, 90.5, -5, 88.5, -9, 88.5, -12, 90.5, -13, 91.5, -13, 91.5, -17, 92.5, -17, 90.5, -25, 90.5, -27, 97.5, -48, 98.5, -48, 95.5, -51, 95.5, -52, 99.5, -55, 99.5, -56, 84.5, -68, 79.5, -68, 80.5, -70, 80.5, -71, 73.5, -75, 73.5, -76, 69.5, -74, 68.5, -74, 61.5, -78, 61.5, -79, 57.5, -79, 57.5, -76, 56.5, -76, 54.5, -78, 54.5, -80, 47.5, -80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dyvha"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1286, 566, 191, 165)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d2gs8"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1299, 554, 170, 151)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_n74rn"]
+polygon = PackedVector2Array(-31.5, -81.5, -45.5, -80.5, -52.5, -80.5, -59.5, -76.5, -61.5, -76.5, -79.5, -48.5, -80.5, -48.5, -86.5, -13.5, -87.5, -13.5, -94.5, 63.5, -95.5, 63.5, -95.5, 65.5, -92.5, 65.5, -94.5, 67.5, -95.5, 67.5, -94.5, 72.5, -94.5, 74.5, -84.5, 77.5, -84.5, 78.5, -54.5, 80.5, -54.5, 81.5, 1.5, 79.5, 2.5, 79.5, 3.5, 81.5, 3.5, 82.5, 8.5, 82.5, 10.5, 82.5, 15.5, 79.5, 15.5, 77.5, 18.5, 80.5, 18.5, 81.5, 40.5, 81.5, 46.5, 81.5, 49.5, 77.5, 49.5, 76.5, 50.5, 77.5, 54.5, 77.5, 54.5, 80.5, 59.5, 80.5, 63.5, 76.5, 63.5, 75.5, 65.5, 79.5, 67.5, 79.5, 75.5, 74.5, 78.5, 74.5, 81.5, 66.5, 82.5, 66.5, 80.5, 63.5, 80.5, 62.5, 83.5, 56.5, 83.5, 46.5, 80.5, 46.5, 80.5, 45.5, 84.5, 45.5, 84.5, 42.5, 85.5, 42.5, 94.5, -46.5, 95.5, -46.5, 92.5, -53.5, 92.5, -59.5, 72.5, -76.5, 72.5, -77.5, 62.5, -75.5, 59.5, -75.5, 60.5, -76.5, 60.5, -80.5, 57.5, -80.5, 57.5, -81.5, 40.5, -80.5, 40.5, -82.5, 34.5, -82.5, 31.5, -82.5, 30.5, -78.5, 30.5, -77.5, 24.5, -81.5, 24.5, -82.5, -31.5, -82.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xc54d"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1572, 570, 193, 165)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gmpuj"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1577, 558, 175, 166)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_a4o6x"]
+polygon = PackedVector2Array(14.5, -80.5, 7.5, -79.5, 7.5, -77.5, -2.5, -80.5, -2.5, -81.5, -5.5, -81.5, -5.5, -78.5, -7.5, -79.5, -7.5, -81.5, -25.5, -80.5, -27.5, -80.5, -62.5, -75.5, -62.5, -73.5, -63.5, -75.5, -67.5, -75.5, -80.5, -61.5, -81.5, -61.5, -89.5, -48.5, -90.5, -48.5, -91.5, -38.5, -92.5, -38.5, -90.5, -36.5, -90.5, -35.5, -93.5, -9.5, -94.5, -9.5, -92.5, 24.5, -92.5, 25.5, -94.5, 28.5, -95.5, 28.5, -95.5, 56.5, -96.5, 56.5, -94.5, 73.5, -94.5, 74.5, -88.5, 74.5, -87.5, 74.5, -82.5, 78.5, -82.5, 79.5, -81.5, 77.5, -80.5, 77.5, -77.5, 79.5, -77.5, 80.5, -67.5, 80.5, -67.5, 81.5, -25.5, 82.5, -22.5, 82.5, -17.5, 78.5, -15.5, 78.5, -3.5, 82.5, -1.5, 82.5, 2.5, 78.5, 2.5, 77.5, 10.5, 81.5, 10.5, 82.5, 50.5, 80.5, 50.5, 78.5, 70.5, 80.5, 71.5, 80.5, 86.5, 72.5, 87.5, 72.5, 89.5, -1.5, 89.5, -3.5, 86.5, -44.5, 86.5, -45.5, 87.5, -45.5, 87.5, -49.5, 91.5, -47.5, 92.5, -47.5, 96.5, -51.5, 96.5, -56.5, 94.5, -55.5, 93.5, -55.5, 92.5, -58.5, 92.5, -60.5, 79.5, -70.5, 79.5, -73.5, 66.5, -79.5, 66.5, -80.5, 58.5, -78.5, 57.5, -78.5, 55.5, -81.5, 55.5, -82.5, 14.5, -82.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w250u"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1829, 568, 206, 176)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uc7qa"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1845, 556, 174, 164)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_0ohmx"]
+polygon = PackedVector2Array(20, -87, 9, -85, 9, -84, -4, -87, -5, -87, -18, -83, -18, -82, -20, -82, -20, -85, -45, -84, -48, -84, -50, -83, -50, -81, -52, -83, -58, -83, -70, -78, -73, -78, -79, -73, -80, -73, -89, -58, -89, -56, -91, -55, -93, -55, -95, -51, -95, -48, -99, -46, -100, -46, -102, -34, -102, -27, -99, -26, -99, -25, -101, -24, -102, -24, -102, -13, -103, -13, -101, 38, -99, 38, -99, 39, -102, 39, -101, 44, -103, 44, -102, 56, -102, 61, -98, 69, -96, 69, -96, 76, -92, 76, -94, 80, -94, 81, -89, 83, -89, 84, -82, 86, -79, 86, -77, 82, -76, 82, -75, 83, -75, 87, -61, 88, -58, 88, -55, 85, -54, 85, -50, 87, -50, 88, -13, 88, -9, 88, 8, 84, 8, 83, 12, 83, 12, 87, 25, 85, 25, 82, 28, 85, 28, 86, 91, 83, 91, 81, 93, 83, 94, 83, 97, 78, 98, 78, 98, 29, 99, 29, 96, -32, 96, -33, 98, -43, 98, -45, 101, -45, 102, -45, 103, -48, 103, -51, 98, -58, 98, -60, 88, -70, 83, -70, 84, -73, 84, -74, 78, -77, 76, -77, 69, -85, 69, -86, 57, -85, 55, -85, 47, -88, 44, -88, 40, -83, 39, -83, 36, -87, 36, -88, 20, -88)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3h3yf"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(2087, 565, 193, 173)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m5cq6"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(2102, 553, 167, 157)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_jt06q"]
+polygon = PackedVector2Array(-45.5, -85.5, -62.5, -84.5, -64.5, -84.5, -69.5, -80.5, -72.5, -80.5, -74.5, -76.5, -74.5, -75.5, -71.5, -72.5, -71.5, -71.5, -75.5, -73.5, -77.5, -73.5, -95.5, -49.5, -96.5, -49.5, -96.5, -33.5, -96.5, -13.5, -93.5, -12.5, -91.5, -12.5, -95.5, -6.5, -95.5, 5.5, -92.5, 47.5, -88.5, 47.5, -91.5, 50.5, -92.5, 50.5, -88.5, 70.5, -87.5, 70.5, -89.5, 76.5, -89.5, 77.5, -74.5, 83.5, -74.5, 84.5, -62.5, 84.5, -62.5, 81.5, -58.5, 81.5, -57.5, 81.5, -54.5, 84.5, -54.5, 85.5, -48.5, 85.5, -48.5, 86.5, -3.5, 84.5, -3.5, 83.5, 56.5, 84.5, 58.5, 84.5, 64.5, 82.5, 64.5, 80.5, 65.5, 83.5, 78.5, 83.5, 82.5, 76.5, 82.5, 74.5, 86.5, 76.5, 87.5, 76.5, 88.5, 74.5, 88.5, 72.5, 92.5, 72.5, 94.5, 72.5, 95.5, 68.5, 96.5, 68.5, 94.5, 35.5, 92.5, 35.5, 93.5, 16.5, 93.5, 15.5, 91.5, 8.5, 91.5, 0.5, 88.5, -2.5, 87.5, -2.5, 90.5, -3.5, 90.5, -10.5, 86.5, -26.5, 85.5, -26.5, 87.5, -43.5, 87.5, -48.5, 84.5, -52.5, 82.5, -52.5, 83.5, -57.5, 83.5, -58.5, 71.5, -72.5, 69.5, -72.5, 70.5, -73.5, 70.5, -77.5, 67.5, -79.5, 67.5, -81.5, 62.5, -78.5, 61.5, -78.5, 59.5, -80.5, 59.5, -82.5, 53.5, -83.5, 53.5, -84.5, -45.5, -86.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nyc7o"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(2332, 562, 211, 179)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ttnmc"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(2348, 550, 193, 162)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_3e3v6"]
+polygon = PackedVector2Array(-10.5, -88.5, -47.5, -87.5, -48.5, -87.5, -57.5, -84.5, -60.5, -84.5, -69.5, -76.5, -69.5, -75.5, -75.5, -77.5, -76.5, -77.5, -77.5, -74.5, -82.5, -74.5, -82.5, -71.5, -84.5, -70.5, -87.5, -70.5, -99.5, -55.5, -100.5, -55.5, -98.5, -48.5, -98.5, -47.5, -101.5, -47.5, -105.5, -40.5, -105.5, -37.5, -101.5, -29.5, -100.5, -29.5, -102.5, -25.5, -102.5, -19.5, -99.5, -9.5, -99.5, -4.5, -95.5, -0.5, -94.5, -0.5, -96.5, 2.5, -96.5, 7.5, -93.5, 24.5, -93.5, 26.5, -91.5, 32.5, -89.5, 32.5, -86.5, 49.5, -84.5, 49.5, -85.5, 57.5, -85.5, 59.5, -80.5, 81.5, -80.5, 83.5, -75.5, 82.5, -74.5, 82.5, -71.5, 85.5, -71.5, 86.5, -62.5, 88.5, -62.5, 89.5, 77.5, 87.5, 77.5, 85.5, 82.5, 88.5, 85.5, 88.5, 93.5, 86.5, 95.5, 86.5, 96.5, 85.5, 96.5, 80.5, 102.5, 74.5, 105.5, 74.5, 103.5, 54.5, 103.5, 47.5, 90.5, -10.5, 90.5, -12.5, 84.5, -32.5, 82.5, -32.5, 81.5, -45.5, 81.5, -49.5, 72.5, -63.5, 72.5, -65.5, 62.5, -75.5, 59.5, -75.5, 58.5, -82.5, 58.5, -83.5, 52.5, -85.5, 52.5, -86.5, 42.5, -86.5, 35.5, -86.5, 35.5, -83.5, 33.5, -83.5, 31.5, -86.5, 31.5, -87.5, 20.5, -88.5, 15.5, -88.5, 15.5, -87.5, 12.5, -87.5, 13.5, -83.5, 12.5, -83.5, 8.5, -87.5, 8.5, -88.5, -10.5, -89.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ds8mp"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(2589, 560, 202, 171)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p78j8"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(2609, 548, 178, 154)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_su416"]
+polygon = PackedVector2Array(-24, -84.5, -37, -81.5, -37, -80.5, -51, -80.5, -53, -80.5, -58, -74.5, -58, -73.5, -79, -62.5, -79, -57.5, -81, -59.5, -83, -59.5, -91, -52.5, -91, -51.5, -97, -51.5, -99, -51.5, -96, -44.5, -96, -43.5, -99, -44.5, -100, -44.5, -101, -41.5, -101, -37.5, -98, -28.5, -97, -28.5, -96, -13.5, -93, -13.5, -94, -6.5, -90, -6.5, -92, -0.5, -92, 4.5, -88, 13.5, -87, 13.5, -89, 16.5, -89, 19.5, -88, 22.5, -85, 22.5, -86, 33.5, -86, 34.5, -83, 39.5, -82, 39.5, -84, 41.5, -84, 43.5, -76, 76.5, -76, 78.5, -67, 84.5, -67, 85.5, -43, 84.5, -43, 81.5, -41, 83.5, -41, 84.5, -31, 84.5, -31, 85.5, 9, 83.5, 9, 82.5, 65, 84.5, 73, 84.5, 73, 81.5, 73, 80.5, 76, 80.5, 76, 84.5, 84, 84.5, 86, 83.5, 86, 80.5, 90, 83.5, 91, 83.5, 100, 78.5, 101, 78.5, 98, 68.5, 96, 68.5, 99, 65.5, 99, 62.5, 94, 42.5, 94, 36.5, 91, 34.5, 90, 34.5, 93, 32.5, 93, 27.5, 87, -6.5, 87, -12.5, 82, -23.5, 80, -23.5, 82, -29.5, 82, -35.5, 73, -63.5, 73, -66.5, 68, -74.5, 68, -77.5, 53, -83.5, 53, -84.5, 39, -85.5, 34, -85.5, 29, -83.5, 28, -83.5, 25, -78.5, 23, -78.5, 17, -83.5, 17, -85.5, -24, -85.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pbwgg"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(2848, 567, 208, 168)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nm1gb"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(2867, 555, 185, 151)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_8bnxp"]
+polygon = PackedVector2Array(-48, -83, -51, -81, -51, -80, -59, -80, -59, -77, -62, -80, -66, -80, -86, -75, -87, -75, -103, -67, -104, -67, -99, -47, -97, -47, -100, -46, -100, -41, -99, -40, -97, -40, -98, -34, -95, -34, -96, -25, -96, -22, -82, 36, -79, 36, -81, 38, -81, 40, -75, 58, -74, 58, -75, 62, -70, 62, -70, 63, -74, 63, -72, 71, -72, 73, -66, 75, -65, 75, -64, 78, -64, 79, -12, 83, -12, 84, 67, 84, 70, 84, 87, 79, 87, 78, 90, 80, 90, 81, 95, 78, 95, 77, 97, 79, 99, 79, 102, 73, 104, 73, 91, 18, 91, 14, 81, -14, 80, -14, 78, -27, 78, -31, 69, -56, 69, -59, 59, -76, 59, -78, 55, -79, 53, -79, 52, -74, 51, -74, 50, -77, 50, -80, 35, -81, 35, -82, -5, -81, -7, -81, -10, -82, -10, -84, -48, -84)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ndmee"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(3098, 566, 214, 168)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lbdbk"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(3119, 554, 191, 152)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_u767m"]
+polygon = PackedVector2Array(-65, -83, -95, -78, -95, -75, -96, -77, -98, -77, -106, -66, -107, -66, -103, -49, -101, -49, -104, -45, -104, -44, -100, -38, -99, -38, -99, -29, -99, -24, -96, -20, -94, -20, -95, -15, -95, -14, -92, -10, -89, -10, -92, -4, -92, -1, -88, 10, -86, 10, -87, 13, -87, 16, -82, 29, -82, 33, -78, 42, -78, 45, -70, 51, -69, 51, -73, 57, -73, 59, -71, 62, -71, 64, -69, 63, -68, 63, -67, 78, -67, 79, -54, 82, -54, 83, -38, 83, -38, 84, -26, 82, -26, 81, -8, 83, -8, 80, -5, 82, -5, 83, 3, 82, 9, 82, 13, 78, 13, 76, 16, 79, 16, 82, 28, 81, 28, 78, 36, 80, 36, 81, 45, 79, 45, 78, 74, 79, 86, 79, 102, 74, 103, 74, 106, 62, 107, 62, 107, 56, 103, 54, 101, 54, 104, 50, 105, 50, 105, 42, 105, 41, 95, 13, 93, 13, 95, 12, 95, 10, 85, -17, 85, -21, 68, -60, 68, -64, 65, -64, 66, -65, 66, -67, 60, -75, 60, -76, 56, -78, 56, -79, 15, -80, 15, -81, -11, -81, -11, -78, -12, -81, -30, -81, -31, -80, -31, -78, -44, -78, -45, -78, -48, -82, -48, -83, -65, -84)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iueff"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(3374, 544, 207, 173)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ebxwk"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(3384, 532, 197, 156)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_6i1k7"]
+polygon = PackedVector2Array(-43.5, -85.5, -46.5, -85.5, -51.5, -85.5, -55.5, -80.5, -55.5, -79.5, -62.5, -82.5, -70.5, -82.5, -85.5, -77.5, -88.5, -77.5, -95.5, -73.5, -97.5, -73.5, -96.5, -72.5, -96.5, -70.5, -98.5, -70.5, -100.5, -70.5, -101.5, -64.5, -102.5, -64.5, -103.5, -58.5, -103.5, -54.5, -97.5, -15.5, -97.5, -8.5, -92.5, -5.5, -90.5, -5.5, -95.5, -2.5, -95.5, 2.5, -93.5, 7.5, -93.5, 13.5, -89.5, 14.5, -86.5, 14.5, -91.5, 17.5, -91.5, 20.5, -79.5, 67.5, -79.5, 70.5, -75.5, 69.5, -73.5, 69.5, -67.5, 78.5, -67.5, 79.5, -52.5, 82.5, -52.5, 83.5, -44.5, 83.5, -31.5, 83.5, -29.5, 80.5, -28.5, 80.5, -27.5, 82.5, -27.5, 83.5, -20.5, 84.5, -20.5, 85.5, 3.5, 85.5, 6.5, 85.5, 8.5, 82.5, 9.5, 82.5, 9.5, 85.5, 24.5, 86.5, 28.5, 86.5, 36.5, 85.5, 36.5, 83.5, 86.5, 83.5, 88.5, 83.5, 93.5, 80.5, 94.5, 80.5, 94.5, 76.5, 94.5, 75.5, 98.5, 75.5, 100.5, 75.5, 102.5, 67.5, 103.5, 67.5, 101.5, 64.5, 100.5, 64.5, 100.5, 62.5, 103.5, 62.5, 103.5, 53.5, 103.5, 50.5, 95.5, 24.5, 95.5, 19.5, 76.5, -36.5, 76.5, -40.5, 70.5, -53.5, 67.5, -53.5, 69.5, -57.5, 69.5, -58.5, 61.5, -72.5, 61.5, -74.5, 55.5, -79.5, 55.5, -80.5, 53.5, -79.5, 51.5, -79.5, 50.5, -82.5, 50.5, -83.5, 46.5, -83.5, 46.5, -84.5, 39.5, -81.5, 37.5, -81.5, 37.5, -84.5, 31.5, -85.5, 22.5, -85.5, 20.5, -80.5, 19.5, -80.5, 14.5, -84.5, 14.5, -85.5, 5.5, -85.5, 5.5, -86.5, -43.5, -86.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n7324"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(3617, 537, 332, 170)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_irqjq"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(3617, 525, 332, 170)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_5fk2a"]
+polygon = PackedVector2Array(81, -84, -17, -80, -17, -77, -37, -78, -37, -76, -42, -79, -43, -79, -101, -75, -101, -74, -118, -76, -118, -73, -120, -75, -120, -76, -142, -75, -153, -75, -165, -66, -166, -66, -162, -37, -159, -37, -161, -32, -161, -31, -153, -4, -150, -4, -151, -1, -151, 3, -145, 19, -145, 21, -137, 32, -136, 32, -137, 33, -137, 38, -136, 40, -133, 40, -134, 42, -134, 45, -123, 69, -123, 71, -110, 83, -110, 84, -100, 83, -100, 81, -85, 83, -85, 84, -47, 84, -34, 84, 3, 80, 3, 78, 6, 80, 6, 81, 96, 78, 99, 78, 99, 77, 106, 77, 107, 74, 107, 71, 112, 75, 112, 76, 120, 73, 120, 72, 123, 74, 123, 75, 135, 73, 135, 71, 136, 71, 136, 74, 149, 74, 150, 74, 158, 72, 161, 72, 166, 67, 166, 65, 164, 63, 162, 63, 164, 56, 164, 55, 159, 51, 158, 51, 158, 47, 155, 47, 156, 45, 156, 41, 143, 10, 141, 10, 142, 6, 142, 1, 135, -11, 134, -11, 137, -14, 137, -16, 129, -40, 129, -43, 125, -47, 123, -47, 125, -49, 125, -52, 113, -71, 111, -71, 113, -73, 113, -78, 106, -82, 106, -83, 102, -81, 101, -81, 98, -83, 98, -84, 81, -85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3jf1l"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(1041, 773, 1319, 236)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_356ba"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(1041, 761, 1319, 195)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_2ld5i"]
+polygon = PackedVector2Array(-541.5, -117, -612.5, -116, -612.5, -114, -614.5, -116, -616.5, -116, -623.5, -114, -628.5, -114, -738.23517, -117.64697, -738.23517, -114.70581, -741.17633, -114.70581, -741.17633, -108.82349, -770.5882, 26.470581, -738.23517, 111.76477, -676.4705, 108.82361, -638.23517, 108.82361, -627.5, 108, -627.5, 109, -624.5, 106, -624.5, 105, -611.5, 105, -610.5, 105, -603.5, 107, -603.5, 108, -558.5, 110, -547.5, 110, -546.5, 107, -545.5, 107, -544.5, 108, -544.5, 110, -510.5, 110, -510.5, 111, -506.5, 110, -502.5, 110, -502.5, 107, -501.5, 107, -494.5, 110, -494.5, 111, -457.5, 109, -455.5, 109, -404.5, 112, -403.5, 112, -399.5, 109, -398.5, 109, -396.5, 112, -390.5, 112, -385.5, 109, -383.5, 109, -382.5, 110, -382.5, 112, -369.5, 112, -342.5, 112, -342.5, 108, -341.5, 108, -338.5, 112, -338.5, 113, -288.5, 113, -284.5, 113, -280.5, 109, -279.5, 109, -277.5, 111, -277.5, 113, -233.5, 112, -233.5, 114, -202.5, 114, -196.5, 114, -193.5, 110, -192.5, 110, -190.5, 113, -190.5, 114, -77.5, 115, -74.5, 115, -72.5, 112, -71.5, 112, -70.5, 114, -70.5, 115, 6.5, 113, 8.5, 113, 21.5, 116, 23.5, 116, 35.5, 112, 36.5, 112, 37.5, 116, 41.5, 116, 42.5, 112, 43.5, 112, 51.5, 115, 51.5, 116, 101.5, 115, 101.5, 113, 103.5, 115, 103.5, 116, 108.5, 114, 108.5, 113, 113.5, 115, 113.5, 116, 138.5, 116, 143.5, 116, 145.5, 113, 149.5, 113, 153.5, 116, 153.5, 117, 162.5, 115, 162.5, 114, 169.5, 117, 171.5, 117, 171.5, 116, 177.5, 116, 177.5, 111, 179.5, 111, 181.5, 115, 181.5, 116, 188.5, 116, 188.5, 117, 241.5, 116, 241.5, 113, 250.5, 117, 259.5, 117, 260.5, 113, 261.5, 113, 261.5, 117, 289.5, 117, 295.5, 114, 296.5, 114, 298.5, 116, 298.5, 117, 307.5, 117, 307.5, 118, 324.5, 116, 324.5, 115, 337.5, 117, 337.5, 118, 338.5, 118, 338.5, 115, 346.5, 117, 346.5, 118, 420.5, 118, 426.5, 118, 436.5, 115, 436.5, 114, 439.5, 115, 439.5, 117, 460.5, 117, 472.5, 117, 472.5, 113, 473.5, 113, 474.5, 114, 474.5, 117, 484.5, 117, 484.5, 118, 496.5, 117, 496.5, 115, 501.5, 116, 501.5, 118, 564.5, 116, 564.5, 115, 568.5, 117, 568.5, 118, 583.5, 118, 585.5, 118, 593.5, 115, 593.5, 114, 598.5, 116, 598.5, 117, 633.5, 118, 637.5, 118, 637.5, 115, 642.5, 115, 643.5, 115, 647.0588, 114.70593, 652.9411, 117.647095, 732.3529, 120.58826, 749.99994, 20.588257, 711.76465, -111.76465, 619.5, -109, 619.5, -110, 603.5, -109, 602.5, -109, 602.5, -112, 598.5, -112, 598.5, -113, 565.5, -113, 562.5, -113, 557.5, -108, 555.5, -108, 555.5, -113, 504.5, -111, 503.5, -111, 496.5, -114, 495.5, -114, 494.5, -111, 492.5, -111, 486.5, -113, 486.5, -114, 423.5, -114, 420.5, -114, 418.5, -111, 417.5, -111, 416.5, -112, 416.5, -114, 396.5, -112, 393.5, -112, 388.5, -114, 388.5, -115, 329.5, -115, 326.5, -115, 325.5, -110, 324.5, -110, 321.5, -113, 321.5, -114, 301.5, -114, 301.5, -115, 189.5, -115, 186.5, -115, 184.5, -109, 181.5, -109, 182.5, -112, 182.5, -113, 178.5, -114, 178.5, -115, 155.5, -115, 155.5, -116, 143.5, -115, 143.5, -113, 141.5, -115, 141.5, -116, 36.5, -116, 30.5, -116, 25.5, -113, 25.5, -112, 23.5, -114, 23.5, -116, -24.5, -115, -24.5, -113, -29.5, -114, -29.5, -116, -45.5, -116, -53.5, -116, -54.5, -111, -56.5, -111, -61.5, -115, -61.5, -116, -110.5, -116, -112.5, -116, -120.5, -113, -124.5, -113, -125.5, -115, -125.5, -116, -183.5, -114, -184.5, -114, -195.5, -117, -197.5, -117, -200.5, -114, -202.5, -114, -206.5, -116, -206.5, -117, -251.5, -117, -260.5, -117, -262.5, -112, -264.5, -112, -265.5, -116, -265.5, -117, -308.5, -115, -308.5, -114, -310.5, -116, -310.5, -117, -399.5, -117, -401.5, -117, -406.5, -110, -408.5, -110, -410.5, -116, -410.5, -117, -417.5, -117, -417.5, -118, -441.5, -118, -442.5, -118, -449.5, -115, -449.5, -114, -452.5, -115, -452.5, -117, -463.5, -118, -464.5, -118, -465.5, -117, -465.5, -113, -472.5, -116, -472.5, -117, -476.5, -113, -476.5, -112, -480.5, -115, -480.5, -118, -503.5, -116, -503.5, -114, -505.5, -115, -505.5, -117, -517.5, -117, -517.5, -118, -525.5, -118, -526.5, -118, -529.5, -114, -532.5, -114, -534.5, -116, -534.5, -118, -541.5, -118)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aiy02"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("57_pvavw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_jupcq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_uueyp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_xfaeu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_ay0el")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_rfauy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_ymbis")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_u7qqb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_7dy3j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_obqf7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_bkfqd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_1ys2c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_lpxug")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_6s40f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_4ump1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_14n70")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_m0h1f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_1nctw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_2kyi4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_0nan2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_jxx81")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_wjmkw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_aqk7e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_jikay")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_ykjqa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_c3kg6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_8dd60")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_01wtt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_cb8lu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_ymwv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_bhnod")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_dx17y")
+}],
+"loop": 0,
+"name": &"unlock",
+"speed": 70.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8r6kd"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(4297, 472, 209, 148)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tfod6"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(4297, 413, 209, 195)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_u4r1p"]
+polygon = PackedVector2Array(-28.5, -73, -34.5, -72, -35.5, -72, -39.5, -67, -41.5, -67, -53.5, -50, -54.5, -50, -52.5, -46, -52.5, -44, -55.5, -44, -57.5, -44, -63.5, -27, -64.5, -27, -61.5, -25, -61.5, -23, -64.5, -23, -66.5, -23, -67.5, -14, -67.5, -13, -68.5, -12, -72.5, -12, -72.5, -6, -72.5, -5, -75.5, -4, -76.5, -4, -75.5, -1, -78.5, -1, -85.5, 15, -86.5, 15, -84.5, 17, -84.5, 18, -87.5, 18, -91.5, 31, -91.5, 32, -100.5, 45, -101.5, 45, -103.5, 55, -104.5, 55, -101.5, 60, -101.5, 61, -104.5, 62, -104.5, 63, -99.5, 67, -99.5, 68, -83.5, 74, -82.5, 74, -79.5, 72, -79.5, 69, -75.5, 70, -75.5, 73, -51.5, 71, -51.5, 67, -47.5, 68, -47.5, 70, -25.5, 70, -23.5, 70, -21.5, 67, -21.5, 66, -9.5, 69, -7.5, 69, 13.5, 67, 13.5, 65, 52.5, 65, 53.5, 65, 64.5, 63, 68.5, 63, 70.5, 59, 70.5, 58, 72.5, 60, 72.5, 61, 79.5, 61, 80.5, 61, 91.5, 57, 94.5, 57, 94.5, 53, 94.5, 52, 96.5, 53, 99.5, 53, 103.5, 42, 104.5, 42, 100.5, 31, 97.5, 31, 100.5, 28, 100.5, 25, 95.5, 22, 95.5, 21, 93.5, 23, 91.5, 23, 90.5, 20, 90.5, 17, 89.5, 18, 84.5, 18, 81.5, 15, 80.5, 15, 79.5, 8, 77.5, 8, 80.5, 6, 81.5, 6, 80.5, 0, 80.5, -5, 73.5, -14, 69.5, -14, 70.5, -16, 70.5, -18, 65.5, -20, 65.5, -23, 61.5, -23, 58.5, -28, 58.5, -29, 51.5, -32, 51.5, -33, 48.5, -31, 48.5, -30, 46.5, -31, 46.5, -34, 39.5, -34, 39.5, -35, 29.5, -32, 29.5, -30, 25.5, -32, 24.5, -32, -8.5, -66, -8.5, -68, -21.5, -73, -21.5, -74, -28.5, -74)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i1pr2"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(3989, 659, 248, 201)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4f4ik"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(3989, 648, 248, 200)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_66o27"]
+polygon = PackedVector2Array(55, -99.5, 50, -98.5, 46, -98.5, 38, -93.5, 36, -93.5, 26, -82.5, 25, -82.5, 23, -76.5, 23, -58.5, 27, -53.5, 27, -50.5, 22, -41.5, 22, -40.5, 14, -38.5, 12, -38.5, -3, -29.5, -5, -29.5, -5, -26.5, -5, -25.5, -8, -27.5, -9, -27.5, -19, -21.5, -22, -21.5, -22, -18.5, -26, -18.5, -27, -18.5, -31, -13.5, -31, -11.5, -33, -13.5, -35, -13.5, -49, -5.5, -51, -5.5, -67, 5.5, -67, 8.5, -70, 9.5, -74, 9.5, -81, 15.5, -84, 15.5, -92, 23.5, -92, 24.5, -93, 23.5, -95, 23.5, -112, 36.5, -113, 36.5, -113, 39.5, -113, 41.5, -116, 42.5, -117, 42.5, -123, 56.5, -124, 56.5, -122, 71.5, -122, 72.5, -99, 82.5, -99, 83.5, -86, 82.5, -85, 82.5, -84, 85.5, -82, 85.5, -82, 82.5, -81, 82.5, -81, 85.5, -77, 85.5, -77, 82.5, -76, 82.5, -70, 85.5, -70, 86.5, -19, 93.5, -19, 94.5, -11, 92.5, -9, 92.5, 1, 95.5, 2, 95.5, 5, 92.5, 6, 92.5, 8, 94.5, 8, 95.5, 18, 95.5, 18, 96.5, 20, 94.5, 23, 94.5, 93, 99.5, 93, 100.5, 102, 100.5, 103, 100.5, 118, 92.5, 120, 92.5, 123, 83.5, 124, 83.5, 123, 78.5, 123, 73.5, 120, 66.5, 117, 66.5, 117, 63.5, 117, 58.5, 115, 53.5, 112, 53.5, 114, 51.5, 114, 50.5, 109, 42.5, 109, 39.5, 77, -11.5, 77, -14.5, 76, -15.5, 73, -15.5, 64, -29.5, 62, -29.5, 65, -34.5, 65, -38.5, 73, -40.5, 75, -40.5, 86, -54.5, 88, -54.5, 91, -64.5, 92, -64.5, 89, -79.5, 89, -82.5, 74, -96.5, 74, -97.5, 61, -97.5, 60, -97.5, 55, -100.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_khs3t"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(4618, 574, 187, 165)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0iyqm"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(4618, 549, 187, 178)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_ni7iu"]
+polygon = PackedVector2Array(-43.5, -81.5, -51.5, -81.5, -59.5, -75.5, -59.5, -73.5, -63.5, -73.5, -65.5, -73.5, -66.5, -70.5, -66.5, -65.5, -69.5, -65.5, -72.5, -56.5, -72.5, -54.5, -80.5, -54.5, -84.5, -54.5, -93.5, -43.5, -93.5, -38.5, -85.5, -16.5, -85.5, -12.5, -82.5, -12.5, -83.5, -10.5, -83.5, -8.5, -78.5, -0.5, -76.5, -0.5, -77.5, 0.5, -77.5, 2.5, -62.5, 29.5, -62.5, 32.5, -43.5, 61.5, -42.5, 61.5, -41.5, 74.5, -41.5, 75.5, -33.5, 79.5, -33.5, 80.5, -25.5, 81.5, -22.5, 81.5, -17.5, 70.5, -17.5, 69.5, 16.5, 58.5, 19.5, 58.5, 56.5, 37.5, 58.5, 37.5, 75.5, 24.5, 77.5, 24.5, 79.5, 21.5, 80.5, 21.5, 78.5, 19.5, 78.5, 17.5, 82.5, 18.5, 83.5, 18.5, 88.5, 13.5, 89.5, 13.5, 92.5, 2.5, 93.5, 2.5, 89.5, -8.5, 89.5, -9.5, 85.5, -9.5, 79.5, -15.5, 79.5, -16.5, 3.5, -39.5, 3.5, -40.5, 1.5, -38.5, -0.5, -38.5, -0.5, -41.5, -4.5, -42.5, -4.5, -43.5, -20.5, -47.5, -22.5, -47.5, -20.5, -55.5, -19.5, -55.5, -20.5, -69.5, -20.5, -70.5, -26.5, -76.5, -26.5, -77.5, -43.5, -82.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i4lct"]
+atlas = ExtResource("39_1boj8")
+region = Rect2(4397, 735, 201, 230)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iyesh"]
+atlas = ExtResource("55_k20xo")
+region = Rect2(4397, 764, 201, 189)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_ynpa1"]
+polygon = PackedVector2Array(13.5, -114, 6.5, -110, 4.5, -110, -4.5, -95, -5.5, -95, -8.5, -84, -9.5, -84, -8.5, -79, -8.5, -73, -5.5, -71, -5.5, -69, -8.5, -69, -8.5, -65, -13.5, -67, -19.5, -67, -68.5, -59, -69.5, -59, -70.5, -58, -70.5, -56, -75.5, -56, -78.5, -56, -78.5, -53, -79.5, -54, -82.5, -54, -86.5, -50, -90.5, -50, -97.5, -43, -98.5, -43, -99.5, -38, -100.5, -38, -91.5, 0, -91.5, 1, -78.5, 21, -78.5, 23, -74.5, 25, -73.5, 25, -70.5, 34, -70.5, 35, -59.5, 46, -59.5, 48, -38.5, 65, -38.5, 66, -35.5, 64, -34.5, 64, -34.5, 69, -19.5, 77, -18.5, 77, 6.5, 100, 6.5, 101, 9.5, 99, 11.5, 99, 17.5, 108, 17.5, 109, 21.5, 108, 22.5, 108, 23.5, 109, 23.5, 112, 32.5, 114, 32.5, 115, 48.5, 112, 51.5, 112, 61.5, 99, 62.5, 99, 62.5, 94, 62.5, 93, 65.5, 93, 66.5, 89, 67.5, 89, 70.5, 80, 71.5, 80, 69.5, 77, 69.5, 76, 73.5, 72, 74.5, 72, 82.5, 46, 83.5, 46, 87.5, 24, 88.5, 24, 86.5, 21, 86.5, 19, 88.5, 16, 89.5, 16, 95.5, -11, 96.5, -11, 100.5, -45, 100.5, -46, 95.5, -57, 95.5, -58, 87.5, -63, 87.5, -67, 73.5, -70, 73.5, -71, 61.5, -70, 61.5, -68, 57.5, -71, 57.5, -72, 47.5, -70, 47.5, -69, 44.5, -71, 42.5, -71, 47.5, -83, 48.5, -83, 43.5, -95, 43.5, -97, 30.5, -112, 30.5, -113, 13.5, -115)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_s65t8"]
+shader = ExtResource("90_xb0yj")
+shader_parameter/blur_lod = 0.850000040375
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_aiy02"]
+shader = ExtResource("93_am1eb")
+shader_parameter/shake_power = 0.03
+shader_parameter/shake_rate = 0.0
+shader_parameter/shake_speed = 14.36
+shader_parameter/shake_block_size = 30.5
+shader_parameter/shake_color_rate = 0.01
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aiy02"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="Animation" id="Animation_a05uw"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ShopContainer:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-911.00006, -540)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ShopContainer:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.0009999999),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ShopContainer/GlitchEffect:material:shader_parameter/shake_rate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("ShopContainer/BlurEffect:material:shader_parameter/blur_lod")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.850000040375]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("ShopContainer:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_n2ugt"]
+resource_name = "close"
+length = 0.46666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ShopContainer:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.09839866, 0.19500826, 0.43333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-911.00006, -540), Vector2(-914.99994, -458), Vector2(-913.9999, -490.99994), Vector2(-911.00006, -1476)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ShopContainer:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.43333334),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.034906585, -0.08726646]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ShopContainer/GlitchEffect:material:shader_parameter/shake_rate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.06666667, 0.09839866),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0, 0.2000000095]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("ShopContainer/BlurEffect:material:shader_parameter/blur_lod")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.4329541),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.850000040375, 0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("ShopContainer:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.43401113),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_a05uw"]
+_data = {
+&"RESET": SubResource("Animation_a05uw"),
+&"close": SubResource("Animation_n2ugt"),
+&"open": ExtResource("95_wyf34")
+}
+
+[node name="Game" type="Node2D" unique_id=2044170322]
+script = ExtResource("1_n6ob3")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2096683273]
+
+[node name="Lights" type="Node2D" parent="." unique_id=379426801 node_paths=PackedStringArray("lights")]
+script = ExtResource("2_wjp16")
+lights = [NodePath("TopLight"), NodePath("MonitorLight_Shadow"), NodePath("MonitorLight_Top")]
+
+[node name="CanvasModulate" type="CanvasModulate" parent="Lights" unique_id=1969098347]
+color = Color(0.478, 0.522, 0.502, 1)
+
+[node name="TopLight" type="PointLight2D" parent="Lights" unique_id=1466321174]
+position = Vector2(0, -646)
+scale = Vector2(2.76, 2.76)
+energy = 0.6
+texture = SubResource("GradientTexture2D_aiy02")
+texture_scale = 15.0
+script = ExtResource("3_n7kie")
+
+[node name="MonitorLight_Shadow" type="PointLight2D" parent="Lights" unique_id=1318981345]
+position = Vector2(-404, -286)
+color = Color(0.62224036, 0.7286646, 0.7731883, 1)
+shadow_enabled = true
+shadow_color = Color(0, 0, 0, 0.7058824)
+shadow_filter = 1
+shadow_filter_smooth = 1.0
+shadow_item_cull_mask = 3
+texture = SubResource("GradientTexture2D_ym08v")
+texture_scale = 20.0
+
+[node name="MonitorLight_Top" type="PointLight2D" parent="Lights" unique_id=492117985]
+position = Vector2(-404, -286)
+color = Color(0.62224036, 0.7286646, 0.7731883, 1)
+energy = 0.6
+shadow_color = Color(0, 0, 0, 0.7058824)
+shadow_filter = 1
+shadow_filter_smooth = 1.0
+texture = SubResource("GradientTexture2D_ym08v")
+texture_scale = 20.0
+
+[node name="Background" type="Node2D" parent="." unique_id=1830548183]
+
+[node name="Panel" type="Node2D" parent="Background" unique_id=594475341]
+position = Vector2(-399, -289)
+script = ExtResource("4_2udax")
+radiation_sprites = Array[Texture2D]([ExtResource("5_uf4xk"), ExtResource("6_s2xp0"), ExtResource("7_bbgcf"), ExtResource("8_mq5gf"), ExtResource("9_08so7"), ExtResource("10_nvhr2"), ExtResource("11_1qoy7"), ExtResource("12_kli18"), ExtResource("13_8yemh"), ExtResource("14_nosxs"), ExtResource("15_ymn27"), ExtResource("16_ohiyj"), ExtResource("17_ptoik"), ExtResource("18_b653c"), ExtResource("19_hpt0j"), ExtResource("20_8coaj"), ExtResource("21_1jsnu"), ExtResource("22_y1iyv"), ExtResource("23_y6brn"), ExtResource("24_4s7nw"), ExtResource("25_p7gut"), ExtResource("26_rcv5k"), ExtResource("27_yv4qg"), ExtResource("28_s0g3o"), ExtResource("29_bwkxp"), ExtResource("30_dhj84"), ExtResource("31_biacl"), ExtResource("32_ts8yx"), ExtResource("33_vwmdt"), ExtResource("34_oxp51"), ExtResource("35_gf41a")])
+timer_filled_texture = ExtResource("36_50pl4")
+timer_empty_texture = ExtResource("37_3iyh3")
+timer_block_size = Vector2(16, 24)
+
+[node name="BGPanel" type="ColorRect" parent="Background/Panel" unique_id=1836960005]
+offset_left = -250.0
+offset_top = -200.0
+offset_right = 250.0
+offset_bottom = 200.0
+color = Color(0, 0, 0, 1)
+
+[node name="Radiation" type="Sprite2D" parent="Background/Panel" unique_id=1105412362]
+position = Vector2(-1, -72)
+scale = Vector2(0.6367188, 0.6367188)
+texture = ExtResource("5_uf4xk")
+
+[node name="MonitorTimer" type="VBoxContainer" parent="Background/Panel" unique_id=469057020]
+offset_left = -123.0
+offset_top = 40.0
+offset_right = 127.0
+offset_bottom = 121.0
+pivot_offset = Vector2(125, 0)
+size_flags_stretch_ratio = 0.0
+theme_override_constants/separation = 4
+
+[node name="TimeLabel" type="Label" parent="Background/Panel/MonitorTimer" unique_id=5226640]
+layout_mode = 2
+text = "99:99"
+label_settings = SubResource("LabelSettings_ym08v")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BarContainer" type="HBoxContainer" parent="Background/Panel/MonitorTimer" unique_id=511724697]
+layout_mode = 2
+alignment = 1
+
+[node name="BG" type="Sprite2D" parent="Background" unique_id=1596103035]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("38_8su6r")
+
+[node name="PointsWindow" type="Sprite2D" parent="." unique_id=330811693]
+position = Vector2(103, 473)
+scale = Vector2(0.4, 0.4)
+texture = SubResource("AtlasTexture_4q8tf")
+
+[node name="Clocks" type="Node2D" parent="." unique_id=1431546626 node_paths=PackedStringArray("reactor_pointer", "pressurizer_pointer", "condenser_pointer", "thermometer_pointer")]
+scale = Vector2(0.2, 0.2)
+script = ExtResource("40_0r1lo")
+reactor_pointer = NodePath("Reactor/Pointer")
+pressurizer_pointer = NodePath("Pressurizer/Pointer")
+condenser_pointer = NodePath("Condenser/Pointer")
+thermometer_pointer = NodePath("Thermometer/Thermometer_pointer")
+
+[node name="Reactor" type="Node2D" parent="Clocks" unique_id=1539037100]
+position = Vector2(199.99998, -2175)
+
+[node name="Reactor_sprite" type="Sprite2D" parent="Clocks/Reactor" unique_id=283182202]
+texture = ExtResource("41_6i0gc")
+
+[node name="Reactor_sign" type="Sprite2D" parent="Clocks/Reactor" unique_id=1665546170]
+position = Vector2(0, 635)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("42_r44jg")
+
+[node name="Pointer" type="Node2D" parent="Clocks/Reactor" unique_id=513718234]
+position = Vector2(1.9073485e-05, 0)
+
+[node name="PointerSprite" type="Sprite2D" parent="Clocks/Reactor/Pointer" unique_id=1636072698]
+position = Vector2(44.999985, -80)
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("43_pcbuq")
+
+[node name="Pressurizer" type="Node2D" parent="Clocks" unique_id=1955500565]
+position = Vector2(1415.0001, -2175)
+
+[node name="Pressurizer" type="Sprite2D" parent="Clocks/Pressurizer" unique_id=123683608]
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("44_bfev6")
+
+[node name="Sign" type="Sprite2D" parent="Clocks/Pressurizer" unique_id=1417163836]
+position = Vector2(0, 635)
+scale = Vector2(0.69999987, 0.69999987)
+texture = ExtResource("45_qwsga")
+
+[node name="Pointer" type="Node2D" parent="Clocks/Pressurizer" unique_id=2032978168]
+
+[node name="PointerSprite" type="Sprite2D" parent="Clocks/Pressurizer/Pointer" unique_id=197225525]
+position = Vector2(89.99983, -4.7683716e-07)
+rotation = 1.0471976
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("43_pcbuq")
+
+[node name="Condenser" type="Node2D" parent="Clocks" unique_id=1450361978]
+position = Vector2(2605, -2175)
+
+[node name="Condenser" type="Sprite2D" parent="Clocks/Condenser" unique_id=1009001429]
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("46_deygs")
+
+[node name="Sign" type="Sprite2D" parent="Clocks/Condenser" unique_id=1825000632]
+position = Vector2(0, 635)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("47_degtb")
+
+[node name="Pointer" type="Node2D" parent="Clocks/Condenser" unique_id=18163304]
+
+[node name="PointerSprite" type="Sprite2D" parent="Clocks/Condenser/Pointer" unique_id=1622880043]
+position = Vector2(64.999985, 65.000015)
+rotation = 1.8325957
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("43_pcbuq")
+
+[node name="Thermometer" type="Node2D" parent="Clocks" unique_id=1740598442]
+position = Vector2(1169.9998, -885.00006)
+
+[node name="Thermometer_sprite" type="Sprite2D" parent="Clocks/Thermometer" unique_id=1725982030]
+rotation = 1.5707964
+scale = Vector2(1.1, 1.1)
+texture = ExtResource("48_1u6o8")
+
+[node name="Thermometer_pointer" type="Sprite2D" parent="Clocks/Thermometer" unique_id=1997302607]
+position = Vector2(-19.999756, 110.00008)
+rotation = 1.5707964
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("49_5g51t")
+
+[node name="Thermometer_sign" type="Sprite2D" parent="Clocks/Thermometer" unique_id=1296973079]
+position = Vector2(1845, 20.00003)
+rotation = -1.5707964
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("50_q6b2x")
+
+[node name="Hazards" type="Node2D" parent="." unique_id=512352975]
+script = ExtResource("51_nhs6b")
+
+[node name="SpawnTimer" type="Timer" parent="Hazards" unique_id=254948900]
+wait_time = 0.5
+autostart = true
+
+[node name="KeyboardManager" type="Node2D" parent="." unique_id=1214333787]
+script = ExtResource("52_67cu6")
+
+[node name="Keyboard" type="Node2D" parent="KeyboardManager" unique_id=876504817]
+position = Vector2(-104, 253)
+scale = Vector2(0.8, 0.8)
+
+[node name="Line1" type="Node2D" parent="KeyboardManager/Keyboard" unique_id=750081357]
+position = Vector2(142, 0)
+
+[node name="Key_quotes" parent="KeyboardManager/Keyboard/Line1" unique_id=690925742 instance=ExtResource("53_2yf0q")]
+position = Vector2(-842, -150)
+key_id = "'"
+pressed_offset_y = 8.0
+key_sprite = ExtResource("54_pbncu")
+key_pressed_sprite = SubResource("AtlasTexture_lua15")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line1/Key_quotes" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_n2ugt")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line1/Key_quotes" index="2" unique_id=1228368204]
+texture = ExtResource("54_pbncu")
+
+[node name="Key_1" parent="KeyboardManager/Keyboard/Line1" unique_id=1313176606 instance=ExtResource("53_2yf0q")]
+position = Vector2(-748, -150)
+key_id = "1"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_t88pq")
+key_pressed_sprite = SubResource("AtlasTexture_qirsl")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line1/Key_1" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_n24vg")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line1/Key_1" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_t88pq")
+
+[node name="Key_2" parent="KeyboardManager/Keyboard/Line1" unique_id=2007735646 instance=ExtResource("53_2yf0q")]
+position = Vector2(-654, -150)
+key_id = "2"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_r0x5m")
+key_pressed_sprite = SubResource("AtlasTexture_pnh27")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line1/Key_2" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_ym08v")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line1/Key_2" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_r0x5m")
+
+[node name="Key_3" type="Node2D" parent="KeyboardManager/Keyboard/Line1" unique_id=207381710]
+position = Vector2(-560, -150)
+script = ExtResource("56_pxx10")
+key_id = "3"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_k143y")
+key_pressed_sprite = SubResource("AtlasTexture_yw735")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="KeyboardManager/Keyboard/Line1/Key_3" unique_id=335604415]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_8ekww")
+
+[node name="Sprite" type="Sprite2D" parent="KeyboardManager/Keyboard/Line1/Key_3" unique_id=219216051]
+scale = Vector2(0.5, 0.5)
+texture = SubResource("AtlasTexture_k143y")
+
+[node name="Icon" type="Sprite2D" parent="KeyboardManager/Keyboard/Line1/Key_3" unique_id=1034633573]
+
+[node name="Counter" type="Label" parent="KeyboardManager/Keyboard/Line1/Key_3" unique_id=243252546]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Key_4" parent="KeyboardManager/Keyboard/Line1" unique_id=909342942 instance=ExtResource("53_2yf0q")]
+position = Vector2(-471, -150)
+key_id = "4"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_3mrqo")
+key_pressed_sprite = SubResource("AtlasTexture_gvv74")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line1/Key_4" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_dwhu0")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line1/Key_4" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_3mrqo")
+
+[node name="Key_5" parent="KeyboardManager/Keyboard/Line1" unique_id=720152578 instance=ExtResource("53_2yf0q")]
+position = Vector2(-377, -150)
+key_id = "5"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_joorw")
+key_pressed_sprite = SubResource("AtlasTexture_3l0qi")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line1/Key_5" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_nojon")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line1/Key_5" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_joorw")
+
+[node name="Counter" parent="KeyboardManager/Keyboard/Line1/Key_5" index="4" unique_id=243252546]
+metadata/_edit_use_anchors_ = true
+
+[node name="Key_6" parent="KeyboardManager/Keyboard/Line1" unique_id=1766098008 instance=ExtResource("53_2yf0q")]
+position = Vector2(-277, -150)
+key_id = "6"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_sb48q")
+key_pressed_sprite = SubResource("AtlasTexture_eycq6")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line1/Key_6" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_pc5hm")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line1/Key_6" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_sb48q")
+
+[node name="Counter" parent="KeyboardManager/Keyboard/Line1/Key_6" index="4" unique_id=243252546]
+metadata/_edit_use_anchors_ = true
+
+[node name="Key_7" parent="KeyboardManager/Keyboard/Line1" unique_id=242363015 instance=ExtResource("53_2yf0q")]
+position = Vector2(-174, -150)
+key_id = "7"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_2vekm")
+key_pressed_sprite = SubResource("AtlasTexture_m68t5")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line1/Key_7" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_dgxei")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line1/Key_7" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_2vekm")
+
+[node name="Counter" parent="KeyboardManager/Keyboard/Line1/Key_7" index="4" unique_id=243252546]
+metadata/_edit_use_anchors_ = true
+
+[node name="Key_8" parent="KeyboardManager/Keyboard/Line1" unique_id=965229059 instance=ExtResource("53_2yf0q")]
+position = Vector2(-79, -150)
+key_id = "8"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_yx171")
+key_pressed_sprite = SubResource("AtlasTexture_f2b8v")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line1/Key_8" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_7edvx")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line1/Key_8" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_yx171")
+
+[node name="Counter" parent="KeyboardManager/Keyboard/Line1/Key_8" index="4" unique_id=243252546]
+metadata/_edit_use_anchors_ = true
+
+[node name="Key_9" parent="KeyboardManager/Keyboard/Line1" unique_id=1011862757 instance=ExtResource("53_2yf0q")]
+position = Vector2(19, -150)
+key_id = "9"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_yhmtn")
+key_pressed_sprite = SubResource("AtlasTexture_bnith")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line1/Key_9" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_w61tf")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line1/Key_9" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_yhmtn")
+
+[node name="Counter" parent="KeyboardManager/Keyboard/Line1/Key_9" index="4" unique_id=243252546]
+metadata/_edit_use_anchors_ = true
+
+[node name="Key_0" parent="KeyboardManager/Keyboard/Line1" unique_id=504942510 instance=ExtResource("53_2yf0q")]
+position = Vector2(112, -151)
+key_id = "0"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_gwjdr")
+key_pressed_sprite = SubResource("AtlasTexture_qbkdk")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line1/Key_0" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_a8bb1")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line1/Key_0" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_gwjdr")
+
+[node name="Counter" parent="KeyboardManager/Keyboard/Line1/Key_0" index="4" unique_id=243252546]
+metadata/_edit_use_anchors_ = true
+
+[node name="Key_minus" parent="KeyboardManager/Keyboard/Line1" unique_id=1667997659 instance=ExtResource("53_2yf0q")]
+position = Vector2(202, -151)
+key_id = "-"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_lvtmh")
+key_pressed_sprite = SubResource("AtlasTexture_0o760")
+
+[node name="Key_equal" parent="KeyboardManager/Keyboard/Line1" unique_id=1688917250 instance=ExtResource("53_2yf0q")]
+position = Vector2(296, -151)
+key_id = "="
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_yyih5")
+key_pressed_sprite = SubResource("AtlasTexture_jofrc")
+
+[node name="Key_backspace" parent="KeyboardManager/Keyboard/Line1" unique_id=610279453 instance=ExtResource("53_2yf0q")]
+position = Vector2(426, -158)
+key_id = "Backspace"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_qjyg3")
+key_pressed_sprite = SubResource("AtlasTexture_y0hep")
+
+[node name="Line2" type="Node2D" parent="KeyboardManager/Keyboard" unique_id=1737590742]
+position = Vector2(142, 109)
+
+[node name="Key_tab" parent="KeyboardManager/Keyboard/Line2" unique_id=306825999 instance=ExtResource("53_2yf0q")]
+position = Vector2(-839, -163)
+key_id = "Tab"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_elkpi")
+key_pressed_sprite = SubResource("AtlasTexture_nf2s5")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line2/Key_tab" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_455of")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line2/Key_tab" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_elkpi")
+
+[node name="Key_q" parent="KeyboardManager/Keyboard/Line2" unique_id=2110867293 instance=ExtResource("53_2yf0q")]
+position = Vector2(-717, -163)
+key_id = "Q"
+pressed_offset_y = 4.0
+key_sprite = SubResource("AtlasTexture_0yprl")
+key_pressed_sprite = SubResource("AtlasTexture_1nt2q")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line2/Key_q" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_a8kki")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line2/Key_q" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_0yprl")
+
+[node name="Key_w" parent="KeyboardManager/Keyboard/Line2" unique_id=224887497 instance=ExtResource("53_2yf0q")]
+position = Vector2(-626, -163)
+key_id = "W"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_wuoie")
+key_pressed_sprite = SubResource("AtlasTexture_nsg7d")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line2/Key_w" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_6avb6")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line2/Key_w" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_wuoie")
+
+[node name="Key_e" parent="KeyboardManager/Keyboard/Line2" unique_id=235312368 instance=ExtResource("53_2yf0q")]
+position = Vector2(-527, -163)
+key_id = "E"
+pressed_offset_y = 0.0
+key_sprite = SubResource("AtlasTexture_bvhbk")
+key_pressed_sprite = SubResource("AtlasTexture_ib0bs")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line2/Key_e" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_fxoop")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line2/Key_e" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_bvhbk")
+
+[node name="Key_r" parent="KeyboardManager/Keyboard/Line2" unique_id=1365540101 instance=ExtResource("53_2yf0q")]
+position = Vector2(-438, -163)
+key_id = "R"
+pressed_offset_y = 0.0
+key_sprite = SubResource("AtlasTexture_cpsxm")
+key_pressed_sprite = SubResource("AtlasTexture_lk38o")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line2/Key_r" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_3nchu")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line2/Key_r" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_cpsxm")
+
+[node name="Key_t" parent="KeyboardManager/Keyboard/Line2" unique_id=1114210536 instance=ExtResource("53_2yf0q")]
+position = Vector2(-337, -163)
+key_id = "T"
+pressed_offset_y = 0.0
+key_sprite = SubResource("AtlasTexture_hmewc")
+key_pressed_sprite = SubResource("AtlasTexture_h42ht")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line2/Key_t" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_fexxs")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line2/Key_t" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_hmewc")
+
+[node name="Key_y" parent="KeyboardManager/Keyboard/Line2" unique_id=78885828 instance=ExtResource("53_2yf0q")]
+position = Vector2(-235.75, -163)
+key_id = "Y"
+pressed_offset_y = 0.0
+key_sprite = SubResource("AtlasTexture_7ged1")
+key_pressed_sprite = SubResource("AtlasTexture_qldve")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line2/Key_y" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_72s1t")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line2/Key_y" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_7ged1")
+
+[node name="Key_u" parent="KeyboardManager/Keyboard/Line2" unique_id=1714871473 instance=ExtResource("53_2yf0q")]
+position = Vector2(-142, -163)
+key_id = "U"
+pressed_offset_y = 0.0
+key_sprite = SubResource("AtlasTexture_0mevm")
+key_pressed_sprite = SubResource("AtlasTexture_mw122")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line2/Key_u" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_rhknm")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line2/Key_u" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_0mevm")
+
+[node name="Key_i" parent="KeyboardManager/Keyboard/Line2" unique_id=466456111 instance=ExtResource("53_2yf0q")]
+position = Vector2(-45, -163)
+key_id = "I"
+pressed_offset_y = 0.0
+key_sprite = SubResource("AtlasTexture_bisgb")
+key_pressed_sprite = SubResource("AtlasTexture_0gry0")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line2/Key_i" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_kfbds")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line2/Key_i" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_bisgb")
+
+[node name="Key_o" parent="KeyboardManager/Keyboard/Line2" unique_id=1525831610 instance=ExtResource("53_2yf0q")]
+position = Vector2(57, -163)
+key_id = "O"
+pressed_offset_y = 0.0
+key_sprite = SubResource("AtlasTexture_y5ctq")
+key_pressed_sprite = SubResource("AtlasTexture_4hhyl")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line2/Key_o" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_xp5l2")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line2/Key_o" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_y5ctq")
+
+[node name="Key_p" parent="KeyboardManager/Keyboard/Line2" unique_id=838914560 instance=ExtResource("53_2yf0q")]
+position = Vector2(159, -164)
+key_id = "P"
+pressed_offset_y = 0.0
+key_sprite = SubResource("AtlasTexture_w7ht3")
+key_pressed_sprite = SubResource("AtlasTexture_hka0g")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line2/Key_p" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_3p6c0")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line2/Key_p" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_w7ht3")
+
+[node name="Key_acute" parent="KeyboardManager/Keyboard/Line2" unique_id=318634591 instance=ExtResource("53_2yf0q")]
+position = Vector2(260, -163)
+key_id = "´"
+pressed_offset_y = 0.0
+key_sprite = SubResource("AtlasTexture_8ktx7")
+key_pressed_sprite = SubResource("AtlasTexture_841o8")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line2/Key_acute" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_1kkci")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line2/Key_acute" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_8ktx7")
+
+[node name="Key_leftbracket" parent="KeyboardManager/Keyboard/Line2" unique_id=1423572638 instance=ExtResource("53_2yf0q")]
+position = Vector2(353, -164)
+key_id = "["
+pressed_offset_y = 0.0
+key_sprite = SubResource("AtlasTexture_w2501")
+key_pressed_sprite = SubResource("AtlasTexture_t3jqj")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line2/Key_leftbracket" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_dawtf")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line2/Key_leftbracket" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_w2501")
+
+[node name="Key_enter" parent="KeyboardManager/Keyboard/Line2" unique_id=2060947918 instance=ExtResource("53_2yf0q")]
+position = Vector2(470, -130)
+key_id = "Enter"
+pressed_offset_y = 4.0
+key_sprite = SubResource("AtlasTexture_jsoai")
+key_pressed_sprite = SubResource("AtlasTexture_hp031")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line2/Key_enter" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_icxu3")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line2/Key_enter" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_jsoai")
+
+[node name="Line3" type="Node2D" parent="KeyboardManager/Keyboard" unique_id=466157351]
+position = Vector2(142, 207)
+
+[node name="Key_caps" parent="KeyboardManager/Keyboard/Line3" unique_id=63918135 instance=ExtResource("53_2yf0q")]
+position = Vector2(-855, -163)
+key_id = "CapsLock"
+key_sprite = SubResource("AtlasTexture_hwsgv")
+key_pressed_sprite = SubResource("AtlasTexture_eoy2q")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line3/Key_caps" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_t7v0h")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line3/Key_caps" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_hwsgv")
+
+[node name="Key_a" parent="KeyboardManager/Keyboard/Line3" unique_id=1876174726 instance=ExtResource("53_2yf0q")]
+position = Vector2(-719, -163)
+key_id = "A"
+key_sprite = SubResource("AtlasTexture_gebyw")
+key_pressed_sprite = SubResource("AtlasTexture_o12lu")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line3/Key_a" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_adeab")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line3/Key_a" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_gebyw")
+
+[node name="Key_s" parent="KeyboardManager/Keyboard/Line3" unique_id=860569239 instance=ExtResource("53_2yf0q")]
+position = Vector2(-629, -163)
+key_id = "S"
+key_sprite = SubResource("AtlasTexture_4my3f")
+key_pressed_sprite = SubResource("AtlasTexture_ghrr3")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line3/Key_s" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_u7tyq")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line3/Key_s" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_4my3f")
+
+[node name="Key_d" parent="KeyboardManager/Keyboard/Line3" unique_id=17674515 instance=ExtResource("53_2yf0q")]
+position = Vector2(-537, -163)
+key_id = "D"
+key_sprite = SubResource("AtlasTexture_aeq37")
+key_pressed_sprite = SubResource("AtlasTexture_qb8r5")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line3/Key_d" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_31hd8")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line3/Key_d" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_aeq37")
+
+[node name="Key_f" parent="KeyboardManager/Keyboard/Line3" unique_id=999412626 instance=ExtResource("53_2yf0q")]
+position = Vector2(-443, -163)
+key_id = "F"
+pressed_offset_y = 4.0
+key_sprite = SubResource("AtlasTexture_suycs")
+key_pressed_sprite = SubResource("AtlasTexture_m1amn")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line3/Key_f" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_wv54p")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line3/Key_f" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_suycs")
+
+[node name="Key_g" parent="KeyboardManager/Keyboard/Line3" unique_id=1745423135 instance=ExtResource("53_2yf0q")]
+position = Vector2(-340, -163)
+key_id = "G"
+pressed_offset_y = 4.0
+key_sprite = SubResource("AtlasTexture_202ut")
+key_pressed_sprite = SubResource("AtlasTexture_cb5cn")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line3/Key_g" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_bxgab")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line3/Key_g" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_202ut")
+
+[node name="Key_h" parent="KeyboardManager/Keyboard/Line3" unique_id=1330776935 instance=ExtResource("53_2yf0q")]
+position = Vector2(-235, -163)
+key_id = "H"
+pressed_offset_y = 4.0
+key_sprite = SubResource("AtlasTexture_5he1h")
+key_pressed_sprite = SubResource("AtlasTexture_2tmay")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line3/Key_h" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_5wgas")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line3/Key_h" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_5he1h")
+
+[node name="Key_j" parent="KeyboardManager/Keyboard/Line3" unique_id=2066524912 instance=ExtResource("53_2yf0q")]
+position = Vector2(-128, -163)
+key_id = "J"
+pressed_offset_y = 4.0
+key_sprite = SubResource("AtlasTexture_xwkxq")
+key_pressed_sprite = SubResource("AtlasTexture_tmnvi")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line3/Key_j" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_8tnk5")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line3/Key_j" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_xwkxq")
+
+[node name="Key_k" parent="KeyboardManager/Keyboard/Line3" unique_id=990169951 instance=ExtResource("53_2yf0q")]
+position = Vector2(-23, -163)
+key_id = "K"
+pressed_offset_y = 4.0
+key_sprite = SubResource("AtlasTexture_wdm1y")
+key_pressed_sprite = SubResource("AtlasTexture_wuuhv")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line3/Key_k" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_rfssg")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line3/Key_k" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_wdm1y")
+
+[node name="Key_l" parent="KeyboardManager/Keyboard/Line3" unique_id=111313387 instance=ExtResource("53_2yf0q")]
+position = Vector2(80, -167)
+key_id = "L"
+pressed_offset_y = 4.0
+key_sprite = SubResource("AtlasTexture_hxy8k")
+key_pressed_sprite = SubResource("AtlasTexture_d5ma7")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line3/Key_l" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_c008f")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line3/Key_l" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_hxy8k")
+
+[node name="Key_ç" parent="KeyboardManager/Keyboard/Line3" unique_id=212040430 instance=ExtResource("53_2yf0q")]
+position = Vector2(179, -164)
+key_id = "Ç"
+pressed_offset_y = 4.0
+key_sprite = SubResource("AtlasTexture_2t1a5")
+key_pressed_sprite = SubResource("AtlasTexture_uw6yv")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line3/Key_ç" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_2h8s2")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line3/Key_ç" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_2t1a5")
+
+[node name="Key_acute" parent="KeyboardManager/Keyboard/Line3" unique_id=1440051170 instance=ExtResource("53_2yf0q")]
+position = Vector2(284, -163)
+key_id = "~"
+pressed_offset_y = 4.0
+key_sprite = SubResource("AtlasTexture_8576b")
+key_pressed_sprite = SubResource("AtlasTexture_wxv2b")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line3/Key_acute" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_gbjl2")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line3/Key_acute" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_8576b")
+
+[node name="Key_rightbracket" parent="KeyboardManager/Keyboard/Line3" unique_id=1662408126 instance=ExtResource("53_2yf0q")]
+position = Vector2(379, -164)
+key_id = "]"
+pressed_offset_y = 4.0
+key_sprite = SubResource("AtlasTexture_68r7h")
+key_pressed_sprite = SubResource("AtlasTexture_geul3")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line3/Key_rightbracket" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_7ldm1")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line3/Key_rightbracket" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_68r7h")
+
+[node name="Line4" type="Node2D" parent="KeyboardManager/Keyboard" unique_id=799539567]
+position = Vector2(142, 299)
+
+[node name="Key_leftshift" parent="KeyboardManager/Keyboard/Line4" unique_id=427452090 instance=ExtResource("53_2yf0q")]
+position = Vector2(-906, -150)
+key_id = "SHIFT_L"
+pressed_offset_y = 0.0
+key_sprite = SubResource("AtlasTexture_7vltt")
+key_pressed_sprite = SubResource("AtlasTexture_u1a36")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line4/Key_leftshift" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_uiqyu")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line4/Key_leftshift" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_7vltt")
+
+[node name="Key_slash" parent="KeyboardManager/Keyboard/Line4" unique_id=1875628546 instance=ExtResource("53_2yf0q")]
+position = Vector2(-769, -150)
+key_id = "\\"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_fj2yu")
+key_pressed_sprite = SubResource("AtlasTexture_gjl0s")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line4/Key_slash" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_cmcni")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line4/Key_slash" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_fj2yu")
+
+[node name="Key_z" parent="KeyboardManager/Keyboard/Line4" unique_id=1487498546 instance=ExtResource("53_2yf0q")]
+position = Vector2(-668, -150)
+key_id = "Z"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_o6tbt")
+key_pressed_sprite = SubResource("AtlasTexture_qbsn7")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line4/Key_z" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_tgib0")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line4/Key_z" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_o6tbt")
+
+[node name="Key_x" parent="KeyboardManager/Keyboard/Line4" unique_id=1168866914 instance=ExtResource("53_2yf0q")]
+position = Vector2(-569, -150)
+key_id = "X"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_v5dxo")
+key_pressed_sprite = SubResource("AtlasTexture_t7dbp")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line4/Key_x" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_k7cva")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line4/Key_x" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_v5dxo")
+
+[node name="Key_c" parent="KeyboardManager/Keyboard/Line4" unique_id=1250456192 instance=ExtResource("53_2yf0q")]
+position = Vector2(-463, -150)
+key_id = "C"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_dyvha")
+key_pressed_sprite = SubResource("AtlasTexture_d2gs8")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line4/Key_c" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_n74rn")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line4/Key_c" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_dyvha")
+
+[node name="Key_v" parent="KeyboardManager/Keyboard/Line4" unique_id=1022323468 instance=ExtResource("53_2yf0q")]
+position = Vector2(-360, -150)
+key_id = "V"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_xc54d")
+key_pressed_sprite = SubResource("AtlasTexture_gmpuj")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line4/Key_v" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_a4o6x")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line4/Key_v" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_xc54d")
+
+[node name="Key_b" parent="KeyboardManager/Keyboard/Line4" unique_id=336715978 instance=ExtResource("53_2yf0q")]
+position = Vector2(-252, -150)
+key_id = "B"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_w250u")
+key_pressed_sprite = SubResource("AtlasTexture_uc7qa")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line4/Key_b" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_0ohmx")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line4/Key_b" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_w250u")
+
+[node name="Key_n" parent="KeyboardManager/Keyboard/Line4" unique_id=1374330986 instance=ExtResource("53_2yf0q")]
+position = Vector2(-137, -150)
+key_id = "N"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_3h3yf")
+key_pressed_sprite = SubResource("AtlasTexture_m5cq6")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line4/Key_n" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_jt06q")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line4/Key_n" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_3h3yf")
+
+[node name="Key_m" parent="KeyboardManager/Keyboard/Line4" unique_id=610810782 instance=ExtResource("53_2yf0q")]
+position = Vector2(-23, -150)
+key_id = "M"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_nyc7o")
+key_pressed_sprite = SubResource("AtlasTexture_ttnmc")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line4/Key_m" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_3e3v6")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line4/Key_m" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_nyc7o")
+
+[node name="Key_comma" parent="KeyboardManager/Keyboard/Line4" unique_id=682386366 instance=ExtResource("53_2yf0q")]
+position = Vector2(83, -150)
+key_id = ","
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_ds8mp")
+key_pressed_sprite = SubResource("AtlasTexture_p78j8")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line4/Key_comma" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_su416")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line4/Key_comma" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_ds8mp")
+
+[node name="Key_period" parent="KeyboardManager/Keyboard/Line4" unique_id=595064983 instance=ExtResource("53_2yf0q")]
+position = Vector2(186, -151)
+key_id = "."
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_pbwgg")
+key_pressed_sprite = SubResource("AtlasTexture_nm1gb")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line4/Key_period" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_8bnxp")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line4/Key_period" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_pbwgg")
+
+[node name="Key_;" parent="KeyboardManager/Keyboard/Line4" unique_id=2032435363 instance=ExtResource("53_2yf0q")]
+position = Vector2(283, -151)
+key_id = ";"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_ndmee")
+key_pressed_sprite = SubResource("AtlasTexture_lbdbk")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line4/Key_;" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_u767m")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line4/Key_;" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_ndmee")
+
+[node name="Key_backslash" parent="KeyboardManager/Keyboard/Line4" unique_id=983659696 instance=ExtResource("53_2yf0q")]
+position = Vector2(393, -151)
+key_id = "/"
+pressed_offset_y = 8.0
+key_sprite = SubResource("AtlasTexture_iueff")
+key_pressed_sprite = SubResource("AtlasTexture_ebxwk")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line4/Key_backslash" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_6i1k7")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line4/Key_backslash" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_iueff")
+
+[node name="Key_rightshift" parent="KeyboardManager/Keyboard/Line4" unique_id=989541131 instance=ExtResource("53_2yf0q")]
+position = Vector2(529, -158)
+key_id = "SHIFT_R"
+pressed_offset_y = 0.0
+key_sprite = SubResource("AtlasTexture_n7324")
+key_pressed_sprite = SubResource("AtlasTexture_irqjq")
+
+[node name="LightOccluder2D" parent="KeyboardManager/Keyboard/Line4/Key_rightshift" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_5fk2a")
+
+[node name="Sprite" parent="KeyboardManager/Keyboard/Line4/Key_rightshift" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_n7324")
+
+[node name="KeyboardUtils" type="Node2D" parent="KeyboardManager" unique_id=1385088884]
+position = Vector2(-104, 253)
+scale = Vector2(0.8, 0.8)
+
+[node name="Key_space" parent="KeyboardManager/KeyboardUtils" unique_id=1394421129 instance=ExtResource("53_2yf0q")]
+position = Vector2(-203.74997, 264.99997)
+key_id = "Space"
+pressed_offset_y = 19.0
+key_sprite = SubResource("AtlasTexture_3jf1l")
+key_pressed_sprite = SubResource("AtlasTexture_356ba")
+
+[node name="LightOccluder2D" parent="KeyboardManager/KeyboardUtils/Key_space" index="0" unique_id=1784412718]
+position = Vector2(3.7499995, -2.4999998)
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_2ld5i")
+
+[node name="KeyLight" parent="KeyboardManager/KeyboardUtils/Key_space" index="1" unique_id=1446867638]
+position = Vector2(1.2499999, 0)
+texture_scale = 12.0
+
+[node name="Sprite" parent="KeyboardManager/KeyboardUtils/Key_space" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_3jf1l")
+
+[node name="LockAnim" type="AnimatedSprite2D" parent="KeyboardManager/KeyboardUtils/Key_space" unique_id=1311927524]
+visible = false
+position = Vector2(-3.7499995, 0)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_aiy02")
+animation = &"unlock"
+frame = 31
+frame_progress = 1.0
+
+[node name="Key_up" parent="KeyboardManager/KeyboardUtils" unique_id=1422695738 instance=ExtResource("53_2yf0q")]
+position = Vector2(1036.2499, 72.499985)
+key_id = "Up"
+pressed_offset_y = -23.0
+key_sprite = SubResource("AtlasTexture_8r6kd")
+key_pressed_sprite = SubResource("AtlasTexture_tfod6")
+
+[node name="LightOccluder2D" parent="KeyboardManager/KeyboardUtils/Key_up" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_u4r1p")
+
+[node name="Sprite" parent="KeyboardManager/KeyboardUtils/Key_up" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_8r6kd")
+
+[node name="Key_left" parent="KeyboardManager/KeyboardUtils" unique_id=2089956809 instance=ExtResource("53_2yf0q")]
+position = Vector2(908.75, 169.99997)
+key_id = "Left"
+pressed_offset_y = 0.0
+key_sprite = SubResource("AtlasTexture_i1pr2")
+key_pressed_sprite = SubResource("AtlasTexture_4f4ik")
+
+[node name="LightOccluder2D" parent="KeyboardManager/KeyboardUtils/Key_left" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_66o27")
+
+[node name="Sprite" parent="KeyboardManager/KeyboardUtils/Key_left" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_i1pr2")
+
+[node name="Key_right" parent="KeyboardManager/KeyboardUtils" unique_id=1087874923 instance=ExtResource("53_2yf0q")]
+position = Vector2(1181.25, 161.24997)
+key_id = "Right"
+pressed_offset_y = -6.0
+key_sprite = SubResource("AtlasTexture_khs3t")
+key_pressed_sprite = SubResource("AtlasTexture_0iyqm")
+
+[node name="LightOccluder2D" parent="KeyboardManager/KeyboardUtils/Key_right" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_ni7iu")
+
+[node name="Sprite" parent="KeyboardManager/KeyboardUtils/Key_right" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_khs3t")
+
+[node name="Key_down" parent="KeyboardManager/KeyboardUtils" unique_id=1907630318 instance=ExtResource("53_2yf0q")]
+position = Vector2(1063.75, 233.74997)
+key_id = "Down"
+pressed_offset_y = 20.0
+key_sprite = SubResource("AtlasTexture_i4lct")
+key_pressed_sprite = SubResource("AtlasTexture_iyesh")
+
+[node name="LightOccluder2D" parent="KeyboardManager/KeyboardUtils/Key_down" index="0" unique_id=1784412718]
+scale = Vector2(0.425, 0.425)
+occluder = SubResource("OccluderPolygon2D_ynpa1")
+
+[node name="Sprite" parent="KeyboardManager/KeyboardUtils/Key_down" index="2" unique_id=1228368204]
+texture = SubResource("AtlasTexture_i4lct")
+
+[node name="Shop" type="CanvasLayer" parent="." unique_id=36977073]
+visible = false
+offset = Vector2(1000, 550)
+transform = Transform2D(1, 0, 0, 1, 1000, 550)
+script = ExtResource("89_ybjwc")
+slot_scene = ExtResource("90_s2xp0")
+items_list = Array[ExtResource("91_bbgcf")]([ExtResource("92_mq5gf"), ExtResource("93_08so7"), ExtResource("94_nvhr2"), ExtResource("95_bbgcf"), ExtResource("96_kli18"), ExtResource("97_8yemh"), ExtResource("98_nosxs"), ExtResource("99_ymn27")])
+
+[node name="ShopContainer" type="Control" parent="Shop" unique_id=1843552906]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -911.00006
+offset_top = -540.0
+offset_right = 2585.6748
+offset_bottom = 1086.98
+scale = Vector2(0.52000034, 0.52000034)
+
+[node name="BlurEffect" type="ColorRect" parent="Shop/ShopContainer" unique_id=316463542]
+material = SubResource("ShaderMaterial_s65t8")
+layout_mode = 0
+offset_left = -913.25397
+offset_top = -1189.9819
+offset_right = -910.12897
+offset_bottom = -1163.897
+scale = Vector2(2426.812, 211.879)
+color = Color(1, 1, 1, 0)
+
+[node name="Bg1" type="TextureRect" parent="Shop/ShopContainer" unique_id=603663982]
+layout_mode = 0
+offset_left = 274.0
+offset_top = 148.99998
+offset_right = 2395.0
+offset_bottom = 1538.0
+texture = ExtResource("91_7qg07")
+
+[node name="Bg2" type="TextureRect" parent="Shop/ShopContainer" unique_id=2049458248]
+layout_mode = 0
+offset_left = 2315.0002
+offset_top = 136.99998
+offset_right = 4436.0
+offset_bottom = 1526.0
+scale = Vector2(0.44, 0.44)
+texture = ExtResource("92_stnuj")
+
+[node name="BackBufferCopy" type="BackBufferCopy" parent="Shop/ShopContainer" unique_id=443722719]
+copy_mode = 2
+
+[node name="GlitchEffect" type="ColorRect" parent="Shop/ShopContainer" unique_id=685615407]
+material = SubResource("ShaderMaterial_aiy02")
+layout_mode = 0
+offset_left = 367.3048
+offset_top = 213.60663
+offset_right = 407.3048
+offset_bottom = 239.69164
+scale = Vector2(51.79747, 50.89962)
+
+[node name="Panel" type="TextureRect" parent="Shop/ShopContainer" unique_id=1072347289]
+layout_mode = 0
+offset_left = -169.23053
+offset_top = -242.30754
+offset_right = 3670.7695
+offset_bottom = 1917.6925
+texture = ExtResource("94_u2frk")
+
+[node name="ItemList" type="VBoxContainer" parent="Shop/ShopContainer" unique_id=1160724686]
+layout_mode = 0
+offset_left = 168.36528
+offset_top = 224.99985
+offset_right = 208.36528
+offset_bottom = 264.99985
+
+[node name="ItemsGrid" type="GridContainer" parent="Shop/ShopContainer" unique_id=1831632556]
+layout_mode = 0
+offset_left = 465.38443
+offset_top = 323.07672
+offset_right = 505.38443
+offset_bottom = 363.07672
+theme_override_constants/h_separation = 60
+theme_override_constants/v_separation = 60
+columns = 4
+
+[node name="DescriptionLabel" type="Label" parent="Shop/ShopContainer" unique_id=392014884]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.041
+anchor_bottom = 0.065000005
+offset_left = 2401.9216
+offset_top = 228.84601
+offset_right = 2952.7883
+offset_bottom = 526.9382
+theme_override_font_sizes/font_size = 60
+text = "teste teste teste aaaaaaaaaaaaa"
+autowrap_mode = 2
+
+[node name="CardBorder" type="TextureRect" parent="Shop/ShopContainer" unique_id=1403343009]
+custom_minimum_size = Vector2(378, 516.815)
+layout_mode = 0
+offset_left = 461.53827
+offset_top = 315.3844
+offset_right = 847.53827
+offset_bottom = 785.3844
+texture = ExtResource("101_mq5gf")
+
+[node name="Panel" type="Panel" parent="Shop/ShopContainer/CardBorder" unique_id=1388465564]
+custom_minimum_size = Vector2(0, 45)
+custom_maximum_size = Vector2(240, 45)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.030091597
+anchor_top = 0.91664904
+anchor_right = 0.59167004
+anchor_bottom = 1.0037208
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_aiy02")
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="Shop/ShopContainer/CardBorder/Panel" unique_id=1221702341]
+custom_maximum_size = Vector2(100, 35)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 94.23071
+offset_top = 2.0308533
+offset_right = -191.76929
+offset_bottom = -2.9691467
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("106_8yemh")
+
+[node name="Label" type="Label" parent="Shop/ShopContainer/CardBorder/Panel" unique_id=1697301333]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 32.692276
+offset_top = 3.9538956
+offset_right = 32.69226
+offset_bottom = 8.953896
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "ENTER"
+
+[node name="Label2" type="Label" parent="Shop/ShopContainer/CardBorder/Panel" unique_id=807028921]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 128.84607
+offset_top = -1.8153114
+offset_right = 128.84607
+offset_bottom = 3.1846886
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 32
+text = "to buy"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Shop" unique_id=177851560]
+libraries/ = SubResource("AnimationLibrary_a05uw")
+
+[node name="SelectionBanner" type="PanelContainer" parent="." unique_id=138318892]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="InstructionsLabel" type="Label" parent="SelectionBanner" unique_id=652064275]
+layout_mode = 2
+
+[node name="ConfirmPanel" type="Panel" parent="SelectionBanner" unique_id=807840734]
+layout_mode = 2
+
+[connection signal="hazard_success" from="Hazards" to="." method="_on_hazards_hazard_success"]
+[connection signal="timeout" from="Hazards/SpawnTimer" to="Hazards" method="_on_spawn_timer_timeout"]
+
+[editable path="KeyboardManager/Keyboard/Line1/Key_quotes"]
+[editable path="KeyboardManager/Keyboard/Line1/Key_1"]
+[editable path="KeyboardManager/Keyboard/Line1/Key_2"]
+[editable path="KeyboardManager/Keyboard/Line1/Key_4"]
+[editable path="KeyboardManager/Keyboard/Line1/Key_5"]
+[editable path="KeyboardManager/Keyboard/Line1/Key_6"]
+[editable path="KeyboardManager/Keyboard/Line1/Key_7"]
+[editable path="KeyboardManager/Keyboard/Line1/Key_8"]
+[editable path="KeyboardManager/Keyboard/Line1/Key_9"]
+[editable path="KeyboardManager/Keyboard/Line1/Key_0"]
+[editable path="KeyboardManager/Keyboard/Line2/Key_tab"]
+[editable path="KeyboardManager/Keyboard/Line2/Key_q"]
+[editable path="KeyboardManager/Keyboard/Line2/Key_w"]
+[editable path="KeyboardManager/Keyboard/Line2/Key_e"]
+[editable path="KeyboardManager/Keyboard/Line2/Key_r"]
+[editable path="KeyboardManager/Keyboard/Line2/Key_t"]
+[editable path="KeyboardManager/Keyboard/Line2/Key_y"]
+[editable path="KeyboardManager/Keyboard/Line2/Key_u"]
+[editable path="KeyboardManager/Keyboard/Line2/Key_i"]
+[editable path="KeyboardManager/Keyboard/Line2/Key_o"]
+[editable path="KeyboardManager/Keyboard/Line2/Key_p"]
+[editable path="KeyboardManager/Keyboard/Line2/Key_acute"]
+[editable path="KeyboardManager/Keyboard/Line2/Key_leftbracket"]
+[editable path="KeyboardManager/Keyboard/Line2/Key_enter"]
+[editable path="KeyboardManager/Keyboard/Line3/Key_caps"]
+[editable path="KeyboardManager/Keyboard/Line3/Key_a"]
+[editable path="KeyboardManager/Keyboard/Line3/Key_s"]
+[editable path="KeyboardManager/Keyboard/Line3/Key_d"]
+[editable path="KeyboardManager/Keyboard/Line3/Key_f"]
+[editable path="KeyboardManager/Keyboard/Line3/Key_g"]
+[editable path="KeyboardManager/Keyboard/Line3/Key_h"]
+[editable path="KeyboardManager/Keyboard/Line3/Key_j"]
+[editable path="KeyboardManager/Keyboard/Line3/Key_k"]
+[editable path="KeyboardManager/Keyboard/Line3/Key_l"]
+[editable path="KeyboardManager/Keyboard/Line3/Key_ç"]
+[editable path="KeyboardManager/Keyboard/Line3/Key_acute"]
+[editable path="KeyboardManager/Keyboard/Line3/Key_rightbracket"]
+[editable path="KeyboardManager/Keyboard/Line4/Key_leftshift"]
+[editable path="KeyboardManager/Keyboard/Line4/Key_slash"]
+[editable path="KeyboardManager/Keyboard/Line4/Key_z"]
+[editable path="KeyboardManager/Keyboard/Line4/Key_x"]
+[editable path="KeyboardManager/Keyboard/Line4/Key_c"]
+[editable path="KeyboardManager/Keyboard/Line4/Key_v"]
+[editable path="KeyboardManager/Keyboard/Line4/Key_b"]
+[editable path="KeyboardManager/Keyboard/Line4/Key_n"]
+[editable path="KeyboardManager/Keyboard/Line4/Key_m"]
+[editable path="KeyboardManager/Keyboard/Line4/Key_comma"]
+[editable path="KeyboardManager/Keyboard/Line4/Key_period"]
+[editable path="KeyboardManager/Keyboard/Line4/Key_;"]
+[editable path="KeyboardManager/Keyboard/Line4/Key_backslash"]
+[editable path="KeyboardManager/Keyboard/Line4/Key_rightshift"]
+[editable path="KeyboardManager/KeyboardUtils/Key_space"]
+[editable path="KeyboardManager/KeyboardUtils/Key_up"]
+[editable path="KeyboardManager/KeyboardUtils/Key_left"]
+[editable path="KeyboardManager/KeyboardUtils/Key_right"]
+[editable path="KeyboardManager/KeyboardUtils/Key_down"]

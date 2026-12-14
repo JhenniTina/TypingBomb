@@ -1,0 +1,114 @@
+[gd_scene format=3 uid="uid://cv43ssjumg4ux"]
+
+[ext_resource type="Script" uid="uid://bo5ay4c8df7lm" path="res://scripts/shop_card.gd" id="1_f6rn2"]
+[ext_resource type="Texture2D" uid="uid://lsht2ym8x38r" path="res://sprites/shop/card_bg.png" id="1_im5ya"]
+[ext_resource type="Texture2D" uid="uid://dgryqfkqjloth" path="res://sprites/placeholder.png" id="3_im5ya"]
+[ext_resource type="Texture2D" uid="uid://cvl13a8d6gx6d" path="res://sprites/shop/bg_3.png" id="4_jmgnb"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jmgnb"]
+texture = ExtResource("1_im5ya")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jmgnb"]
+bg_color = Color(0, 0, 0, 0.3372549)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_aiy02"]
+content_margin_left = 8.0
+content_margin_top = 4.0
+content_margin_right = 8.0
+content_margin_bottom = 4.0
+texture = ExtResource("4_jmgnb")
+modulate_color = Color(0.32915837, 0.3291584, 0.3291584, 1)
+
+[node name="Button" type="Button" unique_id=48889445]
+custom_minimum_size = Vector2(378, 500)
+offset_right = 8.0
+offset_bottom = 8.0
+mouse_filter = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_jmgnb")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmgnb")
+theme_override_styles/hover = SubResource("StyleBoxTexture_jmgnb")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_jmgnb")
+theme_override_styles/focus = SubResource("StyleBoxTexture_jmgnb")
+script = ExtResource("1_f6rn2")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=925554596]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = -1.0
+offset_right = -1.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 89
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1099818750]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="IconFrame" type="Panel" parent="MarginContainer/VBoxContainer" unique_id=901364897]
+custom_minimum_size = Vector2(200, 200)
+custom_maximum_size = Vector2(200, 200)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+theme_override_styles/panel = SubResource("StyleBoxFlat_jmgnb")
+
+[node name="Icon" type="TextureRect" parent="MarginContainer/VBoxContainer/IconFrame" unique_id=861419867]
+custom_minimum_size = Vector2(170, 170)
+custom_maximum_size = Vector2(170, 170)
+layout_mode = 0
+offset_left = 13.45
+offset_top = 15.36
+offset_right = 183.45
+offset_bottom = 185.36
+size_flags_horizontal = 4
+texture = ExtResource("3_im5ya")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NameLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=335832468]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "TESTE"
+horizontal_alignment = 1
+
+[node name="PriceBar" type="Panel" parent="MarginContainer/VBoxContainer" unique_id=2142006739]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[node name="PriceLabel" type="Label" parent="MarginContainer/VBoxContainer/PriceBar" unique_id=826226838]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 25
+text = "999"
+horizontal_alignment = 1
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1430016801]
+custom_minimum_size = Vector2(50, 0)
+custom_maximum_size = Vector2(140, -1)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -64.859985
+offset_top = 28.96
+offset_right = -21.859985
+offset_bottom = 63.96
+grow_horizontal = 0
+theme_override_styles/panel = SubResource("StyleBoxTexture_aiy02")
+
+[node name="QuantLabel" type="Label" parent="PanelContainer" unique_id=1234627108]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 25
+text = "3x"

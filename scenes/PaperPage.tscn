@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://e26552uvmt0"]
+
+[ext_resource type="Texture2D" uid="uid://cphxxh1dc8ois" path="res://sprites/papers/paper_page.png" id="1_xs3kb"]
+
+[node name="PaperPage" type="TextureRect" unique_id=1325335656]
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -0.7999878
+offset_bottom = 0.07904053
+texture = ExtResource("1_xs3kb")
+
+[node name="Content" type="TextureRect" parent="." unique_id=261053420]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.079
+anchor_top = 0.07
+anchor_right = 0.91700006
+anchor_bottom = 0.93700004
+offset_left = -0.039001465
+offset_top = -0.049999237
+offset_right = 0.0029907227
+offset_bottom = -0.15499878
+grow_horizontal = 2
+grow_vertical = 2

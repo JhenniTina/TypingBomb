@@ -1,0 +1,127 @@
+[gd_scene format=3 uid="uid://cg6iaws4fsq18"]
+
+[ext_resource type="Script" uid="uid://cxledcjb31uoi" path="res://scripts/main_menu.gd" id="1_yqorp"]
+[ext_resource type="Texture2D" uid="uid://bnn2ttkrt2fvj" path="res://sprites/mainmenu/bg_3.png" id="2_ow34m"]
+[ext_resource type="Texture2D" uid="uid://bkbb7derxudlu" path="res://sprites/mainmenu/bg_1.png" id="3_l72w3"]
+[ext_resource type="Texture2D" uid="uid://bstjixmdb6sa0" path="res://sprites/mainmenu/bg_2.png" id="4_826wr"]
+[ext_resource type="Texture2D" uid="uid://qwoyfm4jcoe2" path="res://sprites/mainmenu/title.png" id="5_l72w3"]
+[ext_resource type="Texture2D" uid="uid://dwales5i628iv" path="res://sprites/mainmenu/button_bg.png" id="6_826wr"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l72w3"]
+texture = ExtResource("6_826wr")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s65t8"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_aiy02"]
+texture = ExtResource("6_826wr")
+
+[node name="MainMenu" type="Node2D" unique_id=1897147186]
+script = ExtResource("1_yqorp")
+
+[node name="BGFar" type="Parallax2D" parent="." unique_id=1708596701]
+scroll_scale = Vector2(1, 0.6)
+
+[node name="Sprite2D" type="Sprite2D" parent="BGFar" unique_id=1407324487]
+position = Vector2(6, -922.99994)
+scale = Vector2(0.68200034, 0.66000015)
+texture = ExtResource("2_ow34m")
+
+[node name="BGMid" type="Parallax2D" parent="." unique_id=574643434]
+scroll_scale = Vector2(1, 0.8)
+scroll_offset = Vector2(0, 199)
+
+[node name="Sprite2D" type="Sprite2D" parent="BGMid" unique_id=350639867]
+texture = ExtResource("3_l72w3")
+
+[node name="BGFront" type="Parallax2D" parent="." unique_id=1650151337]
+scale = Vector2(1.2799999, 1)
+scroll_offset = Vector2(0, 304)
+
+[node name="Sprite2D" type="Sprite2D" parent="BGFront" unique_id=434321944]
+position = Vector2(4, 104)
+scale = Vector2(1.1599998, 1.2799997)
+texture = ExtResource("4_826wr")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1634791040]
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=242151517]
+
+[node name="MenuContainer" type="Control" parent="UI" unique_id=1534098187]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="TextureRect" parent="UI/MenuContainer" unique_id=118922217]
+custom_maximum_size = Vector2(823.615, 545.235)
+layout_mode = 0
+offset_left = 553.0
+offset_top = 63.0
+offset_right = 1376.615
+offset_bottom = 608.235
+texture = ExtResource("5_l72w3")
+
+[node name="ButtonsBox" type="VBoxContainer" parent="UI/MenuContainer" unique_id=1375080263]
+custom_minimum_size = Vector2(400, 500)
+custom_maximum_size = Vector2(319.915, -1)
+layout_mode = 0
+offset_left = 860.0
+offset_top = 634.0
+offset_right = 1066.42
+offset_bottom = 1134.0
+theme_override_constants/separation = 40
+
+[node name="PlayRow" type="HBoxContainer" parent="UI/MenuContainer/ButtonsBox" unique_id=1745169837]
+custom_minimum_size = Vector2(400, 0)
+custom_maximum_size = Vector2(400, -1)
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="PlayButton" type="Button" parent="UI/MenuContainer/ButtonsBox/PlayRow" unique_id=1629505722]
+custom_minimum_size = Vector2(160, 100)
+custom_maximum_size = Vector2(162.555, 100)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0.22310266, 0.22310293, 0.22310343, 1)
+theme_override_colors/font_pressed_color = Color(0.36282945, 0.36282945, 0.36282945, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxTexture_l72w3")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_l72w3")
+theme_override_styles/hover = SubResource("StyleBoxTexture_l72w3")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_l72w3")
+text = "Play"
+
+[node name="PanelContainer" type="PanelContainer" parent="UI/MenuContainer/ButtonsBox/PlayRow" unique_id=1929749899]
+custom_minimum_size = Vector2(172.205, 50)
+custom_maximum_size = Vector2(174.54, 50)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_s65t8")
+
+[node name="Label" type="Label" parent="UI/MenuContainer/ButtonsBox/PlayRow/PanelContainer" unique_id=48086278]
+custom_minimum_size = Vector2(0, 50)
+custom_maximum_size = Vector2(-1, 50)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxTexture_aiy02")
+theme_override_styles/focus = SubResource("StyleBoxTexture_aiy02")
+text = "Record: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="QuitButton" type="Button" parent="UI/MenuContainer/ButtonsBox" unique_id=1395290648]
+custom_minimum_size = Vector2(0, 100)
+custom_maximum_size = Vector2(159.16, 100)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0.22310266, 0.22310293, 0.22310343, 1)
+theme_override_colors/font_pressed_color = Color(0.36282945, 0.36282945, 0.36282945, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxTexture_l72w3")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_l72w3")
+theme_override_styles/hover = SubResource("StyleBoxTexture_l72w3")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_l72w3")
+theme_override_styles/focus = SubResource("StyleBoxTexture_l72w3")
+text = "Quit"

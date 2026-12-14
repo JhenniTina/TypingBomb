@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://ccxrpkhjcdl0v"]
+
+[ext_resource type="Script" uid="uid://svnrqicukexp" path="res://scripts/key.gd" id="1_i3td7"]
+[ext_resource type="Texture2D" uid="uid://cdwd77syvro56" path="res://sprites/keys/broken_key.png" id="2_aruhq"]
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_aiy02"]
+
+[sub_resource type="Gradient" id="Gradient_i3td7"]
+offsets = PackedFloat32Array(0, 0.9819277, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_vmsh4"]
+gradient = SubResource("Gradient_i3td7")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[node name="Key" type="Node2D" unique_id=690925742]
+script = ExtResource("1_i3td7")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="." unique_id=1784412718]
+occluder = SubResource("OccluderPolygon2D_aiy02")
+
+[node name="KeyLight" type="PointLight2D" parent="." unique_id=1446867638]
+enabled = false
+shadow_enabled = true
+shadow_filter = 1
+shadow_filter_smooth = 0.5
+texture = SubResource("GradientTexture2D_vmsh4")
+texture_scale = 3.0
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1228368204]
+scale = Vector2(0.5, 0.5)
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1034633573]
+
+[node name="Counter" type="Label" parent="." unique_id=243252546]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="BrokenOverlay" type="Sprite2D" parent="." unique_id=959261842]
+visible = false
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("2_aruhq")
